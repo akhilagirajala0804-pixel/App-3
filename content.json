@@ -1,0 +1,2842 @@
+{
+  "Tangram (toy)": {
+    "English": {
+      "text": "Tangram is a puzzle made of seven flat shapes. Arrange all seven pieces to form a shape without overlapping them. Start with the two large triangles, then fit the smaller pieces around them.",
+      "audio": "audio/tangram_en.mp3"
+    },
+    "Hindi": {
+      "text": "टेंग्राम सात सपाट आकृतियों से बनी एक पहेली है। सभी सात टुकड़ों को ओवरलैप किए बिना एक आकार बनाने के लिए व्यवस्थित करें। दो बड़े त्रिकोणों से शुरू करें, फिर उनके चारों ओर छोटे टुकड़े फिट करें।",
+      "audio": "audio/tangram_hi.mp3"
+    },
+    "Telugu": {
+      "text": "టాంగ్రామ్ అనేది ఏడు చదునైన ఆకారాలతో తయారు చేయబడిన పజిల్. మొత్తం ఏడు ముక్కలను అతివ్యాప్తి చెందకుండా ఆకారాన్ని రూపొందించడానికి అమర్చండి. రెండు పెద్ద త్రిభుజాలతో ప్రారంభించండి, ఆపై వాటి చుట్టూ ఉన్న చిన్న ముక్కలను అమర్చండి.",
+      "audio": "audio/tangram_te.mp3"
+    },
+    "Tamil": {
+      "text": "டாங்கிராம் என்பது ஏழு தட்டையான வடிவங்களால் ஆன ஒரு புதிர். ஏழு துண்டுகளையும் ஒன்றுடன் ஒன்று இணைக்காமல் ஒரு வடிவத்தை அமைக்கவும். இரண்டு பெரிய முக்கோணங்களுடன் தொடங்கவும், பின்னர் அவற்றைச் சுற்றி சிறிய துண்டுகளை பொருத்தவும்.",
+      "audio": "audio/tangram_ta.mp3"
+    },
+    "Kannada": {
+      "text": "ಟ್ಯಾಂಗ್ರಾಮ್ ಏಳು ಚಪ್ಪಟೆ ಆಕಾರಗಳಿಂದ ಮಾಡಲ್ಪಟ್ಟ ಒಂದು ಒಗಟು. ಎಲ್ಲಾ ಏಳು ತುಣುಕುಗಳನ್ನು ಅತಿಕ್ರಮಿಸದೆ ಆಕಾರವನ್ನು ರೂಪಿಸಲು ಜೋಡಿಸಿ. ಎರಡು ದೊಡ್ಡ ತ್ರಿಕೋನಗಳೊಂದಿಗೆ ಪ್ರಾರಂಭಿಸಿ, ನಂತರ ಅವುಗಳ ಸುತ್ತಲೂ ಸಣ್ಣ ತುಂಡುಗಳನ್ನು ಹೊಂದಿಸಿ.",
+      "audio": "audio/tangram_kn.mp3"
+    },
+    "Malayalam": {
+      "text": "ഏഴ് പരന്ന രൂപങ്ങൾ കൊണ്ട് നിർമ്മിച്ച ഒരു പസിൽ ആണ് ടാൻഗ്രാം. ഏഴ് കഷണങ്ങളും ഓവർലാപ്പ് ചെയ്യാതെ ഒരു ആകൃതി രൂപപ്പെടുത്താൻ ക്രമീകരിക്കുക. രണ്ട് വലിയ ത്രികോണങ്ങളിൽ നിന്ന് ആരംഭിക്കുക, തുടർന്ന് അവയ്ക്ക് ചുറ്റുമുള്ള ചെറിയ കഷണങ്ങൾ ഘടിപ്പിക്കുക.",
+      "audio": "audio/tangram_ml.mp3"
+    },
+    "Bengali": {
+      "text": "ট্যাংগ্রাম হল সাতটি সমতল আকৃতি দিয়ে তৈরি একটি ধাঁধা। তাদের ওভারল্যাপ না করে একটি আকৃতি তৈরি করার জন্য সমস্ত সাতটি টুকরো সাজান। দুটি বড় ত্রিভুজ দিয়ে শুরু করুন, তারপরে তাদের চারপাশে ছোট ছোট টুকরোগুলি ফিট করুন।",
+      "audio": "audio/tangram_bn.mp3"
+    },
+    "Marathi": {
+      "text": "टँग्राम हे सात सपाट आकारांचे बनवलेले कोडे आहे. आच्छादित न करता एक आकार तयार करण्यासाठी सर्व सात तुकडे व्यवस्थित करा. दोन मोठ्या त्रिकोणांपासून प्रारंभ करा, नंतर त्यांच्या सभोवतालचे लहान तुकडे फिट करा.",
+      "audio": "audio/tangram_mr.mp3"
+    },
+    "Gujarati": {
+      "text": "ટેન્ગ્રામ એ સાત સપાટ આકારની બનેલી પઝલ છે. બધા સાત ટુકડાઓને ઓવરલેપ કર્યા વિના આકાર બનાવવા માટે ગોઠવો. બે મોટા ત્રિકોણથી પ્રારંભ કરો, પછી તેમની આસપાસના નાના ટુકડાઓ ફિટ કરો.",
+      "audio": "audio/tangram_gu.mp3"
+    },
+    "Punjabi": {
+      "text": "ਟੈਂਗਰਾਮ ਸੱਤ ਸਮਤਲ ਆਕਾਰਾਂ ਦੀ ਬਣੀ ਇੱਕ ਬੁਝਾਰਤ ਹੈ। ਸਾਰੇ ਸੱਤ ਟੁਕੜਿਆਂ ਨੂੰ ਓਵਰਲੈਪ ਕੀਤੇ ਬਿਨਾਂ ਇੱਕ ਆਕਾਰ ਬਣਾਉਣ ਲਈ ਵਿਵਸਥਿਤ ਕਰੋ। ਦੋ ਵੱਡੇ ਤਿਕੋਣਾਂ ਨਾਲ ਸ਼ੁਰੂ ਕਰੋ, ਫਿਰ ਉਹਨਾਂ ਦੇ ਆਲੇ ਦੁਆਲੇ ਛੋਟੇ ਟੁਕੜਿਆਂ ਨੂੰ ਫਿੱਟ ਕਰੋ।",
+      "audio": "audio/tangram_pa.mp3"
+    },
+    "Urdu": {
+      "text": "Tangram سات فلیٹ شکلوں سے بنا ایک پہیلی ہے۔ تمام سات ٹکڑوں کو اوور لیپ کیے بغیر ایک شکل بنانے کے لیے ترتیب دیں۔ دو بڑے مثلث کے ساتھ شروع کریں، پھر ان کے ارد گرد چھوٹے ٹکڑوں کو فٹ کریں.",
+      "audio": "audio/tangram_ur.mp3"
+    },
+    "Nepali": {
+      "text": "Tangram सात समतल आकारहरू बनेको पजल हो। सबै सात टुक्राहरूलाई ओभरल्याप नगरी आकार बनाउन मिलाउनुहोस्। दुई ठूला त्रिकोणहरूसँग सुरु गर्नुहोस्, त्यसपछि तिनीहरूको वरिपरि साना टुक्राहरू फिट गर्नुहोस्।",
+      "audio": "audio/tangram_ne.mp3"
+    },
+    "Spanish": {
+      "text": "Tangram es un rompecabezas formado por siete formas planas. Coloca las siete piezas para formar una forma sin superponerlas. Comienza con los dos triángulos grandes y luego coloca las piezas más pequeñas alrededor de ellos.",
+      "audio": "audio/tangram_es.mp3"
+    },
+    "French": {
+      "text": "Tangram est un puzzle composé de sept formes plates. Disposez les sept pièces pour former une forme sans les chevaucher. Commencez par les deux grands triangles, puis placez les plus petits morceaux autour d'eux.",
+      "audio": "audio/tangram_fr.mp3"
+    },
+    "German": {
+      "text": "Tangram ist ein Puzzle aus sieben flachen Formen. Ordnen Sie alle sieben Teile so an, dass sie eine Form bilden, ohne sie zu überlappen. Beginnen Sie mit den beiden großen Dreiecken und passen Sie dann die kleineren Teile darum herum an.",
+      "audio": "audio/tangram_de.mp3"
+    },
+    "Italian": {
+      "text": "Tangram è un puzzle composto da sette forme piatte. Disporre tutti e sette i pezzi per formare una forma senza sovrapporli. Inizia con i due triangoli grandi, quindi adatta i pezzi più piccoli attorno ad essi.",
+      "audio": "audio/tangram_it.mp3"
+    },
+    "Portuguese": {
+      "text": "Tangram é um quebra-cabeça composto por sete formas planas. Organize todas as sete peças para formar uma forma sem sobrepô-las. Comece com os dois triângulos grandes e depois encaixe as peças menores ao redor deles.",
+      "audio": "audio/tangram_pt.mp3"
+    },
+    "Russian": {
+      "text": "Танграм — головоломка, состоящая из семи плоских фигур. Расположите все семь частей так, чтобы они образовали фигуру, не перекрывая их. Начните с двух больших треугольников, затем расположите вокруг них кусочки поменьше.",
+      "audio": "audio/tangram_ru.mp3"
+    },
+    "Arabic": {
+      "text": "Tangram عبارة عن لغز مكون من سبعة أشكال مسطحة. قم بترتيب القطع السبع لتكوين شكل دون تداخلها. ابدأ بالمثلثين الكبيرين، ثم قم بتركيب القطع الأصغر حولهما.",
+      "audio": "audio/tangram_ar.mp3"
+    },
+    "Chinese (Simplified)": {
+      "text": "七巧板是由七个平面形状组成的拼图。将所有七块排列成一个形状，不要重叠。从两个大三角形开始，然后在它们周围安装较小的部分。",
+      "audio": "audio/tangram_zh-CN.mp3"
+    },
+    "Japanese": {
+      "text": "タングラムは7つの平面的な図形で構成されるパズルです。 7つのピースを重ならないように並べて形を作ります。 2 つの大きな三角形から始めて、その周りに小さな部分を取り付けます。",
+      "audio": "audio/tangram_ja.mp3"
+    },
+    "Korean": {
+      "text": "탱그램은 일곱 개의 평면 모양으로 만든 퍼즐입니다. 7개의 조각을 모두 겹치지 않게 배열하여 모양을 만듭니다. 두 개의 큰 삼각형으로 시작한 다음 그 주위에 작은 조각을 맞춥니다.",
+      "audio": "audio/tangram_ko.mp3"
+    },
+    "Indonesian": {
+      "text": "Tangram adalah teka-teki yang terbuat dari tujuh bentuk datar. Susun ketujuh bagian untuk membentuk suatu bentuk tanpa tumpang tindih. Mulailah dengan dua segitiga besar, lalu paskan potongan-potongan kecil di sekelilingnya.",
+      "audio": "audio/tangram_id.mp3"
+    },
+    "Vietnamese": {
+      "text": "Tangram là một trò chơi xếp hình được tạo thành từ bảy hình dạng phẳng. Sắp xếp tất cả bảy mảnh để tạo thành một hình dạng mà không chồng lên nhau. Bắt đầu với hai hình tam giác lớn, sau đó ghép các mảnh nhỏ hơn xung quanh chúng.",
+      "audio": "audio/tangram_vi.mp3"
+    },
+    "Thai": {
+      "text": "Tangram เป็นปริศนาที่ทำจากรูปทรงแบนเจ็ดรูปทรง จัดเรียงทั้งเจ็ดชิ้นให้เป็นรูปร่างโดยไม่ทับซ้อนกัน เริ่มต้นด้วยสามเหลี่ยมใหญ่สองอัน จากนั้นนำชิ้นเล็กๆ มาวางรอบๆ",
+      "audio": "audio/tangram_th.mp3"
+    },
+    "Turkish": {
+      "text": "Tangram yedi düz şekilden oluşan bir bulmacadır. Yedi parçanın hepsini üst üste binmeden bir şekil oluşturacak şekilde düzenleyin. İki büyük üçgenle başlayın, ardından daha küçük parçaları etraflarına yerleştirin.",
+      "audio": "audio/tangram_tr.mp3"
+    },
+    "Dutch": {
+      "text": "Tangram is een puzzel gemaakt van zeven platte vormen. Schik alle zeven stukken zodat ze een vorm vormen zonder ze te overlappen. Begin met de twee grote driehoeken en plaats vervolgens de kleinere stukken eromheen.",
+      "audio": "audio/tangram_nl.mp3"
+    },
+    "Polish": {
+      "text": "Tangram to układanka złożona z siedmiu płaskich kształtów. Ułóż wszystkie siedem elementów tak, aby utworzyły kształt bez nakładania się na nie. Zacznij od dwóch dużych trójkątów, a następnie dopasuj wokół nich mniejsze elementy.",
+      "audio": "audio/tangram_pl.mp3"
+    },
+    "Ukrainian": {
+      "text": "Танграм - це головоломка з семи плоских форм. Розташуйте всі сім частин, щоб утворити форму, не накладаючи їх один на одного. Почніть з двох великих трикутників, а потім об’єднайте менші частини навколо них.",
+      "audio": "audio/tangram_uk.mp3"
+    },
+    "Greek": {
+      "text": "Το Tangram είναι ένα παζλ φτιαγμένο από επτά επίπεδα σχήματα. Τακτοποιήστε και τα επτά κομμάτια ώστε να σχηματίσουν ένα σχήμα χωρίς να τα επικαλύπτετε. Ξεκινήστε με τα δύο μεγάλα τρίγωνα και στη συνέχεια τοποθετήστε τα μικρότερα κομμάτια γύρω τους.",
+      "audio": "audio/tangram_el.mp3"
+    },
+    "Hebrew": {
+      "text": "טנגרם הוא פאזל העשוי משבע צורות שטוחות. מסדרים את כל שבעת החלקים כדי ליצור צורה מבלי לחפוף אותם. התחל עם שני המשולשים הגדולים, ואז התאימו את החלקים הקטנים יותר סביבם.",
+      "audio": "audio/tangram_iw.mp3"
+    },
+    "Swahili": {
+      "text": "Tangram ni fumbo linaloundwa na maumbo saba bapa. Panga vipande vyote saba ili kuunda umbo bila kuingiliana nao. Anza na pembetatu mbili kubwa, kisha ufanane na vipande vidogo vilivyozunguka.",
+      "audio": "audio/tangram_sw.mp3"
+    },
+    "Filipino": {
+      "text": "Ang Tangram ay isang palaisipan na gawa sa pitong patag na hugis. Ayusin ang lahat ng pitong piraso upang bumuo ng isang hugis nang hindi nagsasapawan sa kanila. Magsimula sa dalawang malalaking tatsulok, pagkatapos ay magkasya ang mas maliliit na piraso sa paligid nila.",
+      "audio": "audio/tangram_tl.mp3"
+    },
+    "Malay": {
+      "text": "Tangram ialah teka-teki yang diperbuat daripada tujuh bentuk rata. Susun kesemua tujuh keping untuk membentuk bentuk tanpa bertindih. Mulakan dengan dua segi tiga besar, kemudian muatkan kepingan yang lebih kecil di sekelilingnya.",
+      "audio": "audio/tangram_ms.mp3"
+    },
+    "Romanian": {
+      "text": "Tangram este un puzzle format din șapte forme plate. Aranjați toate cele șapte bucăți pentru a forma o formă fără a le suprapune. Începeți cu cele două triunghiuri mari, apoi potriviți piesele mai mici în jurul lor.",
+      "audio": "audio/tangram_ro.mp3"
+    }
+  },
+  "Judo (toy)": {
+    "English": {
+      "text": "This Judo toy teaches balance and grip. Stand the two figures facing each other. Press the levers to make them grip, and tip your opponent off balance to win the round.",
+      "audio": "audio/judo_en.mp3"
+    },
+    "Hindi": {
+      "text": "यह जूडो खिलौना संतुलन और पकड़ सिखाता है। दोनों आकृतियों को एक-दूसरे के सामने खड़ा करें। लीवर को पकड़ने के लिए दबाएं, और राउंड जीतने के लिए अपने प्रतिद्वंद्वी का संतुलन बिगाड़ दें।",
+      "audio": "audio/judo_hi.mp3"
+    },
+    "Telugu": {
+      "text": "ఈ జూడో బొమ్మ సమతుల్యత మరియు పట్టును బోధిస్తుంది. రెండు బొమ్మలు ఒకదానికొకటి ఎదురుగా నిలబడండి. మీ ప్రత్యర్థిని పట్టుకునేలా చేయడానికి మీటలను నొక్కండి మరియు రౌండ్‌లో గెలవడానికి మీ ప్రత్యర్థిని బ్యాలెన్స్ ఆఫ్ చేయండి.",
+      "audio": "audio/judo_te.mp3"
+    },
+    "Tamil": {
+      "text": "இந்த ஜூடோ பொம்மை சமநிலை மற்றும் பிடியை கற்றுக்கொடுக்கிறது. இரண்டு உருவங்களும் ஒன்றையொன்று எதிர்நோக்கி நிற்கவும். நெம்புகோல்களைப் பிடிக்க அவற்றை அழுத்தவும், மேலும் சுற்றில் வெற்றிபெற உங்கள் எதிராளியை சமநிலையிலிருந்து விலக்கவும்.",
+      "audio": "audio/judo_ta.mp3"
+    },
+    "Kannada": {
+      "text": "ಈ ಜೂಡೋ ಆಟಿಕೆ ಸಮತೋಲನ ಮತ್ತು ಹಿಡಿತವನ್ನು ಕಲಿಸುತ್ತದೆ. ಎರಡು ಅಂಕಿಗಳನ್ನು ಪರಸ್ಪರ ಎದುರಿಸಿ ನಿಂತುಕೊಳ್ಳಿ. ಅವುಗಳನ್ನು ಹಿಡಿತದಲ್ಲಿಡಲು ಲಿವರ್‌ಗಳನ್ನು ಒತ್ತಿರಿ ಮತ್ತು ಸುತ್ತನ್ನು ಗೆಲ್ಲಲು ನಿಮ್ಮ ಎದುರಾಳಿಯನ್ನು ಸಮತೋಲನದಿಂದ ದೂರವಿಡಿ.",
+      "audio": "audio/judo_kn.mp3"
+    },
+    "Malayalam": {
+      "text": "ഈ ജൂഡോ കളിപ്പാട്ടം സമനിലയും പിടിയും പഠിപ്പിക്കുന്നു. രണ്ട് രൂപങ്ങൾ പരസ്പരം അഭിമുഖമായി നിൽക്കുക. ലിവറുകൾ പിടിക്കാൻ അവ അമർത്തുക, ഒപ്പം റൗണ്ട് വിജയിക്കാൻ നിങ്ങളുടെ എതിരാളിയെ ബാലൻസ് ഓഫ് ചെയ്യുക.",
+      "audio": "audio/judo_ml.mp3"
+    },
+    "Bengali": {
+      "text": "এই জুডো খেলনা ভারসাম্য এবং গ্রিপ শেখায়। দুটি চিত্র একে অপরের মুখোমুখি দাঁড়ান। লিভারগুলিকে গ্রিপ করতে টিপুন এবং রাউন্ড জেতার জন্য আপনার প্রতিপক্ষকে ব্যালেন্স বন্ধ করে দিন।",
+      "audio": "audio/judo_bn.mp3"
+    },
+    "Marathi": {
+      "text": "हे ज्युडो खेळणे संतुलन आणि पकड शिकवते. दोन आकृत्या समोरासमोर उभे करा. त्यांना पकडण्यासाठी लीव्हर दाबा आणि फेरी जिंकण्यासाठी तुमच्या प्रतिस्पर्ध्याला बॅलन्स बंद करा.",
+      "audio": "audio/judo_mr.mp3"
+    },
+    "Gujarati": {
+      "text": "આ જુડો રમકડું સંતુલન અને પકડ શીખવે છે. બે આકૃતિઓ એકબીજાની સામે ઊભા રહો. લીવર્સને પકડવા માટે દબાવો અને રાઉન્ડ જીતવા માટે તમારા પ્રતિસ્પર્ધીને બેલેન્સથી દૂર રાખો.",
+      "audio": "audio/judo_gu.mp3"
+    },
+    "Punjabi": {
+      "text": "ਇਹ ਜੂਡੋ ਖਿਡੌਣਾ ਸੰਤੁਲਨ ਅਤੇ ਪਕੜ ਸਿਖਾਉਂਦਾ ਹੈ। ਦੋ ਅੰਕੜਿਆਂ ਨੂੰ ਇੱਕ ਦੂਜੇ ਦੇ ਸਾਹਮਣੇ ਖੜੇ ਕਰੋ। ਉਹਨਾਂ ਨੂੰ ਪਕੜਨ ਲਈ ਲੀਵਰਾਂ ਨੂੰ ਦਬਾਓ, ਅਤੇ ਗੇੜ ਜਿੱਤਣ ਲਈ ਆਪਣੇ ਵਿਰੋਧੀ ਨੂੰ ਸੰਤੁਲਨ ਬੰਦ ਕਰੋ।",
+      "audio": "audio/judo_pa.mp3"
+    },
+    "Urdu": {
+      "text": "یہ جوڈو کھلونا توازن اور گرفت سکھاتا ہے۔ دونوں شکلوں کو ایک دوسرے کے آمنے سامنے رکھیں۔ لیورز کو اپنی گرفت میں لانے کے لیے دبائیں، اور راؤنڈ جیتنے کے لیے اپنے حریف کو بیلنس سے دور رکھیں۔",
+      "audio": "audio/judo_ur.mp3"
+    },
+    "Nepali": {
+      "text": "यो जुडो खेलौना सन्तुलन र पकड सिकाउँछ। दुईवटा आकृतिहरू एकअर्काको सामना गर्दै उभिनुहोस्। तिनीहरूलाई पकड गर्न लीभरहरू थिच्नुहोस्, र राउन्ड जित्नको लागि आफ्नो विपक्षीलाई ब्यालेन्स बन्द गर्नुहोस्।",
+      "audio": "audio/judo_ne.mp3"
+    },
+    "Spanish": {
+      "text": "Este juguete de Judo enseña equilibrio y agarre. Coloca las dos figuras una frente a la otra. Presiona las palancas para que se agarren y haz que tu oponente pierda el equilibrio para ganar la ronda.",
+      "audio": "audio/judo_es.mp3"
+    },
+    "French": {
+      "text": "Ce jouet de judo enseigne l'équilibre et la préhension. Placez les deux personnages face à face. Appuyez sur les leviers pour les faire saisir et déséquilibrez votre adversaire pour remporter la manche.",
+      "audio": "audio/judo_fr.mp3"
+    },
+    "German": {
+      "text": "Dieses Judo-Spielzeug lehrt Gleichgewicht und Griffigkeit. Stellen Sie die beiden Figuren einander gegenüber. Drücken Sie die Hebel, damit sie greifen, und bringen Sie Ihren Gegner aus dem Gleichgewicht, um die Runde zu gewinnen.",
+      "audio": "audio/judo_de.mp3"
+    },
+    "Italian": {
+      "text": "Questo giocattolo da Judo insegna l'equilibrio e la presa. Metti le due figure una di fronte all'altra. Premi le leve per farle presa e fai perdere l'equilibrio al tuo avversario per vincere il round.",
+      "audio": "audio/judo_it.mp3"
+    },
+    "Portuguese": {
+      "text": "Este brinquedo de Judô ensina equilíbrio e aderência. Coloque as duas figuras de frente uma para a outra. Pressione as alavancas para agarrá-las e desequilibre seu oponente para vencer a rodada.",
+      "audio": "audio/judo_pt.mp3"
+    },
+    "Russian": {
+      "text": "Эта игрушка для дзюдо учит балансу и хватке. Поставьте две фигуры лицом друг к другу. Нажимайте на рычаги, чтобы они схватились, и выведите противника из равновесия, чтобы выиграть раунд.",
+      "audio": "audio/judo_ru.mp3"
+    },
+    "Arabic": {
+      "text": "لعبة الجودو هذه تعلم التوازن والقبضة. قف الرقمين في مواجهة بعضهما البعض. اضغط على الرافعات لتتمكن من الإمساك بها، وأخل بتوازن خصمك للفوز بالجولة.",
+      "audio": "audio/judo_ar.mp3"
+    },
+    "Chinese (Simplified)": {
+      "text": "这款柔道玩具可以教授平衡和握力。两个人物面对面站立。按下控制杆使其抓紧，并使对手失去平衡以赢得回合。",
+      "audio": "audio/judo_zh-CN.mp3"
+    },
+    "Japanese": {
+      "text": "この柔道おもちゃはバランスと握力を養います。 2 人の人物を向かい合って立てます。レバーを押してレバーを握り、対戦相手のバランスを崩してラウンドに勝ちます。",
+      "audio": "audio/judo_ja.mp3"
+    },
+    "Korean": {
+      "text": "이 유도 장난감은 균형과 그립력을 가르칩니다. 두 인물을 서로 마주보게 세우세요. 레버를 눌러 그립을 만들고 상대의 균형을 무너뜨려 라운드에서 승리하세요.",
+      "audio": "audio/judo_ko.mp3"
+    },
+    "Indonesian": {
+      "text": "Mainan Judo ini mengajarkan keseimbangan dan cengkeraman. Berdirilah kedua sosok itu saling berhadapan. Tekan tuas untuk membuat pegangannya, dan membuat lawan kehilangan keseimbangan untuk memenangkan ronde.",
+      "audio": "audio/judo_id.mp3"
+    },
+    "Vietnamese": {
+      "text": "Đồ chơi Judo này dạy giữ thăng bằng và độ bám. Đứng hai nhân vật đối diện nhau. Nhấn các đòn bẩy để khiến chúng bám chặt và khiến đối thủ mất thăng bằng để giành chiến thắng trong vòng đấu.",
+      "audio": "audio/judo_vi.mp3"
+    },
+    "Thai": {
+      "text": "ของเล่นยูโดชิ้นนี้สอนเรื่องการทรงตัวและการยึดเกาะ ยืนร่างทั้งสองหันหน้าเข้าหากัน กดคันโยกเพื่อให้พวกมันยึดเกาะ และทำให้คู่ต่อสู้ของคุณเสียสมดุลเพื่อชนะรอบนั้น",
+      "audio": "audio/judo_th.mp3"
+    },
+    "Turkish": {
+      "text": "Bu Judo oyuncağı dengeyi ve kavramayı öğretir. İki figürü birbirine bakacak şekilde ayakta durun. Tutmalarını sağlamak için kollara basın ve raundu kazanmak için rakibinizin dengesini bozun.",
+      "audio": "audio/judo_tr.mp3"
+    },
+    "Dutch": {
+      "text": "Dit judospeelgoed leert balans en grip. Zet de twee figuren tegenover elkaar. Druk op de hendels om ze grip te geven en breng je tegenstander uit balans om de ronde te winnen.",
+      "audio": "audio/judo_nl.mp3"
+    },
+    "Polish": {
+      "text": "Ta zabawka do judo uczy równowagi i chwytu. Ustaw dwie postacie naprzeciw siebie. Naciśnij dźwignie, aby je uchwycić, i wytrąć przeciwnika z równowagi, aby wygrać rundę.",
+      "audio": "audio/judo_pl.mp3"
+    },
+    "Ukrainian": {
+      "text": "Ця іграшка для дзюдо навчає рівноваги та хвата. Встаньте дві фігури обличчям одна до одної. Натисніть на важелі, щоб вони зчепилися, і втратьте опонента з рівноваги, щоб виграти раунд.",
+      "audio": "audio/judo_uk.mp3"
+    },
+    "Greek": {
+      "text": "Αυτό το παιχνίδι τζούντο διδάσκει ισορροπία και κράτημα. Σταθείτε οι δύο φιγούρες η μια απέναντι στην άλλη. Πιέστε τους μοχλούς για να τους κρατήσετε και ανατρέψτε τον αντίπαλό σας από την ισορροπία για να κερδίσετε τον γύρο.",
+      "audio": "audio/judo_el.mp3"
+    },
+    "Hebrew": {
+      "text": "צעצוע ג'ודו זה מלמד שיווי משקל ואחיזה. העמידו את שתי הדמויות זו מול זו. לחץ על הידיות כדי לגרום להם לאחוז, ולהטות את היריב שלך מאיזון כדי לנצח בסיבוב.",
+      "audio": "audio/judo_iw.mp3"
+    },
+    "Swahili": {
+      "text": "Toy hii ya Judo inafundisha usawa na mtego. Simama takwimu mbili zikikabiliana. Bonyeza viunzi ili vishike, na mchochee mpinzani wako ashinde raundi.",
+      "audio": "audio/judo_sw.mp3"
+    },
+    "Filipino": {
+      "text": "Ang laruang Judo na ito ay nagtuturo ng balanse at mahigpit na pagkakahawak. Itayo ang dalawang pigura nang magkaharap. Pindutin ang mga lever upang mahawakan ang mga ito, at i-off ang balanse ng iyong kalaban upang manalo sa round.",
+      "audio": "audio/judo_tl.mp3"
+    },
+    "Malay": {
+      "text": "Mainan Judo ini mengajar keseimbangan dan cengkaman. Berdiri dua figura menghadap satu sama lain. Tekan tuas untuk menjadikannya cengkaman, dan hujung lawan anda hilang keseimbangan untuk memenangi pusingan.",
+      "audio": "audio/judo_ms.mp3"
+    },
+    "Romanian": {
+      "text": "Această jucărie Judo învață echilibrul și aderența. Stați cele două figuri unul față de celălalt. Apăsați pârghiile pentru a le face să se prindă și înclinați adversarul în dezechilibru pentru a câștiga runda.",
+      "audio": "audio/judo_ro.mp3"
+    }
+  },
+  "Building Blocks (toy)": {
+    "English": {
+      "text": "Connect the blocks by pressing them firmly together. Build towers, houses or any shape you like. To take apart, gently twist and pull the blocks.",
+      "audio": "audio/building_blocks_en.mp3"
+    },
+    "Hindi": {
+      "text": "ब्लॉकों को एक साथ मजबूती से दबाकर कनेक्ट करें। टावर, घर या अपनी पसंद का कोई भी आकार बनाएं। अलग करने के लिए, ब्लॉकों को धीरे से मोड़ें और खींचें।",
+      "audio": "audio/building_blocks_hi.mp3"
+    },
+    "Telugu": {
+      "text": "బ్లాక్‌లను గట్టిగా నొక్కడం ద్వారా వాటిని కనెక్ట్ చేయండి. టవర్లు, ఇళ్లు లేదా మీకు నచ్చిన ఆకారాన్ని నిర్మించుకోండి. వేరు చేయడానికి, శాంతముగా ట్విస్ట్ మరియు బ్లాక్స్ లాగండి.",
+      "audio": "audio/building_blocks_te.mp3"
+    },
+    "Tamil": {
+      "text": "தொகுதிகளை ஒன்றாக அழுத்துவதன் மூலம் அவற்றை இணைக்கவும். கோபுரங்கள், வீடுகள் அல்லது நீங்கள் விரும்பும் எந்த வடிவத்தையும் உருவாக்குங்கள். பிரிக்க, மெதுவாக திருப்ப மற்றும் தொகுதிகள் இழுக்க.",
+      "audio": "audio/building_blocks_ta.mp3"
+    },
+    "Kannada": {
+      "text": "ಬ್ಲಾಕ್ಗಳನ್ನು ಒಟ್ಟಿಗೆ ದೃಢವಾಗಿ ಒತ್ತುವ ಮೂಲಕ ಅವುಗಳನ್ನು ಸಂಪರ್ಕಿಸಿ. ಗೋಪುರಗಳು, ಮನೆಗಳು ಅಥವಾ ನೀವು ಇಷ್ಟಪಡುವ ಯಾವುದೇ ಆಕಾರವನ್ನು ನಿರ್ಮಿಸಿ. ಬೇರ್ಪಡಿಸಲು, ನಿಧಾನವಾಗಿ ಟ್ವಿಸ್ಟ್ ಮಾಡಿ ಮತ್ತು ಬ್ಲಾಕ್ಗಳನ್ನು ಎಳೆಯಿರಿ.",
+      "audio": "audio/building_blocks_kn.mp3"
+    },
+    "Malayalam": {
+      "text": "ദൃഢമായി ഒന്നിച്ച് അമർത്തി ബ്ലോക്കുകൾ ബന്ധിപ്പിക്കുക. ടവറുകൾ, വീടുകൾ അല്ലെങ്കിൽ നിങ്ങൾ ഇഷ്ടപ്പെടുന്ന ഏതെങ്കിലും ആകൃതി നിർമ്മിക്കുക. വേർപെടുത്താൻ, ബ്ലോക്കുകൾ സൌമ്യമായി വളച്ചൊടിച്ച് വലിക്കുക.",
+      "audio": "audio/building_blocks_ml.mp3"
+    },
+    "Bengali": {
+      "text": "দৃঢ়ভাবে একসাথে টিপে ব্লকগুলিকে সংযুক্ত করুন। টাওয়ার, বাড়ি বা আপনার পছন্দ মতো যে কোনও আকার তৈরি করুন। আলাদা করতে, আস্তে আস্তে মোচড় দিয়ে ব্লকগুলি টানুন।",
+      "audio": "audio/building_blocks_bn.mp3"
+    },
+    "Marathi": {
+      "text": "ब्लॉक्स एकमेकांना घट्टपणे दाबून कनेक्ट करा. टॉवर्स, घरे किंवा तुम्हाला आवडणारा कोणताही आकार तयार करा. वेगळे करण्यासाठी, हळूवारपणे पिळणे आणि ब्लॉक्स खेचा.",
+      "audio": "audio/building_blocks_mr.mp3"
+    },
+    "Gujarati": {
+      "text": "બ્લોક્સને મજબૂત રીતે એકસાથે દબાવીને કનેક્ટ કરો. ટાવર, ઘર અથવા તમને ગમે તે કોઈપણ આકાર બનાવો. અલગ કરવા માટે, ધીમેધીમે ટ્વિસ્ટ કરો અને બ્લોક્સને ખેંચો.",
+      "audio": "audio/building_blocks_gu.mp3"
+    },
+    "Punjabi": {
+      "text": "ਬਲਾਕਾਂ ਨੂੰ ਮਜ਼ਬੂਤੀ ਨਾਲ ਦਬਾ ਕੇ ਉਹਨਾਂ ਨੂੰ ਜੋੜੋ। ਟਾਵਰ, ਘਰ ਜਾਂ ਕੋਈ ਵੀ ਸ਼ਕਲ ਬਣਾਓ ਜੋ ਤੁਸੀਂ ਪਸੰਦ ਕਰਦੇ ਹੋ। ਵੱਖ ਕਰਨ ਲਈ, ਹੌਲੀ-ਹੌਲੀ ਮੋੜੋ ਅਤੇ ਬਲਾਕਾਂ ਨੂੰ ਖਿੱਚੋ।",
+      "audio": "audio/building_blocks_pa.mp3"
+    },
+    "Urdu": {
+      "text": "بلاکس کو ایک ساتھ مضبوطی سے دبانے سے جوڑیں۔ ٹاورز، مکانات یا اپنی پسند کی کوئی بھی شکل بنائیں۔ الگ کرنے کے لیے، آہستہ سے مڑیں اور بلاکس کو کھینچیں۔",
+      "audio": "audio/building_blocks_ur.mp3"
+    },
+    "Nepali": {
+      "text": "ब्लकहरूलाई बलियो रूपमा थिचेर जडान गर्नुहोस्। टावरहरू, घरहरू वा तपाईंलाई मनपर्ने कुनै पनि आकार बनाउनुहोस्। अलग गर्न, बिस्तारै घुमाउनुहोस् र ब्लकहरू तान्नुहोस्।",
+      "audio": "audio/building_blocks_ne.mp3"
+    },
+    "Spanish": {
+      "text": "Conecte los bloques presionándolos firmemente entre sí. Construye torres, casas o cualquier forma que quieras. Para desmontar, gire y tire suavemente de los bloques.",
+      "audio": "audio/building_blocks_es.mp3"
+    },
+    "French": {
+      "text": "Connectez les blocs en les pressant fermement ensemble. Construisez des tours, des maisons ou toute autre forme que vous aimez. Pour démonter, tournez et tirez doucement les blocs.",
+      "audio": "audio/building_blocks_fr.mp3"
+    },
+    "German": {
+      "text": "Verbinden Sie die Blöcke, indem Sie sie fest zusammendrücken. Bauen Sie Türme, Häuser oder jede beliebige Form. Zum Zerlegen die Blöcke vorsichtig drehen und ziehen.",
+      "audio": "audio/building_blocks_de.mp3"
+    },
+    "Italian": {
+      "text": "Collega i blocchi premendoli saldamente insieme. Costruisci torri, case o qualsiasi forma tu voglia. Per smontare, ruotare delicatamente e tirare i blocchi.",
+      "audio": "audio/building_blocks_it.mp3"
+    },
+    "Portuguese": {
+      "text": "Conecte os blocos pressionando-os firmemente. Construa torres, casas ou qualquer formato que desejar. Para desmontar, gire e puxe suavemente os blocos.",
+      "audio": "audio/building_blocks_pt.mp3"
+    },
+    "Russian": {
+      "text": "Соедините блоки, плотно прижав их друг к другу. Стройте башни, дома или любую форму, которая вам нравится. Чтобы разобрать, аккуратно поверните и потяните блоки.",
+      "audio": "audio/building_blocks_ru.mp3"
+    },
+    "Arabic": {
+      "text": "قم بتوصيل الكتل عن طريق الضغط عليها بقوة معًا. قم ببناء الأبراج والمنازل أو أي شكل تريده. لتفكيكها، قم بتحريف الكتل وسحبها بلطف.",
+      "audio": "audio/building_blocks_ar.mp3"
+    },
+    "Chinese (Simplified)": {
+      "text": "通过将块牢固地压在一起来连接块。建造塔、房屋或任何你喜欢的形状。要拆开，请轻轻扭转并拉动块。",
+      "audio": "audio/building_blocks_zh-CN.mp3"
+    },
+    "Japanese": {
+      "text": "ブロックをしっかりと押し付けて接続します。塔や家など、好きな形を建てましょう。分解するには、ブロックをゆっくりひねって引っ張ります。",
+      "audio": "audio/building_blocks_ja.mp3"
+    },
+    "Korean": {
+      "text": "블록을 서로 단단히 눌러 연결하세요. 타워, 집 또는 원하는 모양을 만드세요. 분해하려면 블록을 가볍게 비틀고 당기세요.",
+      "audio": "audio/building_blocks_ko.mp3"
+    },
+    "Indonesian": {
+      "text": "Hubungkan balok-balok tersebut dengan menekannya secara kuat. Bangun menara, rumah, atau bentuk apa pun yang Anda suka. Untuk membongkarnya, putar dan tarik balok secara perlahan.",
+      "audio": "audio/building_blocks_id.mp3"
+    },
+    "Vietnamese": {
+      "text": "Kết nối các khối bằng cách ấn chặt chúng lại với nhau. Xây dựng tháp, nhà hoặc bất kỳ hình dạng nào bạn thích. Để tháo rời, nhẹ nhàng vặn và kéo các khối.",
+      "audio": "audio/building_blocks_vi.mp3"
+    },
+    "Thai": {
+      "text": "เชื่อมต่อบล็อกโดยกดให้แน่นเข้าด้วยกัน สร้างหอคอย บ้าน หรือรูปทรงใดๆ ก็ตามที่คุณชอบ หากต้องการแยกออกจากกัน ให้ค่อยๆ บิดและดึงบล็อกออก",
+      "audio": "audio/building_blocks_th.mp3"
+    },
+    "Turkish": {
+      "text": "Blokları birbirine sıkıca bastırarak bağlayın. Kuleler, evler veya istediğiniz herhangi bir şekli inşa edin. Ayırmak için blokları yavaşça çevirin ve çekin.",
+      "audio": "audio/building_blocks_tr.mp3"
+    },
+    "Dutch": {
+      "text": "Verbind de blokken door ze stevig tegen elkaar te drukken. Bouw torens, huizen of welke vorm je maar wilt. Om uit elkaar te halen, draait en trekt u de blokken voorzichtig.",
+      "audio": "audio/building_blocks_nl.mp3"
+    },
+    "Polish": {
+      "text": "Połącz klocki, mocno dociskając je do siebie. Buduj wieże, domy lub dowolny kształt, który lubisz. Aby rozebrać należy delikatnie przekręcić i pociągnąć klocki.",
+      "audio": "audio/building_blocks_pl.mp3"
+    },
+    "Ukrainian": {
+      "text": "З’єднайте блоки, міцно притиснувши їх один до одного. Будуйте вежі, будинки або будь-яку форму, яка вам подобається. Щоб розібрати, обережно покрутіть і потягніть блоки.",
+      "audio": "audio/building_blocks_uk.mp3"
+    },
+    "Greek": {
+      "text": "Συνδέστε τα μπλοκ πιέζοντάς τα σταθερά μεταξύ τους. Φτιάξτε πύργους, σπίτια ή οποιοδήποτε σχήμα σας αρέσει. Για να ξεκολλήσετε, στρίψτε απαλά και τραβήξτε τα κομμάτια.",
+      "audio": "audio/building_blocks_el.mp3"
+    },
+    "Hebrew": {
+      "text": "חבר את הבלוקים על ידי לחיצה שלהם בחוזקה יחד. בנה מגדלים, בתים או כל צורה שתרצה. כדי לפרק, סובב ומושך בעדינות את הבלוקים.",
+      "audio": "audio/building_blocks_iw.mp3"
+    },
+    "Swahili": {
+      "text": "Unganisha vizuizi kwa kuvifunga kwa pamoja. Jenga minara, nyumba au sura yoyote unayopenda. Ili kutenganisha, pindua kwa upole na kuvuta vitalu.",
+      "audio": "audio/building_blocks_sw.mp3"
+    },
+    "Filipino": {
+      "text": "Ikonekta ang mga bloke sa pamamagitan ng pagpindot nang mahigpit sa mga ito. Bumuo ng mga tore, bahay o anumang hugis na gusto mo. Upang maghiwalay, dahan-dahang i-twist at hilahin ang mga bloke.",
+      "audio": "audio/building_blocks_tl.mp3"
+    },
+    "Malay": {
+      "text": "Sambungkan blok dengan menekannya dengan kuat bersama-sama. Bina menara, rumah atau sebarang bentuk yang anda suka. Untuk mengasingkan, putar perlahan-lahan dan tarik bongkah.",
+      "audio": "audio/building_blocks_ms.mp3"
+    },
+    "Romanian": {
+      "text": "Conectați blocurile apăsând-le ferm împreună. Construiți turnuri, case sau orice formă doriți. Pentru a demonta, răsuciți ușor și trageți blocurile.",
+      "audio": "audio/building_blocks_ro.mp3"
+    }
+  },
+  "Spinning Top (toy)": {
+    "English": {
+      "text": "Wind the string tightly around the top. Hold the string end and throw the top down with a quick pull. Practice on a smooth, flat surface.",
+      "audio": "audio/spinning_top_en.mp3"
+    },
+    "Hindi": {
+      "text": "डोरी को शीर्ष के चारों ओर कसकर लपेटें। डोरी के सिरे को पकड़ें और ऊपर को तेजी से खींचकर नीचे फेंकें। चिकनी, सपाट सतह पर अभ्यास करें।",
+      "audio": "audio/spinning_top_hi.mp3"
+    },
+    "Telugu": {
+      "text": "తీగను పైభాగంలో గట్టిగా తిప్పండి. స్ట్రింగ్ ఎండ్‌ను పట్టుకుని, త్వరిత పుల్‌తో పైభాగాన్ని క్రిందికి విసిరేయండి. మృదువైన, చదునైన ఉపరితలంపై ప్రాక్టీస్ చేయండి.",
+      "audio": "audio/spinning_top_te.mp3"
+    },
+    "Tamil": {
+      "text": "சரத்தை மேலே சுற்றி இறுக்கமாக சுழற்றவும். சரத்தின் முடிவைப் பிடித்து, விரைவாக இழுப்பதன் மூலம் மேற்புறத்தை கீழே எறியுங்கள். ஒரு மென்மையான, தட்டையான மேற்பரப்பில் பயிற்சி செய்யுங்கள்.",
+      "audio": "audio/spinning_top_ta.mp3"
+    },
+    "Kannada": {
+      "text": "ಸ್ಟ್ರಿಂಗ್ ಅನ್ನು ಮೇಲ್ಭಾಗದಲ್ಲಿ ಬಿಗಿಯಾಗಿ ಸುತ್ತಿಕೊಳ್ಳಿ. ಸ್ಟ್ರಿಂಗ್ ತುದಿಯನ್ನು ಹಿಡಿದುಕೊಳ್ಳಿ ಮತ್ತು ತ್ವರಿತ ಎಳೆತದೊಂದಿಗೆ ಮೇಲ್ಭಾಗವನ್ನು ಕೆಳಗೆ ಎಸೆಯಿರಿ. ನಯವಾದ, ಸಮತಟ್ಟಾದ ಮೇಲ್ಮೈಯಲ್ಲಿ ಅಭ್ಯಾಸ ಮಾಡಿ.",
+      "audio": "audio/spinning_top_kn.mp3"
+    },
+    "Malayalam": {
+      "text": "മുകളിൽ ചുറ്റിലും സ്ട്രിംഗ് മുറുകെ പിടിക്കുക. സ്ട്രിംഗ് അറ്റത്ത് പിടിച്ച് വേഗത്തിലുള്ള വലിച്ചുകൊണ്ട് മുകൾഭാഗം താഴേക്ക് എറിയുക. മിനുസമാർന്ന, പരന്ന പ്രതലത്തിൽ പരിശീലിക്കുക.",
+      "audio": "audio/spinning_top_ml.mp3"
+    },
+    "Bengali": {
+      "text": "উপরের চারপাশে শক্তভাবে স্ট্রিং বায়ু. স্ট্রিংয়ের শেষটি ধরে রাখুন এবং দ্রুত টান দিয়ে শীর্ষটি নীচে ফেলে দিন। একটি মসৃণ, সমতল পৃষ্ঠে অনুশীলন করুন।",
+      "audio": "audio/spinning_top_bn.mp3"
+    },
+    "Marathi": {
+      "text": "वरच्या भोवती स्ट्रिंग घट्ट वारा. स्ट्रिंगचा शेवट धरून ठेवा आणि द्रुत पुलाने शीर्ष खाली फेकून द्या. गुळगुळीत, सपाट पृष्ठभागावर सराव करा.",
+      "audio": "audio/spinning_top_mr.mp3"
+    },
+    "Gujarati": {
+      "text": "ટોચની આસપાસ સ્ટ્રિંગને ચુસ્તપણે પવન કરો. શબ્દમાળાના અંતને પકડી રાખો અને ઝડપી ખેંચીને ટોચને નીચે ફેંકી દો. એક સરળ, સપાટ સપાટી પર પ્રેક્ટિસ કરો.",
+      "audio": "audio/spinning_top_gu.mp3"
+    },
+    "Punjabi": {
+      "text": "ਸਤਰ ਨੂੰ ਸਿਖਰ ਦੇ ਦੁਆਲੇ ਕੱਸ ਕੇ ਹਵਾ ਦਿਓ। ਸਤਰ ਦੇ ਸਿਰੇ ਨੂੰ ਫੜੋ ਅਤੇ ਇੱਕ ਤੇਜ਼ ਖਿੱਚ ਨਾਲ ਸਿਖਰ ਨੂੰ ਹੇਠਾਂ ਸੁੱਟੋ। ਇੱਕ ਨਿਰਵਿਘਨ, ਸਮਤਲ ਸਤਹ 'ਤੇ ਅਭਿਆਸ ਕਰੋ।",
+      "audio": "audio/spinning_top_pa.mp3"
+    },
+    "Urdu": {
+      "text": "تار کو اوپر کے گرد مضبوطی سے سمیٹیں۔ سٹرنگ کے سرے کو تھامیں اور تیزی سے کھینچ کر اوپر کو نیچے پھینک دیں۔ ہموار، ہموار سطح پر مشق کریں۔",
+      "audio": "audio/spinning_top_ur.mp3"
+    },
+    "Nepali": {
+      "text": "स्ट्रिङलाई माथिको वरिपरि बलियो पार्नुहोस्। स्ट्रिङको अन्त्य होल्ड गर्नुहोस् र द्रुत पुलको साथ शीर्ष तल फ्याँक्नुहोस्। चिल्लो, समतल सतहमा अभ्यास गर्नुहोस्।",
+      "audio": "audio/spinning_top_ne.mp3"
+    },
+    "Spanish": {
+      "text": "Enrolla la cuerda firmemente alrededor de la parte superior. Sostenga el extremo de la cuerda y tire la parte superior hacia abajo con un tirón rápido. Practica sobre una superficie lisa y plana.",
+      "audio": "audio/spinning_top_es.mp3"
+    },
+    "French": {
+      "text": "Enroulez fermement la ficelle autour du haut. Tenez l’extrémité de la ficelle et jetez le haut vers le bas en tirant rapidement. Entraînez-vous sur une surface lisse et plane.",
+      "audio": "audio/spinning_top_fr.mp3"
+    },
+    "German": {
+      "text": "Wickeln Sie die Schnur fest um die Oberseite. Halten Sie das Ende der Schnur fest und werfen Sie das Oberteil mit einem schnellen Zug nach unten. Üben Sie auf einer glatten, ebenen Oberfläche.",
+      "audio": "audio/spinning_top_de.mp3"
+    },
+    "Italian": {
+      "text": "Avvolgi strettamente la corda attorno alla parte superiore. Tieni l'estremità della corda e abbassa la parte superiore con una trazione rapida. Esercitati su una superficie liscia e piana.",
+      "audio": "audio/spinning_top_it.mp3"
+    },
+    "Portuguese": {
+      "text": "Enrole o barbante firmemente em volta do topo. Segure a ponta do barbante e jogue a parte superior para baixo com um puxão rápido. Pratique em uma superfície lisa e plana.",
+      "audio": "audio/spinning_top_pt.mp3"
+    },
+    "Russian": {
+      "text": "Плотно намотайте веревку на верхнюю часть. Возьмите веревку за конец и быстрым рывком бросьте верхнюю часть вниз. Практикуйтесь на гладкой, плоской поверхности.",
+      "audio": "audio/spinning_top_ru.mp3"
+    },
+    "Arabic": {
+      "text": "قم بلف الخيط بإحكام حول الجزء العلوي. أمسك نهاية السلسلة وارمي الجزء العلوي للأسفل بسحب سريع. تدرب على سطح أملس ومستو.",
+      "audio": "audio/spinning_top_ar.mp3"
+    },
+    "Chinese (Simplified)": {
+      "text": "将绳子紧紧地缠绕在顶部。握住绳子末端并快速拉动顶部将其放下。在光滑平坦的表面上练习。",
+      "audio": "audio/spinning_top_zh-CN.mp3"
+    },
+    "Japanese": {
+      "text": "紐を上部にしっかりと巻き付けます。紐の端を持ち、素早く引っ張ってトップを下に投げます。滑らかで平らな面で練習してください。",
+      "audio": "audio/spinning_top_ja.mp3"
+    },
+    "Korean": {
+      "text": "끈을 윗부분에 단단히 감습니다. 끈 끝을 잡고 빠르게 당기면서 윗부분을 아래로 내립니다. 부드럽고 평평한 표면에서 연습하세요.",
+      "audio": "audio/spinning_top_ko.mp3"
+    },
+    "Indonesian": {
+      "text": "Gulung tali dengan erat di bagian atas. Pegang ujung senar dan lemparkan bagian atas ke bawah dengan tarikan cepat. Berlatihlah pada permukaan yang halus dan rata.",
+      "audio": "audio/spinning_top_id.mp3"
+    },
+    "Vietnamese": {
+      "text": "Quấn dây thật chặt quanh đầu. Giữ đầu dây và ném phần trên xuống bằng một cú kéo nhanh. Thực hành trên bề mặt phẳng, nhẵn.",
+      "audio": "audio/spinning_top_vi.mp3"
+    },
+    "Thai": {
+      "text": "พันเชือกรอบด้านบนให้แน่น จับปลายสายไว้แล้วเหวี่ยงสายบนลงมาด้วยการดึงอย่างรวดเร็ว ฝึกบนพื้นผิวที่เรียบและเรียบ",
+      "audio": "audio/spinning_top_th.mp3"
+    },
+    "Turkish": {
+      "text": "İpi üst tarafa sıkıca sarın. İpin ucunu tutun ve hızlı bir şekilde çekerek üst kısmı aşağı doğru atın. Pürüzsüz ve düz bir yüzey üzerinde pratik yapın.",
+      "audio": "audio/spinning_top_tr.mp3"
+    },
+    "Dutch": {
+      "text": "Wikkel het touwtje strak om de bovenkant. Houd het uiteinde van het touw vast en gooi de bovenkant met een snelle ruk naar beneden. Oefen op een glad, vlak oppervlak.",
+      "audio": "audio/spinning_top_nl.mp3"
+    },
+    "Polish": {
+      "text": "Owiń ciasno sznurek wokół góry. Przytrzymaj koniec sznurka i szybkim pociągnięciem opuść górę w dół. Ćwicz na gładkiej, płaskiej powierzchni.",
+      "audio": "audio/spinning_top_pl.mp3"
+    },
+    "Ukrainian": {
+      "text": "Туго намотайте нитку на верхівку. Візьміться за кінець шнурка та швидко потягніть верхню частину вниз. Тренуйтеся на гладкій плоскій поверхні.",
+      "audio": "audio/spinning_top_uk.mp3"
+    },
+    "Greek": {
+      "text": "Τυλίξτε το κορδόνι σφιχτά γύρω από την κορυφή. Κρατήστε το άκρο του κορδονιού και ρίξτε το πάνω μέρος προς τα κάτω με ένα γρήγορο τράβηγμα. Εξασκηθείτε σε μια λεία, επίπεδη επιφάνεια.",
+      "audio": "audio/spinning_top_el.mp3"
+    },
+    "Hebrew": {
+      "text": "סובב את החוט בחוזקה סביב החלק העליון. החזק את קצה החוט וזרוק את החלק העליון למטה במשיכה מהירה. תרגול על משטח חלק ושטוח.",
+      "audio": "audio/spinning_top_iw.mp3"
+    },
+    "Swahili": {
+      "text": "Upepo kamba kwa ukali kuzunguka juu. Shikilia mwisho wa kamba na kutupa juu chini kwa kuvuta haraka. Fanya mazoezi kwenye uso laini, gorofa.",
+      "audio": "audio/spinning_top_sw.mp3"
+    },
+    "Filipino": {
+      "text": "Paikutin nang mahigpit ang string sa itaas. Hawakan ang dulo ng string at ihagis ang tuktok pababa sa isang mabilis na paghila. Magsanay sa isang makinis, patag na ibabaw.",
+      "audio": "audio/spinning_top_tl.mp3"
+    },
+    "Malay": {
+      "text": "Lilitkan tali dengan ketat di sekeliling bahagian atas. Pegang hujung tali dan baling bahagian atas ke bawah dengan tarikan pantas. Berlatih pada permukaan yang licin dan rata.",
+      "audio": "audio/spinning_top_ms.mp3"
+    },
+    "Romanian": {
+      "text": "Înfășurați sforul strâns în jurul vârfului. Țineți capătul șirului și aruncați vârful în jos cu o tragere rapidă. Exersați pe o suprafață netedă, plană.",
+      "audio": "audio/spinning_top_ro.mp3"
+    }
+  },
+  "Power Bank": {
+    "English": {
+      "text": "Charge the power bank fully before first use. Connect your phone using the cable. The lights show the remaining battery. Keep it away from heat and water.",
+      "audio": "audio/power_bank_en.mp3"
+    },
+    "Hindi": {
+      "text": "पहले उपयोग से पहले पावर बैंक को पूरी तरह चार्ज करें। केबल का उपयोग करके अपने फ़ोन को कनेक्ट करें. रोशनी बची हुई बैटरी दिखाती है। इसे गर्मी और पानी से दूर रखें.",
+      "audio": "audio/power_bank_hi.mp3"
+    },
+    "Telugu": {
+      "text": "మొదటి వినియోగానికి ముందు పవర్ బ్యాంక్‌ను పూర్తిగా ఛార్జ్ చేయండి. కేబుల్ ఉపయోగించి మీ ఫోన్‌ను కనెక్ట్ చేయండి. లైట్లు మిగిలిన బ్యాటరీని చూపుతాయి. వేడి మరియు నీటి నుండి దూరంగా ఉంచండి.",
+      "audio": "audio/power_bank_te.mp3"
+    },
+    "Tamil": {
+      "text": "முதல் உபயோகத்திற்கு முன் பவர் பேங்கை முழுமையாக சார்ஜ் செய்யவும். கேபிளைப் பயன்படுத்தி உங்கள் மொபைலை இணைக்கவும். விளக்குகள் மீதமுள்ள பேட்டரியைக் காட்டுகின்றன. வெப்பம் மற்றும் தண்ணீரிலிருந்து அதை விலக்கி வைக்கவும்.",
+      "audio": "audio/power_bank_ta.mp3"
+    },
+    "Kannada": {
+      "text": "ಮೊದಲ ಬಳಕೆಗೆ ಮೊದಲು ಪವರ್ ಬ್ಯಾಂಕ್ ಅನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಚಾರ್ಜ್ ಮಾಡಿ. ಕೇಬಲ್ ಬಳಸಿ ನಿಮ್ಮ ಫೋನ್ ಅನ್ನು ಸಂಪರ್ಕಿಸಿ. ದೀಪಗಳು ಉಳಿದ ಬ್ಯಾಟರಿಯನ್ನು ತೋರಿಸುತ್ತವೆ. ಶಾಖ ಮತ್ತು ನೀರಿನಿಂದ ಅದನ್ನು ದೂರವಿಡಿ.",
+      "audio": "audio/power_bank_kn.mp3"
+    },
+    "Malayalam": {
+      "text": "ആദ്യ ഉപയോഗത്തിന് മുമ്പ് പവർ ബാങ്ക് പൂർണ്ണമായും ചാർജ് ചെയ്യുക. കേബിൾ ഉപയോഗിച്ച് നിങ്ങളുടെ ഫോൺ ബന്ധിപ്പിക്കുക. ലൈറ്റുകൾ ശേഷിക്കുന്ന ബാറ്ററി കാണിക്കുന്നു. ചൂടിൽ നിന്നും വെള്ളത്തിൽ നിന്നും അകറ്റി നിർത്തുക.",
+      "audio": "audio/power_bank_ml.mp3"
+    },
+    "Bengali": {
+      "text": "প্রথমবার ব্যবহারের আগে পাওয়ার ব্যাঙ্ক পুরোপুরি চার্জ করুন। তারের সাহায্যে আপনার ফোন সংযোগ করুন. লাইট বাকি ব্যাটারি দেখায়. তাপ এবং জল থেকে দূরে রাখুন।",
+      "audio": "audio/power_bank_bn.mp3"
+    },
+    "Marathi": {
+      "text": "प्रथम वापरण्यापूर्वी पॉवर बँक पूर्णपणे चार्ज करा. केबल वापरून तुमचा फोन कनेक्ट करा. दिवे उर्वरित बॅटरी दर्शवतात. उष्णता आणि पाण्यापासून दूर ठेवा.",
+      "audio": "audio/power_bank_mr.mp3"
+    },
+    "Gujarati": {
+      "text": "પ્રથમ ઉપયોગ કરતા પહેલા પાવર બેંકને સંપૂર્ણપણે ચાર્જ કરો. કેબલનો ઉપયોગ કરીને તમારા ફોનને કનેક્ટ કરો. લાઇટ બાકીની બેટરી દર્શાવે છે. તેને ગરમી અને પાણીથી દૂર રાખો.",
+      "audio": "audio/power_bank_gu.mp3"
+    },
+    "Punjabi": {
+      "text": "ਪਹਿਲੀ ਵਾਰ ਵਰਤਣ ਤੋਂ ਪਹਿਲਾਂ ਪਾਵਰ ਬੈਂਕ ਨੂੰ ਪੂਰੀ ਤਰ੍ਹਾਂ ਚਾਰਜ ਕਰੋ। ਕੇਬਲ ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਆਪਣੇ ਫ਼ੋਨ ਨੂੰ ਕਨੈਕਟ ਕਰੋ। ਲਾਈਟਾਂ ਬਾਕੀ ਬਚੀ ਬੈਟਰੀ ਦਿਖਾਉਂਦੀਆਂ ਹਨ। ਇਸ ਨੂੰ ਗਰਮੀ ਅਤੇ ਪਾਣੀ ਤੋਂ ਦੂਰ ਰੱਖੋ।",
+      "audio": "audio/power_bank_pa.mp3"
+    },
+    "Urdu": {
+      "text": "پہلے استعمال سے پہلے پاور بینک کو پوری طرح سے چارج کریں۔ کیبل کا استعمال کرتے ہوئے اپنے فون کو جوڑیں۔ لائٹس باقی بیٹری دکھاتی ہیں۔ اسے گرمی اور پانی سے دور رکھیں۔",
+      "audio": "audio/power_bank_ur.mp3"
+    },
+    "Nepali": {
+      "text": "पहिलो पटक प्रयोग गर्नु अघि पावर बैंक पूर्ण रूपमा चार्ज गर्नुहोस्। केबल प्रयोग गरेर आफ्नो फोन जडान गर्नुहोस्। बत्तीहरूले बाँकी ब्याट्री देखाउँछन्। यसलाई तातो र पानीबाट टाढा राख्नुहोस्।",
+      "audio": "audio/power_bank_ne.mp3"
+    },
+    "Spanish": {
+      "text": "Cargue el banco de energía completamente antes del primer uso. Conecte su teléfono usando el cable. Las luces muestran la batería restante. Manténgalo alejado del calor y el agua.",
+      "audio": "audio/power_bank_es.mp3"
+    },
+    "French": {
+      "text": "Chargez complètement la batterie externe avant la première utilisation. Connectez votre téléphone à l'aide du câble. Les lumières indiquent la batterie restante. Gardez-le à l'écart de la chaleur et de l'eau.",
+      "audio": "audio/power_bank_fr.mp3"
+    },
+    "German": {
+      "text": "Laden Sie die Powerbank vor dem ersten Gebrauch vollständig auf. Schließen Sie Ihr Telefon mit dem Kabel an. Die Lichter zeigen die verbleibende Batteriekapazität an. Halten Sie es von Hitze und Wasser fern.",
+      "audio": "audio/power_bank_de.mp3"
+    },
+    "Italian": {
+      "text": "Caricare completamente il power bank prima del primo utilizzo. Collega il telefono utilizzando il cavo. Le luci mostrano la batteria rimanente. Tenerlo lontano da fonti di calore e acqua.",
+      "audio": "audio/power_bank_it.mp3"
+    },
+    "Portuguese": {
+      "text": "Carregue totalmente o banco de potência antes do primeiro uso. Conecte seu telefone usando o cabo. As luzes mostram a bateria restante. Mantenha-o longe do calor e da água.",
+      "audio": "audio/power_bank_pt.mp3"
+    },
+    "Russian": {
+      "text": "Полностью зарядите аккумулятор перед первым использованием. Подключите телефон с помощью кабеля. Индикаторы показывают оставшийся заряд батареи. Держите его вдали от тепла и воды.",
+      "audio": "audio/power_bank_ru.mp3"
+    },
+    "Arabic": {
+      "text": "قم بشحن بنك الطاقة بالكامل قبل الاستخدام الأول. قم بتوصيل هاتفك باستخدام الكابل. تظهر الأضواء البطارية المتبقية. يبقيه بعيدا عن الحرارة والماء.",
+      "audio": "audio/power_bank_ar.mp3"
+    },
+    "Chinese (Simplified)": {
+      "text": "首次使用前请将移动电源充满电。使用数据线连接手机。指示灯显示剩余电池电量。使其远离热源和水。",
+      "audio": "audio/power_bank_zh-CN.mp3"
+    },
+    "Japanese": {
+      "text": "初めて使用する前にモバイルバッテリーを完全に充電してください。ケーブルを使用して電話を接続します。ライトはバッテリー残量を示します。熱や水から遠ざけてください。",
+      "audio": "audio/power_bank_ja.mp3"
+    },
+    "Korean": {
+      "text": "처음 사용하기 전에 보조 배터리를 완전히 충전하세요. 케이블을 사용하여 휴대폰을 연결합니다. 표시등은 배터리 잔량을 표시합니다. 열과 물로부터 멀리 보관하십시오.",
+      "audio": "audio/power_bank_ko.mp3"
+    },
+    "Indonesian": {
+      "text": "Isi daya bank daya hingga penuh sebelum digunakan pertama kali. Hubungkan ponsel Anda menggunakan kabel. Lampu menunjukkan sisa baterai. Jauhkan dari panas dan air.",
+      "audio": "audio/power_bank_id.mp3"
+    },
+    "Vietnamese": {
+      "text": "Sạc đầy pin dự phòng trước khi sử dụng lần đầu. Kết nối điện thoại của bạn bằng cáp. Đèn hiển thị lượng pin còn lại. Giữ nó tránh xa nhiệt và nước.",
+      "audio": "audio/power_bank_vi.mp3"
+    },
+    "Thai": {
+      "text": "ชาร์จแบตสำรองให้เต็มก่อนใช้งานครั้งแรก เชื่อมต่อโทรศัพท์ของคุณโดยใช้สายเคเบิล ไฟแสดงแบตเตอรี่ที่เหลืออยู่ เก็บให้ห่างจากความร้อนและน้ำ",
+      "audio": "audio/power_bank_th.mp3"
+    },
+    "Turkish": {
+      "text": "Güç bankasını ilk kullanımdan önce tamamen şarj edin. Kabloyu kullanarak telefonunuzu bağlayın. Işıklar kalan pili gösterir. Isı ve sudan uzak tutun.",
+      "audio": "audio/power_bank_tr.mp3"
+    },
+    "Dutch": {
+      "text": "Laad de powerbank volledig op voor het eerste gebruik. Sluit uw telefoon aan met behulp van de kabel. De lampjes geven de resterende batterijcapaciteit aan. Houd het uit de buurt van hitte en water.",
+      "audio": "audio/power_bank_nl.mp3"
+    },
+    "Polish": {
+      "text": "Przed pierwszym użyciem naładuj całkowicie power bank. Podłącz telefon za pomocą kabla. Kontrolki pokazują pozostały poziom naładowania baterii. Trzymaj go z dala od źródeł ciepła i wody.",
+      "audio": "audio/power_bank_pl.mp3"
+    },
+    "Ukrainian": {
+      "text": "Повністю зарядіть павербанк перед першим використанням. Підключіть телефон за допомогою кабелю. Індикатори показують залишок заряду батареї. Тримайте подалі від тепла та води.",
+      "audio": "audio/power_bank_uk.mp3"
+    },
+    "Greek": {
+      "text": "Φορτίστε πλήρως το power bank πριν από την πρώτη χρήση. Συνδέστε το τηλέφωνό σας χρησιμοποιώντας το καλώδιο. Τα φώτα δείχνουν την μπαταρία που απομένει. Κρατήστε το μακριά από θερμότητα και νερό.",
+      "audio": "audio/power_bank_el.mp3"
+    },
+    "Hebrew": {
+      "text": "טען את בנק הכוח במלואו לפני השימוש הראשון. חבר את הטלפון שלך באמצעות הכבל. האורות מציגים את הסוללה שנותרה. הרחק אותו מחום ומים.",
+      "audio": "audio/power_bank_iw.mp3"
+    },
+    "Swahili": {
+      "text": "Chaji benki ya umeme kikamilifu kabla ya matumizi ya kwanza. Unganisha simu yako kwa kutumia kebo. Taa zinaonyesha betri iliyobaki. Weka mbali na joto na maji.",
+      "audio": "audio/power_bank_sw.mp3"
+    },
+    "Filipino": {
+      "text": "I-charge nang buo ang power bank bago ang unang paggamit. Ikonekta ang iyong telepono gamit ang cable. Ipinapakita ng mga ilaw ang natitirang baterya. Ilayo ito sa init at tubig.",
+      "audio": "audio/power_bank_tl.mp3"
+    },
+    "Malay": {
+      "text": "Cas bank kuasa sepenuhnya sebelum penggunaan pertama. Sambungkan telefon anda menggunakan kabel. Lampu menunjukkan baki bateri. Jauhkan ia daripada haba dan air.",
+      "audio": "audio/power_bank_ms.mp3"
+    },
+    "Romanian": {
+      "text": "Încărcați complet banca de alimentare înainte de prima utilizare. Conectați-vă telefonul folosind cablul. Luminile arată bateria rămasă. Păstrați-l departe de căldură și apă.",
+      "audio": "audio/power_bank_ro.mp3"
+    }
+  },
+  "Electric Kettle": {
+    "English": {
+      "text": "Fill the kettle with water between the minimum and maximum marks. Place it on the base and switch it on. It turns off automatically when the water boils. Never switch it on when empty.",
+      "audio": "audio/electric_kettle_en.mp3"
+    },
+    "Hindi": {
+      "text": "न्यूनतम और अधिकतम अंकों के बीच केतली में पानी भरें। इसे बेस पर रखें और स्विच ऑन करें। पानी उबलने पर यह अपने आप बंद हो जाता है। खाली होने पर इसे कभी भी चालू न करें।",
+      "audio": "audio/electric_kettle_hi.mp3"
+    },
+    "Telugu": {
+      "text": "కనిష్ట మరియు గరిష్ట మార్కుల మధ్య నీటితో కేటిల్ నింపండి. బేస్ మీద ఉంచండి మరియు దాన్ని ఆన్ చేయండి. నీరు మరిగేటప్పుడు ఇది స్వయంచాలకంగా ఆపివేయబడుతుంది. ఖాళీగా ఉన్నప్పుడు దాన్ని ఎప్పుడూ ఆన్ చేయవద్దు.",
+      "audio": "audio/electric_kettle_te.mp3"
+    },
+    "Tamil": {
+      "text": "குறைந்தபட்ச மற்றும் அதிகபட்ச மதிப்பெண்களுக்கு இடையில் கெட்டிலை தண்ணீரில் நிரப்பவும். அதை அடித்தளத்தில் வைத்து அதை இயக்கவும். தண்ணீர் கொதித்ததும் தானாகவே அணைந்துவிடும். காலியாக இருக்கும்போது அதை ஒருபோதும் இயக்க வேண்டாம்.",
+      "audio": "audio/electric_kettle_ta.mp3"
+    },
+    "Kannada": {
+      "text": "ಕನಿಷ್ಠ ಮತ್ತು ಗರಿಷ್ಠ ಅಂಕಗಳ ನಡುವೆ ಕೆಟಲ್ ಅನ್ನು ನೀರಿನಿಂದ ತುಂಬಿಸಿ. ಅದನ್ನು ತಳದಲ್ಲಿ ಇರಿಸಿ ಮತ್ತು ಅದನ್ನು ಆನ್ ಮಾಡಿ. ನೀರು ಕುದಿಯುವಾಗ ಅದು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಆಫ್ ಆಗುತ್ತದೆ. ಖಾಲಿ ಇರುವಾಗ ಅದನ್ನು ಎಂದಿಗೂ ಆನ್ ಮಾಡಬೇಡಿ.",
+      "audio": "audio/electric_kettle_kn.mp3"
+    },
+    "Malayalam": {
+      "text": "ഏറ്റവും കുറഞ്ഞതും കൂടിയതുമായ മാർക്കുകൾക്കിടയിൽ കെറ്റിൽ വെള്ളം നിറയ്ക്കുക. അടിത്തറയിൽ വയ്ക്കുക, അത് ഓണാക്കുക. വെള്ളം തിളയ്ക്കുമ്പോൾ അത് യാന്ത്രികമായി ഓഫാകും. ശൂന്യമായിരിക്കുമ്പോൾ ഒരിക്കലും അത് ഓണാക്കരുത്.",
+      "audio": "audio/electric_kettle_ml.mp3"
+    },
+    "Bengali": {
+      "text": "ন্যূনতম এবং সর্বাধিক চিহ্নের মধ্যে জল দিয়ে কেটলিটি পূরণ করুন। এটি বেসের উপর রাখুন এবং এটি চালু করুন। পানি ফুটলে এটি স্বয়ংক্রিয়ভাবে বন্ধ হয়ে যায়। খালি হলে কখনই এটি চালু করবেন না।",
+      "audio": "audio/electric_kettle_bn.mp3"
+    },
+    "Marathi": {
+      "text": "किटली किमान आणि कमाल गुणांच्या दरम्यान पाण्याने भरा. ते बेसवर ठेवा आणि ते चालू करा. पाणी उकळल्यावर ते आपोआप बंद होते. रिकामे असताना ते कधीही चालू करू नका.",
+      "audio": "audio/electric_kettle_mr.mp3"
+    },
+    "Gujarati": {
+      "text": "કેટલમાં લઘુત્તમ અને મહત્તમ ગુણ વચ્ચે પાણી ભરો. તેને આધાર પર મૂકો અને તેને ચાલુ કરો. જ્યારે પાણી ઉકળે છે ત્યારે તે આપમેળે બંધ થઈ જાય છે. જ્યારે ખાલી હોય ત્યારે તેને ક્યારેય ચાલુ ન કરો.",
+      "audio": "audio/electric_kettle_gu.mp3"
+    },
+    "Punjabi": {
+      "text": "ਕੇਤਲੀ ਨੂੰ ਘੱਟੋ-ਘੱਟ ਅਤੇ ਵੱਧ ਤੋਂ ਵੱਧ ਅੰਕਾਂ ਦੇ ਵਿਚਕਾਰ ਪਾਣੀ ਨਾਲ ਭਰੋ। ਇਸ ਨੂੰ ਬੇਸ 'ਤੇ ਰੱਖੋ ਅਤੇ ਇਸਨੂੰ ਚਾਲੂ ਕਰੋ। ਜਦੋਂ ਪਾਣੀ ਉਬਲਦਾ ਹੈ ਤਾਂ ਇਹ ਆਪਣੇ ਆਪ ਬੰਦ ਹੋ ਜਾਂਦਾ ਹੈ। ਖਾਲੀ ਹੋਣ 'ਤੇ ਇਸਨੂੰ ਕਦੇ ਵੀ ਚਾਲੂ ਨਾ ਕਰੋ।",
+      "audio": "audio/electric_kettle_pa.mp3"
+    },
+    "Urdu": {
+      "text": "کیتلی کو کم سے کم اور زیادہ سے زیادہ نمبروں کے درمیان پانی سے بھریں۔ اسے بیس پر رکھیں اور اسے آن کریں۔ جب پانی ابلتا ہے تو یہ خود بخود بند ہوجاتا ہے۔ خالی ہونے پر اسے کبھی آن نہ کریں۔",
+      "audio": "audio/electric_kettle_ur.mp3"
+    },
+    "Nepali": {
+      "text": "केतलीलाई न्यूनतम र अधिकतम अंकहरू बीचको पानीले भर्नुहोस्। यसलाई आधारमा राख्नुहोस् र यसलाई स्विच गर्नुहोस्। पानी उमाल्दा यो स्वतः बन्द हुन्छ। खाली हुँदा यसलाई कहिल्यै स्विच नगर्नुहोस्।",
+      "audio": "audio/electric_kettle_ne.mp3"
+    },
+    "Spanish": {
+      "text": "Llene el hervidor con agua entre las marcas mínima y máxima. Colóquelo en la base y enciéndalo. Se apaga automáticamente cuando el agua hierve. Nunca lo enciendas cuando esté vacío.",
+      "audio": "audio/electric_kettle_es.mp3"
+    },
+    "French": {
+      "text": "Remplissez la bouilloire avec de l'eau entre les repères minimum et maximum. Placez-le sur la base et allumez-le. Il s'éteint automatiquement lorsque l'eau bout. Ne l'allumez jamais lorsqu'il est vide.",
+      "audio": "audio/electric_kettle_fr.mp3"
+    },
+    "German": {
+      "text": "Füllen Sie den Wasserkocher zwischen der Minimal- und Maximalmarkierung mit Wasser. Stellen Sie es auf die Basis und schalten Sie es ein. Es schaltet sich automatisch aus, wenn das Wasser kocht. Schalten Sie es niemals ein, wenn es leer ist.",
+      "audio": "audio/electric_kettle_de.mp3"
+    },
+    "Italian": {
+      "text": "Riempire il bollitore con acqua tra i segni minimo e massimo. Posizionalo sulla base e accendilo. Si spegne automaticamente quando l'acqua bolle. Non accenderlo mai quando è vuoto.",
+      "audio": "audio/electric_kettle_it.mp3"
+    },
+    "Portuguese": {
+      "text": "Encha a chaleira com água entre as marcas de mínimo e máximo. Coloque-o na base e ligue-o. Desliga automaticamente quando a água ferve. Nunca ligue quando estiver vazio.",
+      "audio": "audio/electric_kettle_pt.mp3"
+    },
+    "Russian": {
+      "text": "Наполните чайник водой до уровня между минимальной и максимальной отметками. Поместите его на базу и включите. Он автоматически отключается при закипании воды. Никогда не включайте его, когда он пуст.",
+      "audio": "audio/electric_kettle_ru.mp3"
+    },
+    "Arabic": {
+      "text": "املأ الغلاية بالماء بين علامتي الحد الأدنى والحد الأقصى. ضعه على القاعدة وقم بتشغيله. يتم إيقاف تشغيله تلقائيًا عندما يغلي الماء. لا تقم بتشغيله أبدًا عندما يكون فارغًا.",
+      "audio": "audio/electric_kettle_ar.mp3"
+    },
+    "Chinese (Simplified)": {
+      "text": "将水壶装满介于最小和最大标记之间的水。将其放在底座上并打开电源。当水沸腾时它会自动关闭。切勿在空时打开它。",
+      "audio": "audio/electric_kettle_zh-CN.mp3"
+    },
+    "Japanese": {
+      "text": "ケトルに最小マークと最大マークの間に水を入れます。ベースに置いてスイッチを入れます。お湯が沸騰すると自動で電源が切れます。空の状態では絶対にスイッチを入れないでください。",
+      "audio": "audio/electric_kettle_ja.mp3"
+    },
+    "Korean": {
+      "text": "주전자에 최소 표시와 최대 표시 사이에 물을 채웁니다. 베이스 위에 놓고 전원을 켜세요. 물이 끓으면 자동으로 꺼집니다. 비어 있을 때는 절대로 스위치를 켜지 마십시오.",
+      "audio": "audio/electric_kettle_ko.mp3"
+    },
+    "Indonesian": {
+      "text": "Isi ketel dengan air antara tanda minimum dan maksimum. Letakkan di alasnya dan nyalakan. Mati secara otomatis ketika air mendidih. Jangan pernah menyalakannya saat kosong.",
+      "audio": "audio/electric_kettle_id.mp3"
+    },
+    "Vietnamese": {
+      "text": "Đổ đầy nước vào ấm giữa vạch tối thiểu và tối đa. Đặt nó trên đế và bật nó lên. Nó tự động tắt khi nước sôi. Không bao giờ bật nó khi trống rỗng.",
+      "audio": "audio/electric_kettle_vi.mp3"
+    },
+    "Thai": {
+      "text": "เติมน้ำลงในกาต้มน้ำระหว่างเครื่องหมายต่ำสุดและสูงสุด วางไว้บนฐานแล้วเปิดเครื่อง มันจะปิดโดยอัตโนมัติเมื่อน้ำเดือด อย่าเปิดเครื่องเมื่อว่างเปล่า",
+      "audio": "audio/electric_kettle_th.mp3"
+    },
+    "Turkish": {
+      "text": "Su ısıtıcısını minimum ve maksimum işaretleri arasında suyla doldurun. Tabana yerleştirin ve açın. Su kaynadığında otomatik olarak kapanır. Boşken asla açmayın.",
+      "audio": "audio/electric_kettle_tr.mp3"
+    },
+    "Dutch": {
+      "text": "Vul de waterkoker met water tussen de minimum- en maximummarkeringen. Plaats hem op de basis en schakel hem in. Hij schakelt automatisch uit als het water kookt. Schakel hem nooit in als hij leeg is.",
+      "audio": "audio/electric_kettle_nl.mp3"
+    },
+    "Polish": {
+      "text": "Napełnij czajnik wodą pomiędzy znakami minimum i maksimum. Umieść go na podstawie i włącz. Wyłącza się automatycznie po zagotowaniu wody. Nigdy nie włączaj go, gdy jest pusty.",
+      "audio": "audio/electric_kettle_pl.mp3"
+    },
+    "Ukrainian": {
+      "text": "Наповніть чайник водою між мінімальною та максимальною позначками. Помістіть його на базу та увімкніть. Він автоматично вимикається, коли вода закипає. Ніколи не вмикайте його, коли він порожній.",
+      "audio": "audio/electric_kettle_uk.mp3"
+    },
+    "Greek": {
+      "text": "Γεμίστε τον βραστήρα με νερό μεταξύ της ελάχιστης και της μέγιστης ένδειξης. Τοποθετήστε το στη βάση και ενεργοποιήστε το. Σβήνει αυτόματα όταν το νερό βράσει. Μην το ενεργοποιείτε ποτέ όταν είναι άδειο.",
+      "audio": "audio/electric_kettle_el.mp3"
+    },
+    "Hebrew": {
+      "text": "מלאו את הקומקום במים בין סימני המינימום למקסימום. הנח אותו על הבסיס והפעל אותו. הוא נכבה אוטומטית כשהמים רותחים. לעולם אל תדליק אותו כשהוא ריק.",
+      "audio": "audio/electric_kettle_iw.mp3"
+    },
+    "Swahili": {
+      "text": "Jaza kettle na maji kati ya alama za chini na za juu. Weka kwenye msingi na uwashe. Inazima moja kwa moja wakati maji yana chemsha. Usiwahi kuiwasha ikiwa tupu.",
+      "audio": "audio/electric_kettle_sw.mp3"
+    },
+    "Filipino": {
+      "text": "Punan ang takure ng tubig sa pagitan ng pinakamababa at pinakamataas na marka. Ilagay ito sa base at i-on ito. Awtomatiko itong namamatay kapag kumukulo ang tubig. Huwag kailanman i-on ito kapag walang laman.",
+      "audio": "audio/electric_kettle_tl.mp3"
+    },
+    "Malay": {
+      "text": "Isi cerek dengan air antara tanda minimum dan maksimum. Letakkannya di pangkalan dan hidupkannya. Ia dimatikan secara automatik apabila air mendidih. Jangan sekali-kali menghidupkannya apabila kosong.",
+      "audio": "audio/electric_kettle_ms.mp3"
+    },
+    "Romanian": {
+      "text": "Umpleți fierbătorul cu apă între semnele minime și maxime. Așezați-l pe bază și porniți-l. Se oprește automat când apa fierbe. Nu îl porniți niciodată când este gol.",
+      "audio": "audio/electric_kettle_ro.mp3"
+    }
+  },
+  "Table Fan": {
+    "English": {
+      "text": "Attach the blade and front guard, then tighten the cap. Place the fan on a flat surface. Use the buttons to set the speed. Keep fingers away from the moving blades.",
+      "audio": "audio/table_fan_en.mp3"
+    },
+    "Hindi": {
+      "text": "ब्लेड और फ्रंट गार्ड जोड़ें, फिर टोपी को कस लें। पंखे को समतल सतह पर रखें। गति निर्धारित करने के लिए बटनों का उपयोग करें। उंगलियों को हिलते हुए ब्लेड से दूर रखें।",
+      "audio": "audio/table_fan_hi.mp3"
+    },
+    "Telugu": {
+      "text": "బ్లేడ్ మరియు ఫ్రంట్ గార్డును అటాచ్ చేయండి, ఆపై టోపీని బిగించండి. ఫ్లాట్ ఉపరితలంపై ఫ్యాన్ ఉంచండి. వేగాన్ని సెట్ చేయడానికి బటన్లను ఉపయోగించండి. కదిలే బ్లేడ్‌ల నుండి వేళ్లను దూరంగా ఉంచండి.",
+      "audio": "audio/table_fan_te.mp3"
+    },
+    "Tamil": {
+      "text": "பிளேடு மற்றும் முன் பாதுகாப்பை இணைக்கவும், பின்னர் தொப்பியை இறுக்கவும். விசிறியை ஒரு தட்டையான மேற்பரப்பில் வைக்கவும். வேகத்தை அமைக்க பொத்தான்களைப் பயன்படுத்தவும். நகரும் கத்திகளிலிருந்து விரல்களை விலக்கி வைக்கவும்.",
+      "audio": "audio/table_fan_ta.mp3"
+    },
+    "Kannada": {
+      "text": "ಬ್ಲೇಡ್ ಮತ್ತು ಫ್ರಂಟ್ ಗಾರ್ಡ್ ಅನ್ನು ಲಗತ್ತಿಸಿ, ನಂತರ ಕ್ಯಾಪ್ ಅನ್ನು ಬಿಗಿಗೊಳಿಸಿ. ಫ್ಯಾನ್ ಅನ್ನು ಸಮತಟ್ಟಾದ ಮೇಲ್ಮೈಯಲ್ಲಿ ಇರಿಸಿ. ವೇಗವನ್ನು ಹೊಂದಿಸಲು ಗುಂಡಿಗಳನ್ನು ಬಳಸಿ. ಚಲಿಸುವ ಬ್ಲೇಡ್‌ಗಳಿಂದ ಬೆರಳುಗಳನ್ನು ದೂರವಿಡಿ.",
+      "audio": "audio/table_fan_kn.mp3"
+    },
+    "Malayalam": {
+      "text": "ബ്ലേഡും ഫ്രണ്ട് ഗാർഡും അറ്റാച്ചുചെയ്യുക, തുടർന്ന് തൊപ്പി ശക്തമാക്കുക. പരന്ന പ്രതലത്തിൽ ഫാൻ വയ്ക്കുക. വേഗത ക്രമീകരിക്കാൻ ബട്ടണുകൾ ഉപയോഗിക്കുക. ചലിക്കുന്ന ബ്ലേഡുകളിൽ നിന്ന് വിരലുകൾ സൂക്ഷിക്കുക.",
+      "audio": "audio/table_fan_ml.mp3"
+    },
+    "Bengali": {
+      "text": "ব্লেড এবং সামনের গার্ড সংযুক্ত করুন, তারপর ক্যাপটি আঁটসাঁট করুন। ফ্যানটিকে সমতল পৃষ্ঠে রাখুন। গতি সেট করতে বোতাম ব্যবহার করুন। চলন্ত ব্লেড থেকে আঙ্গুল দূরে রাখুন।",
+      "audio": "audio/table_fan_bn.mp3"
+    },
+    "Marathi": {
+      "text": "ब्लेड आणि फ्रंट गार्ड जोडा, नंतर टोपी घट्ट करा. पंखा एका सपाट पृष्ठभागावर ठेवा. गती सेट करण्यासाठी बटणे वापरा. बोटांना हलत्या ब्लेडपासून दूर ठेवा.",
+      "audio": "audio/table_fan_mr.mp3"
+    },
+    "Gujarati": {
+      "text": "બ્લેડ અને આગળના રક્ષકને જોડો, પછી કેપને સજ્જડ કરો. પંખાને સપાટ સપાટી પર મૂકો. ઝડપ સેટ કરવા માટે બટનોનો ઉપયોગ કરો. આંગળીઓને ફરતા બ્લેડથી દૂર રાખો.",
+      "audio": "audio/table_fan_gu.mp3"
+    },
+    "Punjabi": {
+      "text": "ਬਲੇਡ ਅਤੇ ਫਰੰਟ ਗਾਰਡ ਨੂੰ ਨੱਥੀ ਕਰੋ, ਫਿਰ ਕੈਪ ਨੂੰ ਕੱਸੋ। ਪੱਖੇ ਨੂੰ ਸਮਤਲ ਸਤ੍ਹਾ 'ਤੇ ਰੱਖੋ। ਸਪੀਡ ਸੈੱਟ ਕਰਨ ਲਈ ਬਟਨਾਂ ਦੀ ਵਰਤੋਂ ਕਰੋ। ਉਂਗਲਾਂ ਨੂੰ ਚਲਦੇ ਬਲੇਡਾਂ ਤੋਂ ਦੂਰ ਰੱਖੋ।",
+      "audio": "audio/table_fan_pa.mp3"
+    },
+    "Urdu": {
+      "text": "بلیڈ اور فرنٹ گارڈ کو جوڑیں، پھر ٹوپی کو سخت کریں۔ پنکھے کو چپٹی سطح پر رکھیں۔ رفتار سیٹ کرنے کے لیے بٹنوں کا استعمال کریں۔ انگلیوں کو حرکت پذیر بلیڈ سے دور رکھیں۔",
+      "audio": "audio/table_fan_ur.mp3"
+    },
+    "Nepali": {
+      "text": "ब्लेड र अगाडि गार्ड संलग्न गर्नुहोस्, त्यसपछि टोपी कस्नुहोस्। फ्यानलाई समतल सतहमा राख्नुहोस्। गति सेट गर्न बटनहरू प्रयोग गर्नुहोस्। औंलाहरूलाई चलिरहेको ब्लेडबाट टाढा राख्नुहोस्।",
+      "audio": "audio/table_fan_ne.mp3"
+    },
+    "Spanish": {
+      "text": "Coloque la hoja y el protector frontal, luego apriete la tapa. Coloque el ventilador sobre una superficie plana. Utilice los botones para configurar la velocidad. Mantenga los dedos alejados de las cuchillas en movimiento.",
+      "audio": "audio/table_fan_es.mp3"
+    },
+    "French": {
+      "text": "Fixez la lame et la protection avant, puis serrez le capuchon. Placez le ventilateur sur une surface plane. Utilisez les boutons pour régler la vitesse. Gardez les doigts éloignés des lames en mouvement.",
+      "audio": "audio/table_fan_fr.mp3"
+    },
+    "German": {
+      "text": "Bringen Sie die Klinge und den Frontschutz an und ziehen Sie dann die Kappe fest. Stellen Sie den Ventilator auf eine ebene Fläche. Mit den Tasten stellen Sie die Geschwindigkeit ein. Halten Sie Ihre Finger von den beweglichen Messern fern.",
+      "audio": "audio/table_fan_de.mp3"
+    },
+    "Italian": {
+      "text": "Collegare la lama e la protezione anteriore, quindi serrare il cappuccio. Posizionare la ventola su una superficie piana. Utilizzare i pulsanti per impostare la velocità. Tenere le dita lontane dalle lame in movimento.",
+      "audio": "audio/table_fan_it.mp3"
+    },
+    "Portuguese": {
+      "text": "Coloque a lâmina e a proteção frontal e aperte a tampa. Coloque o ventilador em uma superfície plana. Use os botões para definir a velocidade. Mantenha os dedos afastados das lâminas em movimento.",
+      "audio": "audio/table_fan_pt.mp3"
+    },
+    "Russian": {
+      "text": "Прикрепите лезвие и переднюю защиту, затем затяните крышку. Поместите вентилятор на ровную поверхность. Используйте кнопки для установки скорости. Держите пальцы подальше от движущихся лезвий.",
+      "audio": "audio/table_fan_ru.mp3"
+    },
+    "Arabic": {
+      "text": "قم بتوصيل الشفرة والواقي الأمامي، ثم قم بربط الغطاء. ضع المروحة على سطح مستو. استخدم الأزرار لضبط السرعة. أبقِ أصابعك بعيدًا عن الشفرات المتحركة.",
+      "audio": "audio/table_fan_ar.mp3"
+    },
+    "Chinese (Simplified)": {
+      "text": "安装刀片和前护罩，然后拧紧盖子。将风扇放在平坦的表面上。使用按钮设置速度。让手指远离移动的刀片。",
+      "audio": "audio/table_fan_zh-CN.mp3"
+    },
+    "Japanese": {
+      "text": "刃と前ガードを取り付け、キャップを締めます。ファンを平らな面に置きます。ボタンを使用して速度を設定します。可動ブレードに指を近づけないでください。",
+      "audio": "audio/table_fan_ja.mp3"
+    },
+    "Korean": {
+      "text": "블레이드와 전면 가드를 부착한 다음 캡을 조이세요. 팬을 평평한 표면에 놓습니다. 버튼을 사용하여 속도를 설정합니다. 움직이는 칼날에 손가락을 가까이 두지 마십시오.",
+      "audio": "audio/table_fan_ko.mp3"
+    },
+    "Indonesian": {
+      "text": "Pasang bilah dan pelindung depan, lalu kencangkan tutupnya. Tempatkan kipas angin pada permukaan yang rata. Gunakan tombol untuk mengatur kecepatan. Jauhkan jari dari bilah yang bergerak.",
+      "audio": "audio/table_fan_id.mp3"
+    },
+    "Vietnamese": {
+      "text": "Gắn lưỡi dao và tấm bảo vệ phía trước, sau đó vặn chặt nắp. Đặt quạt trên bề mặt phẳng. Sử dụng các nút để thiết lập tốc độ. Giữ ngón tay tránh xa các lưỡi dao đang chuyển động.",
+      "audio": "audio/table_fan_vi.mp3"
+    },
+    "Thai": {
+      "text": "ติดใบมีดและตัวป้องกันด้านหน้า จากนั้นขันฝาปิดให้แน่น วางพัดลมไว้บนพื้นผิวเรียบ ใช้ปุ่มเพื่อตั้งค่าความเร็ว เก็บนิ้วให้ห่างจากใบมีดที่กำลังเคลื่อนที่",
+      "audio": "audio/table_fan_th.mp3"
+    },
+    "Turkish": {
+      "text": "Bıçağı ve ön korumayı takın, ardından kapağı sıkın. Fanı düz bir yüzeye yerleştirin. Hızı ayarlamak için düğmeleri kullanın. Parmaklarınızı hareketli bıçaklardan uzak tutun.",
+      "audio": "audio/table_fan_tr.mp3"
+    },
+    "Dutch": {
+      "text": "Bevestig het mes en de voorste beschermkap en draai vervolgens de dop vast. Plaats de ventilator op een vlakke ondergrond. Gebruik de knoppen om de snelheid in te stellen. Houd uw vingers uit de buurt van de bewegende messen.",
+      "audio": "audio/table_fan_nl.mp3"
+    },
+    "Polish": {
+      "text": "Zamocuj ostrze i przednią osłonę, a następnie dokręć nasadkę. Umieść wentylator na płaskiej powierzchni. Za pomocą przycisków ustaw prędkość. Trzymaj palce z dala od ruchomych ostrzy.",
+      "audio": "audio/table_fan_pl.mp3"
+    },
+    "Ukrainian": {
+      "text": "Прикріпіть лезо та передній захист, а потім затягніть ковпачок. Поставте вентилятор на рівну поверхню. За допомогою кнопок установіть швидкість. Тримайте пальці подалі від рухомих лез.",
+      "audio": "audio/table_fan_uk.mp3"
+    },
+    "Greek": {
+      "text": "Τοποθετήστε τη λεπίδα και το μπροστινό προστατευτικό και, στη συνέχεια, σφίξτε το καπάκι. Τοποθετήστε τον ανεμιστήρα σε μια επίπεδη επιφάνεια. Χρησιμοποιήστε τα κουμπιά για να ρυθμίσετε την ταχύτητα. Κρατήστε τα δάχτυλα μακριά από τις κινούμενες λεπίδες.",
+      "audio": "audio/table_fan_el.mp3"
+    },
+    "Hebrew": {
+      "text": "חבר את הלהב ואת המגן הקדמי ולאחר מכן הדק את המכסה. הנח את המאוורר על משטח ישר. השתמש בלחצנים כדי להגדיר את המהירות. הרחק את האצבעות מהלהבים הנעים.",
+      "audio": "audio/table_fan_iw.mp3"
+    },
+    "Swahili": {
+      "text": "Ambatanisha blade na ulinzi wa mbele, kisha kaza kofia. Weka shabiki kwenye uso wa gorofa. Tumia vitufe ili kuweka kasi. Weka vidole mbali na vile vya kusonga.",
+      "audio": "audio/table_fan_sw.mp3"
+    },
+    "Filipino": {
+      "text": "Ikabit ang blade at front guard, pagkatapos ay higpitan ang takip. Ilagay ang bentilador sa isang patag na ibabaw. Gamitin ang mga pindutan upang itakda ang bilis. Ilayo ang mga daliri sa mga gumagalaw na blades.",
+      "audio": "audio/table_fan_tl.mp3"
+    },
+    "Malay": {
+      "text": "Pasang bilah dan pelindung hadapan, kemudian ketatkan penutupnya. Letakkan kipas di atas permukaan rata. Gunakan butang untuk menetapkan kelajuan. Jauhkan jari dari bilah yang bergerak.",
+      "audio": "audio/table_fan_ms.mp3"
+    },
+    "Romanian": {
+      "text": "Atașați lama și protecția frontală, apoi strângeți capacul. Așezați ventilatorul pe o suprafață plană. Utilizați butoanele pentru a seta viteza. Țineți degetele departe de lamele în mișcare.",
+      "audio": "audio/table_fan_ro.mp3"
+    }
+  },
+  "Bluetooth Speaker": {
+    "English": {
+      "text": "Charge the speaker before use. Turn it on and enable Bluetooth on your phone. Select the speaker from the list to connect. Play your music once paired.",
+      "audio": "audio/bluetooth_speaker_en.mp3"
+    },
+    "Hindi": {
+      "text": "उपयोग से पहले स्पीकर को चार्ज करें। इसे चालू करें और अपने फ़ोन पर ब्लूटूथ सक्षम करें। कनेक्ट करने के लिए सूची से स्पीकर का चयन करें। एक बार युग्मित होकर अपना संगीत चलाएँ।",
+      "audio": "audio/bluetooth_speaker_hi.mp3"
+    },
+    "Telugu": {
+      "text": "ఉపయోగించే ముందు స్పీకర్‌ను ఛార్జ్ చేయండి. దీన్ని ఆన్ చేసి, మీ ఫోన్‌లో బ్లూటూత్‌ని ప్రారంభించండి. కనెక్ట్ చేయడానికి జాబితా నుండి స్పీకర్‌ను ఎంచుకోండి. ఒకసారి జత చేసిన మీ సంగీతాన్ని ప్లే చేయండి.",
+      "audio": "audio/bluetooth_speaker_te.mp3"
+    },
+    "Tamil": {
+      "text": "பயன்படுத்துவதற்கு முன் ஸ்பீக்கரை சார்ஜ் செய்யவும். அதை இயக்கி உங்கள் மொபைலில் புளூடூத்தை இயக்கவும். இணைக்க பட்டியலிலிருந்து ஸ்பீக்கரைத் தேர்ந்தெடுக்கவும். உங்கள் இசையை இணைத்தவுடன் இயக்கவும்.",
+      "audio": "audio/bluetooth_speaker_ta.mp3"
+    },
+    "Kannada": {
+      "text": "ಬಳಸುವ ಮೊದಲು ಸ್ಪೀಕರ್ ಅನ್ನು ಚಾರ್ಜ್ ಮಾಡಿ. ಅದನ್ನು ಆನ್ ಮಾಡಿ ಮತ್ತು ನಿಮ್ಮ ಫೋನ್‌ನಲ್ಲಿ ಬ್ಲೂಟೂತ್ ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ. ಸಂಪರ್ಕಿಸಲು ಪಟ್ಟಿಯಿಂದ ಸ್ಪೀಕರ್ ಅನ್ನು ಆಯ್ಕೆಮಾಡಿ. ಒಮ್ಮೆ ಜೋಡಿಸಿದ ನಂತರ ನಿಮ್ಮ ಸಂಗೀತವನ್ನು ಪ್ಲೇ ಮಾಡಿ.",
+      "audio": "audio/bluetooth_speaker_kn.mp3"
+    },
+    "Malayalam": {
+      "text": "ഉപയോഗിക്കുന്നതിന് മുമ്പ് സ്പീക്കർ ചാർജ് ചെയ്യുക. അത് ഓണാക്കി നിങ്ങളുടെ ഫോണിൽ ബ്ലൂടൂത്ത് പ്രവർത്തനക്ഷമമാക്കുക. ബന്ധിപ്പിക്കുന്നതിന് ലിസ്റ്റിൽ നിന്ന് സ്പീക്കർ തിരഞ്ഞെടുക്കുക. ഒരിക്കൽ ജോടിയാക്കിയ നിങ്ങളുടെ സംഗീതം പ്ലേ ചെയ്യുക.",
+      "audio": "audio/bluetooth_speaker_ml.mp3"
+    },
+    "Bengali": {
+      "text": "ব্যবহারের আগে স্পিকার চার্জ করুন। এটি চালু করুন এবং আপনার ফোনে ব্লুটুথ সক্ষম করুন৷ সংযোগ করতে তালিকা থেকে স্পিকার নির্বাচন করুন। একবার পেয়ার করা হলে আপনার মিউজিক চালান।",
+      "audio": "audio/bluetooth_speaker_bn.mp3"
+    },
+    "Marathi": {
+      "text": "वापरण्यापूर्वी स्पीकर चार्ज करा. ते चालू करा आणि तुमच्या फोनवर ब्लूटूथ सक्षम करा. कनेक्ट करण्यासाठी सूचीमधून स्पीकर निवडा. एकदा पेअर झाल्यावर तुमचे संगीत प्ले करा.",
+      "audio": "audio/bluetooth_speaker_mr.mp3"
+    },
+    "Gujarati": {
+      "text": "ઉપયોગ કરતા પહેલા સ્પીકર ચાર્જ કરો. તેને ચાલુ કરો અને તમારા ફોન પર બ્લૂટૂથ ચાલુ કરો. કનેક્ટ કરવા માટે સૂચિમાંથી સ્પીકર પસંદ કરો. એકવાર જોડી થઈ જાય પછી તમારું સંગીત વગાડો.",
+      "audio": "audio/bluetooth_speaker_gu.mp3"
+    },
+    "Punjabi": {
+      "text": "ਵਰਤਣ ਤੋਂ ਪਹਿਲਾਂ ਸਪੀਕਰ ਨੂੰ ਚਾਰਜ ਕਰੋ। ਇਸਨੂੰ ਚਾਲੂ ਕਰੋ ਅਤੇ ਆਪਣੇ ਫ਼ੋਨ 'ਤੇ ਬਲੂਟੁੱਥ ਨੂੰ ਚਾਲੂ ਕਰੋ। ਕਨੈਕਟ ਕਰਨ ਲਈ ਸੂਚੀ ਵਿੱਚੋਂ ਸਪੀਕਰ ਚੁਣੋ। ਇੱਕ ਵਾਰ ਜੋੜਾ ਬਣਾ ਕੇ ਆਪਣਾ ਸੰਗੀਤ ਚਲਾਓ।",
+      "audio": "audio/bluetooth_speaker_pa.mp3"
+    },
+    "Urdu": {
+      "text": "استعمال کرنے سے پہلے اسپیکر کو چارج کریں۔ اسے آن کریں اور اپنے فون پر بلوٹوتھ کو فعال کریں۔ مربوط کرنے کے لیے فہرست سے اسپیکر کو منتخب کریں۔ جوڑا بننے کے بعد اپنی موسیقی چلائیں۔",
+      "audio": "audio/bluetooth_speaker_ur.mp3"
+    },
+    "Nepali": {
+      "text": "प्रयोग गर्नु अघि स्पिकर चार्ज गर्नुहोस्। यसलाई खोल्नुहोस् र आफ्नो फोनमा ब्लुटुथ सक्षम गर्नुहोस्। जडान गर्नको लागि सूचीबाट स्पिकर चयन गर्नुहोस्। एक पटक जोडिएको आफ्नो संगीत बजाउनुहोस्।",
+      "audio": "audio/bluetooth_speaker_ne.mp3"
+    },
+    "Spanish": {
+      "text": "Cargue el altavoz antes de usarlo. Enciéndelo y habilita Bluetooth en tu teléfono. Seleccione el altavoz de la lista para conectarse. Reproduce tu música una vez emparejado.",
+      "audio": "audio/bluetooth_speaker_es.mp3"
+    },
+    "French": {
+      "text": "Chargez le haut-parleur avant utilisation. Allumez-le et activez Bluetooth sur votre téléphone. Sélectionnez l'enceinte dans la liste à connecter. Jouez votre musique une fois couplée.",
+      "audio": "audio/bluetooth_speaker_fr.mp3"
+    },
+    "German": {
+      "text": "Laden Sie den Lautsprecher vor der Verwendung auf. Schalten Sie es ein und aktivieren Sie Bluetooth auf Ihrem Telefon. Wählen Sie den Lautsprecher aus der Liste aus, den Sie verbinden möchten. Spielen Sie Ihre Musik nach der Kopplung ab.",
+      "audio": "audio/bluetooth_speaker_de.mp3"
+    },
+    "Italian": {
+      "text": "Caricare l'altoparlante prima dell'uso. Accendilo e abilita il Bluetooth sul tuo telefono. Selezionare l'altoparlante dall'elenco per connettersi. Riproduci la tua musica una volta accoppiato.",
+      "audio": "audio/bluetooth_speaker_it.mp3"
+    },
+    "Portuguese": {
+      "text": "Carregue o alto-falante antes de usar. Ligue-o e ative o Bluetooth no seu telefone. Selecione o alto-falante da lista para conectar. Toque sua música depois de emparelhada.",
+      "audio": "audio/bluetooth_speaker_pt.mp3"
+    },
+    "Russian": {
+      "text": "Перед использованием зарядите динамик. Включите его и включите Bluetooth на своем телефоне. Выберите динамик из списка для подключения. Воспроизводите музыку после сопряжения.",
+      "audio": "audio/bluetooth_speaker_ru.mp3"
+    },
+    "Arabic": {
+      "text": "اشحن مكبر الصوت قبل الاستخدام. قم بتشغيله وتمكين Bluetooth على هاتفك. حدد مكبر الصوت من القائمة للاتصال. قم بتشغيل الموسيقى الخاصة بك بمجرد إقرانها.",
+      "audio": "audio/bluetooth_speaker_ar.mp3"
+    },
+    "Chinese (Simplified)": {
+      "text": "使用前给扬声器充电。打开它并启用手机上的蓝牙。从列表中选择要连接的扬声器。配对后即可播放音乐。",
+      "audio": "audio/bluetooth_speaker_zh-CN.mp3"
+    },
+    "Japanese": {
+      "text": "使用前にスピーカーを充電してください。携帯電話の Bluetooth をオンにして有効にします。接続するスピーカーをリストから選択します。ペアリングしたら音楽を再生します。",
+      "audio": "audio/bluetooth_speaker_ja.mp3"
+    },
+    "Korean": {
+      "text": "사용하기 전에 스피커를 충전하십시오. 이를 켜고 휴대폰에서 Bluetooth를 활성화하십시오. 목록에서 연결할 스피커를 선택하세요. 페어링되면 음악을 재생하세요.",
+      "audio": "audio/bluetooth_speaker_ko.mp3"
+    },
+    "Indonesian": {
+      "text": "Isi daya speaker sebelum digunakan. Nyalakan dan aktifkan Bluetooth di ponsel Anda. Pilih speaker dari daftar untuk dihubungkan. Putar musik Anda setelah dipasangkan.",
+      "audio": "audio/bluetooth_speaker_id.mp3"
+    },
+    "Vietnamese": {
+      "text": "Sạc loa trước khi sử dụng. Bật nó lên và bật Bluetooth trên điện thoại của bạn. Chọn loa từ danh sách để kết nối. Phát nhạc của bạn sau khi được ghép nối.",
+      "audio": "audio/bluetooth_speaker_vi.mp3"
+    },
+    "Thai": {
+      "text": "ชาร์จลำโพงก่อนใช้งาน เปิดและเปิดใช้งาน Bluetooth บนโทรศัพท์ของคุณ เลือกลำโพงจากรายการเพื่อเชื่อมต่อ เล่นเพลงของคุณเมื่อจับคู่แล้ว",
+      "audio": "audio/bluetooth_speaker_th.mp3"
+    },
+    "Turkish": {
+      "text": "Kullanmadan önce hoparlörü şarj edin. Açın ve telefonunuzda Bluetooth'u etkinleştirin. Bağlanmak için listeden hoparlörü seçin. Eşleştirildikten sonra müziğinizi çalın.",
+      "audio": "audio/bluetooth_speaker_tr.mp3"
+    },
+    "Dutch": {
+      "text": "Laad de luidspreker op voor gebruik. Schakel het in en schakel Bluetooth in op uw telefoon. Selecteer de luidspreker uit de lijst waarmee u verbinding wilt maken. Speel je muziek af zodra deze is gekoppeld.",
+      "audio": "audio/bluetooth_speaker_nl.mp3"
+    },
+    "Polish": {
+      "text": "Naładuj głośnik przed użyciem. Włącz go i włącz Bluetooth w swoim telefonie. Wybierz głośnik z listy, aby się połączyć. Odtwarzaj muzykę po sparowaniu.",
+      "audio": "audio/bluetooth_speaker_pl.mp3"
+    },
+    "Ukrainian": {
+      "text": "Зарядіть динамік перед використанням. Увімкніть його та активуйте Bluetooth на телефоні. Виберіть динамік зі списку для підключення. Відтворюйте музику після створення пари.",
+      "audio": "audio/bluetooth_speaker_uk.mp3"
+    },
+    "Greek": {
+      "text": "Φορτίστε το ηχείο πριν από τη χρήση. Ενεργοποιήστε το και ενεργοποιήστε το Bluetooth στο τηλέφωνό σας. Επιλέξτε το ηχείο από τη λίστα για σύνδεση. Παίξτε τη μουσική σας μόλις γίνει σύζευξη.",
+      "audio": "audio/bluetooth_speaker_el.mp3"
+    },
+    "Hebrew": {
+      "text": "טען את הרמקול לפני השימוש. הפעל אותו והפעל את Bluetooth בטלפון שלך. בחר את הרמקול מהרשימה לחיבור. השמע את המוזיקה שלך לאחר ההתאמה.",
+      "audio": "audio/bluetooth_speaker_iw.mp3"
+    },
+    "Swahili": {
+      "text": "Chaji kipaza sauti kabla ya kutumia. Iwashe na uwashe Bluetooth kwenye simu yako. Chagua kipaza sauti kutoka kwenye orodha ili kuunganisha. Cheza muziki wako ukishaoanishwa.",
+      "audio": "audio/bluetooth_speaker_sw.mp3"
+    },
+    "Filipino": {
+      "text": "I-charge ang speaker bago gamitin. I-on ito at paganahin ang Bluetooth sa iyong telepono. Piliin ang speaker mula sa listahan upang kumonekta. I-play ang iyong musika kapag naipares na.",
+      "audio": "audio/bluetooth_speaker_tl.mp3"
+    },
+    "Malay": {
+      "text": "Cas pembesar suara sebelum digunakan. Hidupkannya dan dayakan Bluetooth pada telefon anda. Pilih pembesar suara daripada senarai untuk disambungkan. Mainkan muzik anda setelah digandingkan.",
+      "audio": "audio/bluetooth_speaker_ms.mp3"
+    },
+    "Romanian": {
+      "text": "Încărcați difuzorul înainte de utilizare. Porniți-l și activați Bluetooth pe telefon. Selectați difuzorul din listă pentru a vă conecta. Redați muzica după ce ați asociat.",
+      "audio": "audio/bluetooth_speaker_ro.mp3"
+    }
+  },
+  "LED Desk Lamp": {
+    "English": {
+      "text": "Plug in the lamp or charge it if it has a battery. Press the button to turn it on. Hold the button to change brightness. Adjust the arm to direct the light.",
+      "audio": "audio/led_desk_lamp_en.mp3"
+    },
+    "Hindi": {
+      "text": "लैंप को प्लग इन करें या अगर उसमें बैटरी है तो उसे चार्ज करें। इसे चालू करने के लिए बटन दबाएं. चमक बदलने के लिए बटन दबाए रखें। प्रकाश को निर्देशित करने के लिए हाथ को समायोजित करें।",
+      "audio": "audio/led_desk_lamp_hi.mp3"
+    },
+    "Telugu": {
+      "text": "బ్యాటరీని కలిగి ఉంటే దీపాన్ని ప్లగ్ చేయండి లేదా ఛార్జ్ చేయండి. దీన్ని ఆన్ చేయడానికి బటన్‌ను నొక్కండి. ప్రకాశాన్ని మార్చడానికి బటన్‌ను పట్టుకోండి. కాంతిని దర్శకత్వం చేయడానికి చేతిని సర్దుబాటు చేయండి.",
+      "audio": "audio/led_desk_lamp_te.mp3"
+    },
+    "Tamil": {
+      "text": "விளக்கை செருகவும் அல்லது பேட்டரி இருந்தால் சார்ஜ் செய்யவும். அதை இயக்க பொத்தானை அழுத்தவும். பிரகாசத்தை மாற்ற பொத்தானை அழுத்திப் பிடிக்கவும். ஒளியை இயக்க கையை சரிசெய்யவும்.",
+      "audio": "audio/led_desk_lamp_ta.mp3"
+    },
+    "Kannada": {
+      "text": "ದೀಪವನ್ನು ಪ್ಲಗ್ ಮಾಡಿ ಅಥವಾ ಬ್ಯಾಟರಿ ಹೊಂದಿದ್ದರೆ ಅದನ್ನು ಚಾರ್ಜ್ ಮಾಡಿ. ಅದನ್ನು ಆನ್ ಮಾಡಲು ಬಟನ್ ಒತ್ತಿರಿ. ಹೊಳಪನ್ನು ಬದಲಾಯಿಸಲು ಬಟನ್ ಅನ್ನು ಹಿಡಿದುಕೊಳ್ಳಿ. ಬೆಳಕನ್ನು ನಿರ್ದೇಶಿಸಲು ತೋಳನ್ನು ಹೊಂದಿಸಿ.",
+      "audio": "audio/led_desk_lamp_kn.mp3"
+    },
+    "Malayalam": {
+      "text": "വിളക്ക് പ്ലഗ് ഇൻ ചെയ്യുക അല്ലെങ്കിൽ ബാറ്ററി ഉണ്ടെങ്കിൽ അത് ചാർജ് ചെയ്യുക. അത് ഓണാക്കാൻ ബട്ടൺ അമർത്തുക. തെളിച്ചം മാറ്റാൻ ബട്ടൺ അമർത്തിപ്പിടിക്കുക. വെളിച്ചം നയിക്കാൻ കൈ ക്രമീകരിക്കുക.",
+      "audio": "audio/led_desk_lamp_ml.mp3"
+    },
+    "Bengali": {
+      "text": "ল্যাম্প লাগান বা ব্যাটারি থাকলে চার্জ করুন। এটি চালু করতে বোতাম টিপুন। উজ্জ্বলতা পরিবর্তন করতে বোতামটি ধরে রাখুন। আলোকে নির্দেশ করতে হাত সামঞ্জস্য করুন।",
+      "audio": "audio/led_desk_lamp_bn.mp3"
+    },
+    "Marathi": {
+      "text": "दिवा लावा किंवा बॅटरी असल्यास चार्ज करा. ते चालू करण्यासाठी बटण दाबा. ब्राइटनेस बदलण्यासाठी बटण दाबून ठेवा. प्रकाश निर्देशित करण्यासाठी हात समायोजित करा.",
+      "audio": "audio/led_desk_lamp_mr.mp3"
+    },
+    "Gujarati": {
+      "text": "લેમ્પ લગાવો અથવા જો તેની બેટરી હોય તો તેને ચાર્જ કરો. તેને ચાલુ કરવા માટે બટન દબાવો. તેજ બદલવા માટે બટન દબાવી રાખો. પ્રકાશને દિશામાન કરવા માટે હાથને સમાયોજિત કરો.",
+      "audio": "audio/led_desk_lamp_gu.mp3"
+    },
+    "Punjabi": {
+      "text": "ਲੈਂਪ ਲਗਾਓ ਜਾਂ ਇਸ ਨੂੰ ਚਾਰਜ ਕਰੋ ਜੇਕਰ ਇਸ ਵਿੱਚ ਬੈਟਰੀ ਹੈ। ਇਸਨੂੰ ਚਾਲੂ ਕਰਨ ਲਈ ਬਟਨ ਨੂੰ ਦਬਾਓ। ਚਮਕ ਬਦਲਣ ਲਈ ਬਟਨ ਨੂੰ ਦਬਾ ਕੇ ਰੱਖੋ। ਰੋਸ਼ਨੀ ਨੂੰ ਨਿਰਦੇਸ਼ਤ ਕਰਨ ਲਈ ਬਾਂਹ ਨੂੰ ਵਿਵਸਥਿਤ ਕਰੋ।",
+      "audio": "audio/led_desk_lamp_pa.mp3"
+    },
+    "Urdu": {
+      "text": "لیمپ لگائیں یا اگر اس میں بیٹری ہے تو اسے چارج کریں۔ اسے آن کرنے کے لیے بٹن کو دبائیں۔ چمک کو تبدیل کرنے کے لیے بٹن کو دبائیں۔ روشنی کو ہدایت کرنے کے لیے بازو کو ایڈجسٹ کریں۔",
+      "audio": "audio/led_desk_lamp_ur.mp3"
+    },
+    "Nepali": {
+      "text": "बत्ती जडान गर्नुहोस् वा ब्याट्री छ भने चार्ज गर्नुहोस्। यसलाई खोल्न बटन थिच्नुहोस्। चमक परिवर्तन गर्न बटन होल्ड गर्नुहोस्। प्रकाश निर्देशित गर्न हात मिलाउनुहोस्।",
+      "audio": "audio/led_desk_lamp_ne.mp3"
+    },
+    "Spanish": {
+      "text": "Enchufe la lámpara o cárguela si tiene batería. Presione el botón para encenderlo. Mantenga presionado el botón para cambiar el brillo. Ajuste el brazo para dirigir la luz.",
+      "audio": "audio/led_desk_lamp_es.mp3"
+    },
+    "French": {
+      "text": "Branchez la lampe ou chargez-la si elle est équipée d'une batterie. Appuyez sur le bouton pour l'allumer. Maintenez le bouton enfoncé pour modifier la luminosité. Ajustez le bras pour diriger la lumière.",
+      "audio": "audio/led_desk_lamp_fr.mp3"
+    },
+    "German": {
+      "text": "Schließen Sie die Lampe an oder laden Sie sie auf, wenn sie über einen Akku verfügt. Drücken Sie die Taste, um es einzuschalten. Halten Sie die Taste gedrückt, um die Helligkeit zu ändern. Passen Sie den Arm an, um das Licht auszurichten.",
+      "audio": "audio/led_desk_lamp_de.mp3"
+    },
+    "Italian": {
+      "text": "Collegare la lampada o caricarla se è dotata di batteria. Premere il pulsante per accenderlo. Tieni premuto il pulsante per modificare la luminosità. Regolare il braccio per dirigere la luce.",
+      "audio": "audio/led_desk_lamp_it.mp3"
+    },
+    "Portuguese": {
+      "text": "Conecte a lâmpada ou carregue-a se tiver bateria. Pressione o botão para ligá-lo. Segure o botão para alterar o brilho. Ajuste o braço para direcionar a luz.",
+      "audio": "audio/led_desk_lamp_pt.mp3"
+    },
+    "Russian": {
+      "text": "Подключите лампу или зарядите ее, если в ней есть аккумулятор. Нажмите кнопку, чтобы включить его. Удерживайте кнопку, чтобы изменить яркость. Отрегулируйте кронштейн, чтобы направить свет.",
+      "audio": "audio/led_desk_lamp_ru.mp3"
+    },
+    "Arabic": {
+      "text": "قم بتوصيل المصباح أو شحنه إذا كان يحتوي على بطارية. اضغط على الزر لتشغيله. اضغط مع الاستمرار على الزر لتغيير السطوع. اضبط الذراع لتوجيه الضوء.",
+      "audio": "audio/led_desk_lamp_ar.mp3"
+    },
+    "Chinese (Simplified)": {
+      "text": "插入灯或充电（如果有电池）。按下按钮将其打开。按住按钮可更改亮度。调整手臂以引导光线。",
+      "audio": "audio/led_desk_lamp_zh-CN.mp3"
+    },
+    "Japanese": {
+      "text": "ランプを接続するか、バッテリーがある場合は充電します。ボタンを押してオンにします。ボタンを押し続けると明るさを変更できます。アームを調整して光の方向を変えます。",
+      "audio": "audio/led_desk_lamp_ja.mp3"
+    },
+    "Korean": {
+      "text": "램프를 연결하거나 배터리가 있는 경우 충전하십시오. 버튼을 누르면 켜집니다. 버튼을 길게 누르면 밝기가 변경됩니다. 팔을 조정하여 빛의 방향을 지정하세요.",
+      "audio": "audio/led_desk_lamp_ko.mp3"
+    },
+    "Indonesian": {
+      "text": "Colokkan lampu atau isi daya jika dilengkapi baterai. Tekan tombol untuk menyalakannya. Tahan tombol untuk mengubah kecerahan. Sesuaikan lengan untuk mengarahkan cahaya.",
+      "audio": "audio/led_desk_lamp_id.mp3"
+    },
+    "Vietnamese": {
+      "text": "Cắm đèn hoặc sạc nếu có pin. Nhấn nút để bật nó lên. Giữ nút để thay đổi độ sáng. Điều chỉnh cánh tay để hướng ánh sáng.",
+      "audio": "audio/led_desk_lamp_vi.mp3"
+    },
+    "Thai": {
+      "text": "เสียบปลั๊กไฟหรือชาร์จไฟหากมีแบตเตอรี่ กดปุ่มเพื่อเปิดเครื่อง กดปุ่มค้างไว้เพื่อเปลี่ยนความสว่าง ปรับแขนให้ตรงแสง",
+      "audio": "audio/led_desk_lamp_th.mp3"
+    },
+    "Turkish": {
+      "text": "Lambayı takın veya pili varsa şarj edin. Açmak için düğmeye basın. Parlaklığı değiştirmek için düğmeyi basılı tutun. Işığı yönlendirmek için kolu ayarlayın.",
+      "audio": "audio/led_desk_lamp_tr.mp3"
+    },
+    "Dutch": {
+      "text": "Sluit de lamp aan of laad hem op als hij een batterij heeft. Druk op de knop om hem in te schakelen. Houd de knop ingedrukt om de helderheid te wijzigen. Verstel de arm om het licht te richten.",
+      "audio": "audio/led_desk_lamp_nl.mp3"
+    },
+    "Polish": {
+      "text": "Podłącz lampę lub naładuj ją, jeśli posiada baterię. Naciśnij przycisk, aby go włączyć. Przytrzymaj przycisk, aby zmienić jasność. Wyreguluj ramię, aby skierować światło.",
+      "audio": "audio/led_desk_lamp_pl.mp3"
+    },
+    "Ukrainian": {
+      "text": "Увімкніть лампу або зарядіть її, якщо вона має акумулятор. Натисніть кнопку, щоб увімкнути його. Утримуйте кнопку, щоб змінити яскравість. Відрегулюйте руку, щоб спрямувати світло.",
+      "audio": "audio/led_desk_lamp_uk.mp3"
+    },
+    "Greek": {
+      "text": "Συνδέστε τη λάμπα ή φορτίστε την εάν έχει μπαταρία. Πατήστε το κουμπί για να το ενεργοποιήσετε. Κρατήστε πατημένο το κουμπί για να αλλάξετε τη φωτεινότητα. Ρυθμίστε τον βραχίονα για να κατευθύνει το φως.",
+      "audio": "audio/led_desk_lamp_el.mp3"
+    },
+    "Hebrew": {
+      "text": "חבר את המנורה לחשמל או טען אותה אם יש לה סוללה. לחץ על הכפתור כדי להפעיל אותו. החזק את הלחצן כדי לשנות את הבהירות. כוונן את הזרוע כדי לכוון את האור.",
+      "audio": "audio/led_desk_lamp_iw.mp3"
+    },
+    "Swahili": {
+      "text": "Chomeka taa au chaji ikiwa ina betri. Bonyeza kitufe ili kuiwasha. Shikilia kitufe ili kubadilisha mwangaza. Rekebisha mkono ili kuelekeza mwanga.",
+      "audio": "audio/led_desk_lamp_sw.mp3"
+    },
+    "Filipino": {
+      "text": "Isaksak ang lampara o i-charge ito kung ito ay may baterya. Pindutin ang button para i-on ito. Pindutin ang pindutan upang baguhin ang liwanag. Ayusin ang braso upang idirekta ang liwanag.",
+      "audio": "audio/led_desk_lamp_tl.mp3"
+    },
+    "Malay": {
+      "text": "Pasangkan lampu atau caskannya jika ia mempunyai bateri. Tekan butang untuk menghidupkannya. Tahan butang untuk menukar kecerahan. Laraskan lengan untuk mengarahkan cahaya.",
+      "audio": "audio/led_desk_lamp_ms.mp3"
+    },
+    "Romanian": {
+      "text": "Conectați lampa sau încărcați-o dacă are o baterie. Apăsați butonul pentru a-l porni. Țineți apăsat butonul pentru a schimba luminozitatea. Reglați brațul pentru a direcționa lumina.",
+      "audio": "audio/led_desk_lamp_ro.mp3"
+    }
+  },
+  "Hair Dryer": {
+    "English": {
+      "text": "Plug in the dryer and select the heat and speed setting. Hold it a short distance from your hair. Use the cool setting to finish. Switch off and unplug after use.",
+      "audio": "audio/hair_dryer_en.mp3"
+    },
+    "Hindi": {
+      "text": "ड्रायर को प्लग इन करें और हीट और स्पीड सेटिंग चुनें। इसे अपने बालों से थोड़ी दूरी पर रखें। ख़त्म करने के लिए बढ़िया सेटिंग का उपयोग करें. उपयोग के बाद स्विच ऑफ करें और अनप्लग करें।",
+      "audio": "audio/hair_dryer_hi.mp3"
+    },
+    "Telugu": {
+      "text": "డ్రైయర్‌ని ప్లగ్ చేసి, వేడి మరియు వేగం సెట్టింగ్‌ను ఎంచుకోండి. మీ జుట్టు నుండి కొంచెం దూరంలో పట్టుకోండి. పూర్తి చేయడానికి చల్లని సెట్టింగ్‌ని ఉపయోగించండి. ఉపయోగం తర్వాత స్విచ్ ఆఫ్ మరియు అన్‌ప్లగ్ చేయండి.",
+      "audio": "audio/hair_dryer_te.mp3"
+    },
+    "Tamil": {
+      "text": "உலர்த்தியை செருகவும் மற்றும் வெப்பம் மற்றும் வேக அமைப்பைத் தேர்ந்தெடுக்கவும். உங்கள் தலைமுடியிலிருந்து சிறிது தூரம் பிடித்துக் கொள்ளுங்கள். முடிக்க குளிர் அமைப்பைப் பயன்படுத்தவும். பயன்பாட்டிற்குப் பிறகு அணைத்து, துண்டிக்கவும்.",
+      "audio": "audio/hair_dryer_ta.mp3"
+    },
+    "Kannada": {
+      "text": "ಡ್ರೈಯರ್ ಅನ್ನು ಪ್ಲಗ್ ಮಾಡಿ ಮತ್ತು ಶಾಖ ಮತ್ತು ವೇಗದ ಸೆಟ್ಟಿಂಗ್ ಅನ್ನು ಆಯ್ಕೆಮಾಡಿ. ನಿಮ್ಮ ಕೂದಲಿನಿಂದ ಸ್ವಲ್ಪ ದೂರದಲ್ಲಿ ಹಿಡಿದುಕೊಳ್ಳಿ. ಮುಗಿಸಲು ತಂಪಾದ ಸೆಟ್ಟಿಂಗ್ ಬಳಸಿ. ಬಳಕೆಯ ನಂತರ ಸ್ವಿಚ್ ಆಫ್ ಮಾಡಿ ಮತ್ತು ಅನ್‌ಪ್ಲಗ್ ಮಾಡಿ.",
+      "audio": "audio/hair_dryer_kn.mp3"
+    },
+    "Malayalam": {
+      "text": "ഡ്രയർ പ്ലഗ് ഇൻ ചെയ്‌ത് ഹീറ്റ് ആൻഡ് സ്പീഡ് സെറ്റിംഗ് തിരഞ്ഞെടുക്കുക. നിങ്ങളുടെ മുടിയിൽ നിന്ന് അൽപം അകലെ പിടിക്കുക. പൂർത്തിയാക്കാൻ രസകരമായ ക്രമീകരണം ഉപയോഗിക്കുക. ഉപയോഗത്തിന് ശേഷം സ്വിച്ച് ഓഫ് ചെയ്ത് അൺപ്ലഗ് ചെയ്യുക.",
+      "audio": "audio/hair_dryer_ml.mp3"
+    },
+    "Bengali": {
+      "text": "ড্রায়ার প্লাগ ইন করুন এবং তাপ এবং গতি সেটিং নির্বাচন করুন। এটি আপনার চুল থেকে অল্প দূরে রাখুন। শেষ করতে শীতল সেটিং ব্যবহার করুন। ব্যবহারের পরে সুইচ অফ এবং আনপ্লাগ করুন।",
+      "audio": "audio/hair_dryer_bn.mp3"
+    },
+    "Marathi": {
+      "text": "ड्रायरला प्लग इन करा आणि उष्णता आणि गती सेटिंग निवडा. आपल्या केसांपासून थोड्या अंतरावर धरून ठेवा. समाप्त करण्यासाठी थंड सेटिंग वापरा. वापर केल्यानंतर बंद करा आणि अनप्लग करा.",
+      "audio": "audio/hair_dryer_mr.mp3"
+    },
+    "Gujarati": {
+      "text": "ડ્રાયરને પ્લગ ઇન કરો અને હીટ અને સ્પીડ સેટિંગ પસંદ કરો. તેને તમારા વાળથી થોડે દૂર રાખો. સમાપ્ત કરવા માટે ઠંડી સેટિંગનો ઉપયોગ કરો. ઉપયોગ કર્યા પછી સ્વિચ ઓફ કરો અને અનપ્લગ કરો.",
+      "audio": "audio/hair_dryer_gu.mp3"
+    },
+    "Punjabi": {
+      "text": "ਡ੍ਰਾਇਅਰ ਵਿੱਚ ਪਲੱਗ ਲਗਾਓ ਅਤੇ ਗਰਮੀ ਅਤੇ ਗਤੀ ਸੈਟਿੰਗ ਦੀ ਚੋਣ ਕਰੋ। ਇਸ ਨੂੰ ਆਪਣੇ ਵਾਲਾਂ ਤੋਂ ਥੋੜ੍ਹੀ ਦੂਰੀ 'ਤੇ ਰੱਖੋ। ਮੁਕੰਮਲ ਕਰਨ ਲਈ ਠੰਡਾ ਸੈਟਿੰਗ ਵਰਤੋ. ਵਰਤੋਂ ਤੋਂ ਬਾਅਦ ਬੰਦ ਕਰੋ ਅਤੇ ਅਨਪਲੱਗ ਕਰੋ।",
+      "audio": "audio/hair_dryer_pa.mp3"
+    },
+    "Urdu": {
+      "text": "ڈرائر میں لگائیں اور حرارت اور رفتار کی ترتیب کو منتخب کریں۔ اسے اپنے بالوں سے تھوڑے فاصلے پر رکھیں۔ ختم کرنے کے لیے ٹھنڈی ترتیب کا استعمال کریں۔ استعمال کے بعد سوئچ آف اور ان پلگ کریں۔",
+      "audio": "audio/hair_dryer_ur.mp3"
+    },
+    "Nepali": {
+      "text": "ड्रायर प्लग इन गर्नुहोस् र गर्मी र गति सेटिङ चयन गर्नुहोस्। यसलाई आफ्नो कपालबाट अलि टाढा राख्नुहोस्। समाप्त गर्न कूल सेटिङ प्रयोग गर्नुहोस्। प्रयोग पछि स्विच अफ र अनप्लग गर्नुहोस्।",
+      "audio": "audio/hair_dryer_ne.mp3"
+    },
+    "Spanish": {
+      "text": "Enchufe la secadora y seleccione la configuración de calor y velocidad. Mantenlo a poca distancia de tu cabello. Utilice la configuración fría para terminar. Apagar y desenchufar después de su uso.",
+      "audio": "audio/hair_dryer_es.mp3"
+    },
+    "French": {
+      "text": "Branchez la sécheuse et sélectionnez le réglage de la chaleur et de la vitesse. Tenez-le à une courte distance de vos cheveux. Utilisez le réglage cool pour terminer. Éteignez et débranchez après utilisation.",
+      "audio": "audio/hair_dryer_fr.mp3"
+    },
+    "German": {
+      "text": "Schließen Sie den Trockner an und wählen Sie die Hitze- und Geschwindigkeitseinstellung. Halten Sie es in geringem Abstand von Ihrem Haar. Verwenden Sie zum Abschluss die Kühlstufe. Nach Gebrauch ausschalten und Netzstecker ziehen.",
+      "audio": "audio/hair_dryer_de.mp3"
+    },
+    "Italian": {
+      "text": "Collegare l'asciugatrice e selezionare l'impostazione di calore e velocità. Tienilo a breve distanza dai capelli. Usa l'impostazione interessante per terminare. Spegnere e scollegare dopo l'uso.",
+      "audio": "audio/hair_dryer_it.mp3"
+    },
+    "Portuguese": {
+      "text": "Conecte a secadora e selecione a configuração de calor e velocidade. Segure-o a uma curta distância do cabelo. Use a configuração legal para finalizar. Desligue e desconecte após o uso.",
+      "audio": "audio/hair_dryer_pt.mp3"
+    },
+    "Russian": {
+      "text": "Подключите сушилку и выберите режим нагрева и скорости. Держите его на небольшом расстоянии от волос. Для завершения используйте прохладную настройку. Выключите и отсоедините устройство от сети после использования.",
+      "audio": "audio/hair_dryer_ru.mp3"
+    },
+    "Arabic": {
+      "text": "قم بتوصيل المجفف وحدد إعداد الحرارة والسرعة. احتفظ به على مسافة قصيرة من شعرك. استخدم الإعداد البارد للانتهاء. قم بإيقاف تشغيله وفصله بعد الاستخدام.",
+      "audio": "audio/hair_dryer_ar.mp3"
+    },
+    "Chinese (Simplified)": {
+      "text": "插入烘干机并选择温度和速度设置。将其与头发保持一小段距离。使用冷设置完成。使用后关闭电源并拔掉插头。",
+      "audio": "audio/hair_dryer_zh-CN.mp3"
+    },
+    "Japanese": {
+      "text": "ドライヤーを接続し、熱と速度の設定を選択します。髪から少し離して持ちます。仕上げにはクール設定を使用してください。使用後はスイッチを切り、プラグを抜いてください。",
+      "audio": "audio/hair_dryer_ja.mp3"
+    },
+    "Korean": {
+      "text": "건조기를 연결하고 온도와 속도 설정을 선택하세요. 머리카락에서 짧은 거리를 유지하세요. 멋진 설정을 사용하여 마무리하세요. 사용 후에는 스위치를 끄고 플러그를 뽑으십시오.",
+      "audio": "audio/hair_dryer_ko.mp3"
+    },
+    "Indonesian": {
+      "text": "Colokkan pengering dan pilih pengaturan panas dan kecepatan. Pegang agak jauh dari rambut Anda. Gunakan pengaturan keren untuk menyelesaikannya. Matikan dan cabut steker setelah digunakan.",
+      "audio": "audio/hair_dryer_id.mp3"
+    },
+    "Vietnamese": {
+      "text": "Cắm điện máy sấy và chọn cài đặt nhiệt độ và tốc độ. Giữ nó cách tóc một khoảng ngắn. Sử dụng cài đặt mát mẻ để hoàn tất. Tắt và rút phích cắm sau khi sử dụng.",
+      "audio": "audio/hair_dryer_vi.mp3"
+    },
+    "Thai": {
+      "text": "เสียบปลั๊กเครื่องอบผ้าแล้วเลือกการตั้งค่าความร้อนและความเร็ว ถือให้ห่างจากเส้นผมเล็กน้อย ใช้การตั้งค่าแบบเย็นเพื่อเสร็จสิ้น ปิดและถอดปลั๊กหลังการใช้งาน",
+      "audio": "audio/hair_dryer_th.mp3"
+    },
+    "Turkish": {
+      "text": "Kurutucuyu prize takın ve ısı ve hız ayarını seçin. Saçınızdan kısa bir mesafede tutun. Bitirmek için soğutma ayarını kullanın. Kullandıktan sonra kapatın ve fişini çekin.",
+      "audio": "audio/hair_dryer_tr.mp3"
+    },
+    "Dutch": {
+      "text": "Sluit de droger aan en selecteer de warmte- en snelheidsinstelling. Houd het op korte afstand van je haar. Gebruik de koele stand om af te ronden. Na gebruik uitschakelen en loskoppelen.",
+      "audio": "audio/hair_dryer_nl.mp3"
+    },
+    "Polish": {
+      "text": "Podłącz suszarkę i wybierz ustawienie temperatury i prędkości. Trzymaj go w niewielkiej odległości od włosów. Aby zakończyć, użyj ustawienia chłodzenia. Po użyciu wyłącz i odłącz.",
+      "audio": "audio/hair_dryer_pl.mp3"
+    },
+    "Ukrainian": {
+      "text": "Підключіть сушильну машину до розетки та виберіть налаштування нагріву та швидкості. Тримайте його на невеликій відстані від волосся. Використовуйте холодне налаштування, щоб завершити. Після використання вимикайте та від’єднуйте від мережі.",
+      "audio": "audio/hair_dryer_uk.mp3"
+    },
+    "Greek": {
+      "text": "Συνδέστε το στεγνωτήριο και επιλέξτε τη ρύθμιση θερμότητας και ταχύτητας. Κρατήστε το σε μικρή απόσταση από τα μαλλιά σας. Χρησιμοποιήστε τη ρύθμιση ψύξης για να τελειώσετε. Απενεργοποιήστε και αποσυνδέστε το μετά τη χρήση.",
+      "audio": "audio/hair_dryer_el.mp3"
+    },
+    "Hebrew": {
+      "text": "חבר את המייבש ובחר את הגדרת החום והמהירות. החזק אותו במרחק קצר מהשיער שלך. השתמש בהגדרה הקרירה כדי לסיים. כבה ונתק מהחשמל לאחר השימוש.",
+      "audio": "audio/hair_dryer_iw.mp3"
+    },
+    "Swahili": {
+      "text": "Chomeka kavu na uchague mpangilio wa joto na kasi. Shikilia kwa umbali mfupi kutoka kwa nywele zako. Tumia mpangilio wa baridi kumaliza. Zima na chomoa baada ya matumizi.",
+      "audio": "audio/hair_dryer_sw.mp3"
+    },
+    "Filipino": {
+      "text": "Isaksak ang dryer at piliin ang setting ng init at bilis. Hawakan ito ng maikling distansya mula sa iyong buhok. Gamitin ang cool na setting para matapos. I-off at i-unplug pagkatapos gamitin.",
+      "audio": "audio/hair_dryer_tl.mp3"
+    },
+    "Malay": {
+      "text": "Pasangkan pengering dan pilih tetapan haba dan kelajuan. Pegang jarak pendek dari rambut anda. Gunakan tetapan sejuk untuk menyelesaikannya. Matikan dan cabut plag selepas digunakan.",
+      "audio": "audio/hair_dryer_ms.mp3"
+    },
+    "Romanian": {
+      "text": "Conectați uscătorul și selectați setarea de căldură și viteză. Țineți-l la mică distanță de păr. Utilizați setarea rece pentru a termina. Opriți și deconectați-l după utilizare.",
+      "audio": "audio/hair_dryer_ro.mp3"
+    }
+  },
+  "Mixer Grinder": {
+    "English": {
+      "text": "Add ingredients to the jar and close the lid tightly. Fix the jar onto the base. Select a speed and run in short bursts. Switch off before opening the lid.",
+      "audio": "audio/mixer_grinder_en.mp3"
+    },
+    "Hindi": {
+      "text": "जार में सामग्री डालें और ढक्कन कसकर बंद कर दें। जार को आधार पर ठीक करें। एक गति चुनें और छोटी-छोटी फुहारों में दौड़ें। ढक्कन खोलने से पहले स्विच ऑफ कर दें।",
+      "audio": "audio/mixer_grinder_hi.mp3"
+    },
+    "Telugu": {
+      "text": "కూజాకు పదార్థాలను వేసి మూత గట్టిగా మూసివేయండి. బేస్ మీద కూజాను పరిష్కరించండి. వేగాన్ని ఎంచుకుని, చిన్న బరస్ట్‌లలో పరుగెత్తండి. మూత తెరవడానికి ముందు స్విచ్ ఆఫ్ చేయండి.",
+      "audio": "audio/mixer_grinder_te.mp3"
+    },
+    "Tamil": {
+      "text": "ஜாடியில் பொருட்களைச் சேர்த்து, மூடியை இறுக்கமாக மூடு. ஜாடியை அடித்தளத்தில் சரிசெய்யவும். வேகத்தைத் தேர்ந்தெடுத்து குறுகிய வெடிப்புகளில் இயக்கவும். மூடியைத் திறப்பதற்கு முன் அணைக்கவும்.",
+      "audio": "audio/mixer_grinder_ta.mp3"
+    },
+    "Kannada": {
+      "text": "ಜಾರ್ಗೆ ಪದಾರ್ಥಗಳನ್ನು ಸೇರಿಸಿ ಮತ್ತು ಮುಚ್ಚಳವನ್ನು ಬಿಗಿಯಾಗಿ ಮುಚ್ಚಿ. ಜಾರ್ ಅನ್ನು ಬೇಸ್ನಲ್ಲಿ ಸರಿಪಡಿಸಿ. ವೇಗವನ್ನು ಆಯ್ಕೆಮಾಡಿ ಮತ್ತು ಸಣ್ಣ ಸ್ಫೋಟಗಳಲ್ಲಿ ರನ್ ಮಾಡಿ. ಮುಚ್ಚಳವನ್ನು ತೆರೆಯುವ ಮೊದಲು ಸ್ವಿಚ್ ಆಫ್ ಮಾಡಿ.",
+      "audio": "audio/mixer_grinder_kn.mp3"
+    },
+    "Malayalam": {
+      "text": "പാത്രത്തിൽ ചേരുവകൾ ചേർത്ത് ലിഡ് ദൃഡമായി അടയ്ക്കുക. പാത്രം അടിത്തറയിലേക്ക് ശരിയാക്കുക. ഒരു വേഗത തിരഞ്ഞെടുത്ത് ചെറിയ പൊട്ടിത്തെറികളിൽ ഓടുക. ലിഡ് തുറക്കുന്നതിന് മുമ്പ് സ്വിച്ച് ഓഫ് ചെയ്യുക.",
+      "audio": "audio/mixer_grinder_ml.mp3"
+    },
+    "Bengali": {
+      "text": "বয়ামে উপাদান যোগ করুন এবং ঢাকনা শক্তভাবে বন্ধ করুন। বেস সম্মুখের জার ঠিক করুন। একটি গতি নির্বাচন করুন এবং ছোট বিস্ফোরণে দৌড়ান। ঢাকনা খোলার আগে সুইচ অফ করুন।",
+      "audio": "audio/mixer_grinder_bn.mp3"
+    },
+    "Marathi": {
+      "text": "जारमध्ये साहित्य घाला आणि झाकण घट्ट बंद करा. किलकिले बेसवर फिक्स करा. वेग निवडा आणि लहान फटांमध्ये धावा. झाकण उघडण्यापूर्वी बंद करा.",
+      "audio": "audio/mixer_grinder_mr.mp3"
+    },
+    "Gujarati": {
+      "text": "જારમાં ઘટકો ઉમેરો અને ઢાંકણને ચુસ્તપણે બંધ કરો. જારને આધાર પર ઠીક કરો. ઝડપ પસંદ કરો અને ટૂંકા વિસ્ફોટોમાં દોડો. ઢાંકણ ખોલતા પહેલા સ્વિચ ઓફ કરો.",
+      "audio": "audio/mixer_grinder_gu.mp3"
+    },
+    "Punjabi": {
+      "text": "ਸ਼ੀਸ਼ੀ ਵਿੱਚ ਸਮੱਗਰੀ ਸ਼ਾਮਲ ਕਰੋ ਅਤੇ ਢੱਕਣ ਨੂੰ ਕੱਸ ਕੇ ਬੰਦ ਕਰੋ। ਜਾਰ ਨੂੰ ਅਧਾਰ 'ਤੇ ਫਿਕਸ ਕਰੋ। ਇੱਕ ਗਤੀ ਚੁਣੋ ਅਤੇ ਛੋਟੇ ਬਰਸਟ ਵਿੱਚ ਦੌੜੋ। ਢੱਕਣ ਨੂੰ ਖੋਲ੍ਹਣ ਤੋਂ ਪਹਿਲਾਂ ਸਵਿੱਚ ਆਫ ਕਰੋ।",
+      "audio": "audio/mixer_grinder_pa.mp3"
+    },
+    "Urdu": {
+      "text": "جار میں اجزاء شامل کریں اور ڑککن کو مضبوطی سے بند کریں۔ جار کو بیس پر لگائیں۔ رفتار کا انتخاب کریں اور شارٹ برسٹ میں دوڑیں۔ ڑککن کھولنے سے پہلے سوئچ آف کریں۔",
+      "audio": "audio/mixer_grinder_ur.mp3"
+    },
+    "Nepali": {
+      "text": "जारमा सामग्रीहरू थप्नुहोस् र ढक्कन कडा रूपमा बन्द गर्नुहोस्। जारलाई आधारमा फिक्स गर्नुहोस्। गति चयन गर्नुहोस् र छोटो फटहरूमा दौड्नुहोस्। ढक्कन खोल्नु अघि स्विच अफ गर्नुहोस्।",
+      "audio": "audio/mixer_grinder_ne.mp3"
+    },
+    "Spanish": {
+      "text": "Agregue los ingredientes al frasco y cierre bien la tapa. Fija el frasco a la base. Selecciona una velocidad y corre en ráfagas cortas. Apagar antes de abrir la tapa.",
+      "audio": "audio/mixer_grinder_es.mp3"
+    },
+    "French": {
+      "text": "Ajoutez les ingrédients dans le pot et fermez bien le couvercle. Fixez le pot sur la base. Sélectionnez une vitesse et courez par courtes rafales. Éteignez avant d'ouvrir le couvercle.",
+      "audio": "audio/mixer_grinder_fr.mp3"
+    },
+    "German": {
+      "text": "Geben Sie die Zutaten in das Glas und schließen Sie den Deckel fest. Befestigen Sie das Glas auf dem Sockel. Wählen Sie eine Geschwindigkeit und laufen Sie in kurzen Stößen. Vor dem Öffnen des Deckels ausschalten.",
+      "audio": "audio/mixer_grinder_de.mp3"
+    },
+    "Italian": {
+      "text": "Aggiungi gli ingredienti al barattolo e chiudi bene il coperchio. Fissare il barattolo sulla base. Seleziona una velocità e corri a raffiche brevi. Spegnere prima di aprire il coperchio.",
+      "audio": "audio/mixer_grinder_it.mp3"
+    },
+    "Portuguese": {
+      "text": "Adicione os ingredientes ao frasco e feche bem a tampa. Fixe o frasco na base. Selecione uma velocidade e corra em rajadas curtas. Desligue antes de abrir a tampa.",
+      "audio": "audio/mixer_grinder_pt.mp3"
+    },
+    "Russian": {
+      "text": "Добавьте ингредиенты в банку и плотно закройте крышку. Закрепите банку на основании. Выберите скорость и бегайте короткими очередями. Выключайте, прежде чем открывать крышку.",
+      "audio": "audio/mixer_grinder_ru.mp3"
+    },
+    "Arabic": {
+      "text": "أضف المكونات إلى الجرة وأغلق الغطاء بإحكام. ثبت الجرة على القاعدة. حدد السرعة وقم بالركض على دفعات قصيرة. أطفئه قبل فتح الغطاء.",
+      "audio": "audio/mixer_grinder_ar.mp3"
+    },
+    "Chinese (Simplified)": {
+      "text": "将配料添加到罐子中并盖紧盖子。将罐子固定到底座上。选择一个速度并短时间跑。打开盖子之前先关闭电源。",
+      "audio": "audio/mixer_grinder_zh-CN.mp3"
+    },
+    "Japanese": {
+      "text": "瓶に材料を入れて蓋をしっかり閉めます。瓶をベースに固定します。速度を選択して短時間で実行します。蓋を開ける前にスイッチを切ってください。",
+      "audio": "audio/mixer_grinder_ja.mp3"
+    },
+    "Korean": {
+      "text": "용기에 재료를 넣고 뚜껑을 꼭 닫아주세요. 항아리를 베이스에 고정하세요. 속도를 선택하고 짧은 시간 동안 달리세요. 뚜껑을 열기 전에 전원을 끄십시오.",
+      "audio": "audio/mixer_grinder_ko.mp3"
+    },
+    "Indonesian": {
+      "text": "Tambahkan bahan ke dalam stoples dan tutup rapat. Pasang toples ke alasnya. Pilih kecepatan dan jalankan dalam waktu singkat. Matikan sebelum membuka tutupnya.",
+      "audio": "audio/mixer_grinder_id.mp3"
+    },
+    "Vietnamese": {
+      "text": "Thêm nguyên liệu vào lọ và đậy nắp thật chặt. Cố định bình vào đế. Chọn tốc độ và chạy từng đợt ngắn. Tắt điện trước khi mở nắp.",
+      "audio": "audio/mixer_grinder_vi.mp3"
+    },
+    "Thai": {
+      "text": "ใส่ส่วนผสมลงในขวดแล้วปิดฝาให้แน่น ติดขวดไว้บนฐาน เลือกความเร็วและวิ่งเป็นช่วงสั้นๆ ปิดสวิตช์ก่อนเปิดฝา",
+      "audio": "audio/mixer_grinder_th.mp3"
+    },
+    "Turkish": {
+      "text": "Malzemeleri kavanoza ekleyin ve kapağını sıkıca kapatın. Kavanozu tabana sabitleyin. Bir hız seçin ve kısa aralıklarla koşun. Kapağı açmadan önce kapatın.",
+      "audio": "audio/mixer_grinder_tr.mp3"
+    },
+    "Dutch": {
+      "text": "Voeg ingrediënten toe aan de pot en sluit het deksel goed. Bevestig de pot op de basis. Selecteer een snelheid en ren in korte bursts. Schakel uit voordat u het deksel opent.",
+      "audio": "audio/mixer_grinder_nl.mp3"
+    },
+    "Polish": {
+      "text": "Dodaj składniki do słoika i szczelnie zamknij pokrywkę. Przymocuj słoik do podstawy. Wybierz prędkość i biegaj w krótkich seriach. Wyłączyć przed otwarciem pokrywy.",
+      "audio": "audio/mixer_grinder_pl.mp3"
+    },
+    "Ukrainian": {
+      "text": "Додайте інгредієнти в банку і щільно закрийте кришкою. Закріпіть банку на основі. Виберіть швидкість і біжіть короткими серіями. Вимкніть перед відкриттям кришки.",
+      "audio": "audio/mixer_grinder_uk.mp3"
+    },
+    "Greek": {
+      "text": "Προσθέστε τα υλικά στο βάζο και κλείστε καλά το καπάκι. Στερεώστε το βάζο στη βάση. Επιλέξτε μια ταχύτητα και τρέξτε σε σύντομες ριπές. Απενεργοποιήστε πριν ανοίξετε το καπάκι.",
+      "audio": "audio/mixer_grinder_el.mp3"
+    },
+    "Hebrew": {
+      "text": "מוסיפים מרכיבים לצנצנת וסוגרים היטב את המכסה. מקבעים את הצנצנת על הבסיס. בחר מהירות ורוץ בפרצים קצרים. כבה לפני פתיחת המכסה.",
+      "audio": "audio/mixer_grinder_iw.mp3"
+    },
+    "Swahili": {
+      "text": "Ongeza viungo kwenye jar na funga kifuniko kwa ukali. Kurekebisha jar kwenye msingi. Chagua kasi na ukimbie kwa milipuko mifupi. Zima kabla ya kufungua kifuniko.",
+      "audio": "audio/mixer_grinder_sw.mp3"
+    },
+    "Filipino": {
+      "text": "Magdagdag ng mga sangkap sa garapon at isara nang mahigpit ang takip. Ayusin ang garapon sa base. Pumili ng bilis at tumakbo sa maikling pagsabog. Patayin bago buksan ang takip.",
+      "audio": "audio/mixer_grinder_tl.mp3"
+    },
+    "Malay": {
+      "text": "Masukkan bahan ke dalam balang dan tutup penutup dengan ketat. Betulkan balang ke pangkalan. Pilih kelajuan dan lari dalam semburan pendek. Matikan sebelum membuka penutup.",
+      "audio": "audio/mixer_grinder_ms.mp3"
+    },
+    "Romanian": {
+      "text": "Adăugați ingredientele în borcan și închideți bine capacul. Fixați borcanul pe bază. Selectați o viteză și alergați în rafale scurte. Opriți înainte de a deschide capacul.",
+      "audio": "audio/mixer_grinder_ro.mp3"
+    }
+  },
+  "Pressure Cooker": {
+    "English": {
+      "text": "Add food and water, then close the lid firmly until it locks. Place the weight on top and heat on medium. Count the whistles as per your recipe. Let the pressure release fully before opening.",
+      "audio": "audio/pressure_cooker_en.mp3"
+    },
+    "Hindi": {
+      "text": "भोजन और पानी डालें, फिर ढक्कन को मजबूती से बंद कर दें जब तक कि वह बंद न हो जाए। वजन को ऊपर रखें और मध्यम आंच पर गर्म करें। अपनी रेसिपी के अनुसार सीटियाँ गिनें। खोलने से पहले दबाव पूरी तरह निकल जाने दें।",
+      "audio": "audio/pressure_cooker_hi.mp3"
+    },
+    "Telugu": {
+      "text": "ఆహారం మరియు నీరు వేసి, ఆపై మూత లాక్ అయ్యే వరకు గట్టిగా మూసివేయండి. పైన బరువు ఉంచండి మరియు మీడియం మీద వేడి చేయండి. మీ రెసిపీ ప్రకారం ఈలలను లెక్కించండి. తెరవడానికి ముందు ఒత్తిడిని పూర్తిగా విడుదల చేయనివ్వండి.",
+      "audio": "audio/pressure_cooker_te.mp3"
+    },
+    "Tamil": {
+      "text": "உணவு மற்றும் தண்ணீரைச் சேர்த்து, மூடி பூட்டப்படும் வரை உறுதியாக மூடவும். எடையை மேலே வைத்து நடுத்தரத்தில் சூடாக்கவும். உங்கள் செய்முறையின்படி விசில்களை எண்ணுங்கள். திறப்பதற்கு முன் அழுத்தத்தை முழுமையாக விடுவிக்கவும்.",
+      "audio": "audio/pressure_cooker_ta.mp3"
+    },
+    "Kannada": {
+      "text": "ಆಹಾರ ಮತ್ತು ನೀರನ್ನು ಸೇರಿಸಿ, ನಂತರ ಮುಚ್ಚಳವನ್ನು ಮುಚ್ಚುವವರೆಗೆ ಬಿಗಿಯಾಗಿ ಮುಚ್ಚಿ. ತೂಕವನ್ನು ಮೇಲೆ ಇರಿಸಿ ಮತ್ತು ಮಧ್ಯಮವಾಗಿ ಬಿಸಿ ಮಾಡಿ. ನಿಮ್ಮ ಪಾಕವಿಧಾನದ ಪ್ರಕಾರ ಸೀಟಿಗಳನ್ನು ಎಣಿಸಿ. ತೆರೆಯುವ ಮೊದಲು ಒತ್ತಡವನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಬಿಡುಗಡೆ ಮಾಡೋಣ.",
+      "audio": "audio/pressure_cooker_kn.mp3"
+    },
+    "Malayalam": {
+      "text": "ഭക്ഷണവും വെള്ളവും ചേർക്കുക, എന്നിട്ട് അത് പൂട്ടുന്നത് വരെ ദൃഡമായി അടയ്ക്കുക. മുകളിൽ ഭാരം വയ്ക്കുക, ഇടത്തരം ചൂടാക്കുക. നിങ്ങളുടെ പാചകക്കുറിപ്പ് അനുസരിച്ച് വിസിലുകൾ എണ്ണുക. തുറക്കുന്നതിന് മുമ്പ് മർദ്ദം പൂർണ്ണമായും വിടുക.",
+      "audio": "audio/pressure_cooker_ml.mp3"
+    },
+    "Bengali": {
+      "text": "খাদ্য এবং জল যোগ করুন, তারপর দৃঢ়ভাবে ঢাকনা বন্ধ করুন যতক্ষণ না এটি লক হয়। উপরে ওজন রাখুন এবং মাঝারি আঁচে। আপনার রেসিপি অনুযায়ী হুইসেল গণনা করুন। খোলার আগে চাপ সম্পূর্ণরূপে মুক্তি দিন।",
+      "audio": "audio/pressure_cooker_bn.mp3"
+    },
+    "Marathi": {
+      "text": "अन्न आणि पाणी घाला, नंतर ते लॉक होईपर्यंत झाकण घट्ट बंद करा. वर वजन ठेवा आणि मध्यम आचेवर ठेवा. तुमच्या रेसिपीनुसार शिट्ट्या मोजा. उघडण्यापूर्वी दबाव पूर्णपणे सोडू द्या.",
+      "audio": "audio/pressure_cooker_mr.mp3"
+    },
+    "Gujarati": {
+      "text": "ખોરાક અને પાણી ઉમેરો, પછી ઢાંકણને લૉક ન થાય ત્યાં સુધી તેને નિશ્ચિતપણે બંધ કરો. ઉપર વજન મૂકો અને મધ્યમ તાપ કરો. તમારી રેસીપી મુજબ સીટીઓ ગણો. ખોલતા પહેલા દબાણને સંપૂર્ણપણે છોડવા દો.",
+      "audio": "audio/pressure_cooker_gu.mp3"
+    },
+    "Punjabi": {
+      "text": "ਭੋਜਨ ਅਤੇ ਪਾਣੀ ਪਾਓ, ਫਿਰ ਢੱਕਣ ਨੂੰ ਮਜ਼ਬੂਤੀ ਨਾਲ ਬੰਦ ਕਰੋ ਜਦੋਂ ਤੱਕ ਇਹ ਲਾਕ ਨਾ ਹੋ ਜਾਵੇ। ਭਾਰ ਨੂੰ ਸਿਖਰ 'ਤੇ ਰੱਖੋ ਅਤੇ ਮੱਧਮ 'ਤੇ ਗਰਮ ਕਰੋ. ਆਪਣੀ ਵਿਅੰਜਨ ਦੇ ਅਨੁਸਾਰ ਸੀਟੀਆਂ ਦੀ ਗਿਣਤੀ ਕਰੋ। ਖੋਲ੍ਹਣ ਤੋਂ ਪਹਿਲਾਂ ਦਬਾਅ ਨੂੰ ਪੂਰੀ ਤਰ੍ਹਾਂ ਛੱਡਣ ਦਿਓ।",
+      "audio": "audio/pressure_cooker_pa.mp3"
+    },
+    "Urdu": {
+      "text": "کھانا اور پانی شامل کریں، پھر ڈھکن کو مضبوطی سے بند کریں جب تک کہ یہ بند نہ ہوجائے۔ وزن کو اوپر رکھیں اور درمیانے درجے پر گرم کریں۔ اپنی ترکیب کے مطابق سیٹیوں کو گنیں۔ کھولنے سے پہلے دباؤ کو مکمل طور پر چھوڑنے دیں۔",
+      "audio": "audio/pressure_cooker_ur.mp3"
+    },
+    "Nepali": {
+      "text": "खाना र पानी थप्नुहोस्, त्यसपछि यो लक नभएसम्म ढक्कन बलियो बन्द गर्नुहोस्। वजन माथि राख्नुहोस् र मध्यममा तातो गर्नुहोस्। आफ्नो नुस्खा अनुसार सीटीहरू गणना गर्नुहोस्। खोल्नु अघि दबाब पूर्ण रूपमा रिलीज गर्न दिनुहोस्।",
+      "audio": "audio/pressure_cooker_ne.mp3"
+    },
+    "Spanish": {
+      "text": "Agregue comida y agua, luego cierre la tapa firmemente hasta que encaje. Coloque el peso encima y caliente a fuego medio. Cuente los silbatos según su receta. Deje que la presión se libere completamente antes de abrir.",
+      "audio": "audio/pressure_cooker_es.mp3"
+    },
+    "French": {
+      "text": "Ajoutez de la nourriture et de l'eau, puis fermez fermement le couvercle jusqu'à ce qu'il se verrouille. Placez le poids dessus et faites chauffer à feu moyen. Comptez les sifflements selon votre recette. Laissez la pression se relâcher complètement avant d'ouvrir.",
+      "audio": "audio/pressure_cooker_fr.mp3"
+    },
+    "German": {
+      "text": "Geben Sie Futter und Wasser hinzu und schließen Sie dann den Deckel fest, bis er einrastet. Legen Sie das Gewicht darauf und erhitzen Sie es auf mittlerer Stufe. Zählen Sie die Pfeifen gemäß Ihrem Rezept. Lassen Sie den Druck vor dem Öffnen vollständig ablassen.",
+      "audio": "audio/pressure_cooker_de.mp3"
+    },
+    "Italian": {
+      "text": "Aggiungere cibo e acqua, quindi chiudere saldamente il coperchio finché non si blocca. Posizionare il peso sopra e scaldare a fuoco medio. Conta i fischi secondo la tua ricetta. Lasciare che la pressione si rilasci completamente prima di aprire.",
+      "audio": "audio/pressure_cooker_it.mp3"
+    },
+    "Portuguese": {
+      "text": "Adicione comida e água e feche bem a tampa até travar. Coloque o peso por cima e leve ao fogo médio. Conte os assobios conforme sua receita. Deixe a pressão liberar completamente antes de abrir.",
+      "audio": "audio/pressure_cooker_pt.mp3"
+    },
+    "Russian": {
+      "text": "Добавьте еду и воду, затем плотно закройте крышку до щелчка. Поместите сверху груз и нагрейте на среднем огне. Посчитайте свистульки по вашему рецепту. Перед открытием дайте полностью сбросить давление.",
+      "audio": "audio/pressure_cooker_ru.mp3"
+    },
+    "Arabic": {
+      "text": "أضف الطعام والماء، ثم أغلق الغطاء بإحكام حتى يُغلق. ضع الوزن في الأعلى وسخنه على درجة متوسطة. عد الصفارات حسب وصفتك. اترك الضغط يتحرر بالكامل قبل الفتح.",
+      "audio": "audio/pressure_cooker_ar.mp3"
+    },
+    "Chinese (Simplified)": {
+      "text": "添加食物和水，然后紧紧关闭盖子直至其锁定。将重物放在上面，用中火加热。根据你的食谱计算口哨的数量。打开前让压力完全释放。",
+      "audio": "audio/pressure_cooker_zh-CN.mp3"
+    },
+    "Japanese": {
+      "text": "餌と水を加え、蓋がロックされるまでしっかりと閉めてください。上に重りを置き、中火にかけます。レシピに従ってホイッスルの数を数えます。開く前に圧力を完全に解放してください。",
+      "audio": "audio/pressure_cooker_ja.mp3"
+    },
+    "Korean": {
+      "text": "음식과 물을 넣고 잠길 때까지 뚜껑을 단단히 닫습니다. 무게추를 위에 놓고 중간 불에 가열하세요. 조리법에 따라 휘파람의 수를 세십시오. 열기 전에 압력을 완전히 빼십시오.",
+      "audio": "audio/pressure_cooker_ko.mp3"
+    },
+    "Indonesian": {
+      "text": "Tambahkan makanan dan air, lalu tutup rapat hingga terkunci. Letakkan beban di atas dan panaskan dengan api sedang. Hitung peluit sesuai resep Anda. Biarkan tekanan terlepas sepenuhnya sebelum dibuka.",
+      "audio": "audio/pressure_cooker_id.mp3"
+    },
+    "Vietnamese": {
+      "text": "Thêm thức ăn và nước vào, sau đó đóng chặt nắp cho đến khi khóa lại. Đặt vật nặng lên trên và đun nóng ở mức trung bình. Đếm tiếng huýt sáo theo công thức của bạn. Hãy để áp suất được giải phóng hoàn toàn trước khi mở.",
+      "audio": "audio/pressure_cooker_vi.mp3"
+    },
+    "Thai": {
+      "text": "ใส่อาหารและน้ำ จากนั้นปิดฝาให้แน่นจนล็อค วางน้ำหนักไว้ด้านบนและตั้งไฟปานกลาง นับนกหวีดตามสูตรของคุณ ปล่อยให้แรงดันระบายออกจนสุดก่อนเปิด",
+      "audio": "audio/pressure_cooker_th.mp3"
+    },
+    "Turkish": {
+      "text": "Yiyecek ve suyu ekleyin ve ardından kilitlenene kadar kapağı sıkıca kapatın. Ağırlığı üstüne yerleştirin ve orta ateşte ısıtın. Düdükleri tarifinize göre sayın. Açmadan önce basıncın tamamen boşalmasını sağlayın.",
+      "audio": "audio/pressure_cooker_tr.mp3"
+    },
+    "Dutch": {
+      "text": "Voeg voedsel en water toe en sluit het deksel stevig totdat het vastklikt. Plaats het gewicht erop en verwarm op medium. Tel de fluitjes volgens uw recept. Laat de druk volledig ontsnappen voordat u hem opent.",
+      "audio": "audio/pressure_cooker_nl.mp3"
+    },
+    "Polish": {
+      "text": "Dodaj żywność i wodę, a następnie mocno zamknij pokrywkę, aż się zatrzaśnie. Połóż ciężar na wierzchu i podgrzej na średnim ogniu. Policz gwizdki zgodnie z przepisem. Przed otwarciem poczekaj, aż ciśnienie całkowicie opadnie.",
+      "audio": "audio/pressure_cooker_pl.mp3"
+    },
+    "Ukrainian": {
+      "text": "Додайте їжу та воду, потім щільно закрийте кришку до фіксації. Помістіть вагу зверху і нагрійте на середньому рівні. Порахуйте свистки за вашим рецептом. Перед відкриттям дайте тиску повністю скинутись.",
+      "audio": "audio/pressure_cooker_uk.mp3"
+    },
+    "Greek": {
+      "text": "Προσθέστε φαγητό και νερό και μετά κλείστε καλά το καπάκι μέχρι να ασφαλίσει. Τοποθετήστε το βάρος από πάνω και ζεστάνετε σε μέτρια. Μετρήστε τα σφυρίγματα σύμφωνα με τη συνταγή σας. Αφήστε την πίεση να απελευθερωθεί πλήρως πριν ανοίξετε.",
+      "audio": "audio/pressure_cooker_el.mp3"
+    },
+    "Hebrew": {
+      "text": "הוסף מזון ומים, ולאחר מכן סגור את המכסה בחוזקה עד שהוא ננעל. מניחים מעל את המשקולת ומחממים על בינוני. ספור את המשרוקיות לפי המתכון שלך. הניחו ללחץ להשתחרר במלואו לפני הפתיחה.",
+      "audio": "audio/pressure_cooker_iw.mp3"
+    },
+    "Swahili": {
+      "text": "Ongeza chakula na maji, kisha funga kifuniko kwa nguvu hadi imefungwa. Weka uzito juu na joto kwa wastani. Hesabu filimbi kulingana na mapishi yako. Acha shinikizo litoke kikamilifu kabla ya kufungua.",
+      "audio": "audio/pressure_cooker_sw.mp3"
+    },
+    "Filipino": {
+      "text": "Magdagdag ng pagkain at tubig, pagkatapos ay isara nang mahigpit ang takip hanggang sa mag-lock ito. Ilagay ang timbang sa itaas at init sa daluyan. Bilangin ang mga sipol ayon sa iyong recipe. Hayaang lumabas nang buo ang presyon bago buksan.",
+      "audio": "audio/pressure_cooker_tl.mp3"
+    },
+    "Malay": {
+      "text": "Masukkan makanan dan air, kemudian tutup penutup dengan kuat sehingga ia terkunci. Letakkan berat di atas dan panaskan pada medium. Kira wisel mengikut resipi anda. Biarkan tekanan dilepaskan sepenuhnya sebelum dibuka.",
+      "audio": "audio/pressure_cooker_ms.mp3"
+    },
+    "Romanian": {
+      "text": "Adăugați alimente și apă, apoi închideți bine capacul până se blochează. Puneți greutatea deasupra și încălziți la foc mediu. Numără fluierele conform rețetei tale. Lăsați presiunea să se elibereze complet înainte de deschidere.",
+      "audio": "audio/pressure_cooker_ro.mp3"
+    }
+  },
+  "Gas Lighter": {
+    "English": {
+      "text": "Hold the lighter near the burner. Press the trigger to create a spark and light the gas. Keep it away from children and store it dry.",
+      "audio": "audio/gas_lighter_en.mp3"
+    },
+    "Hindi": {
+      "text": "लाइटर को बर्नर के पास पकड़ें। चिंगारी पैदा करने और गैस जलाने के लिए ट्रिगर दबाएँ। इसे बच्चों से दूर रखें और सूखाकर रखें।",
+      "audio": "audio/gas_lighter_hi.mp3"
+    },
+    "Telugu": {
+      "text": "బర్నర్ దగ్గర లైటర్ పట్టుకోండి. స్పార్క్‌ని సృష్టించడానికి మరియు గ్యాస్‌ను వెలిగించడానికి ట్రిగ్గర్‌ను నొక్కండి. పిల్లలకు దూరంగా ఉంచండి మరియు పొడిగా నిల్వ చేయండి.",
+      "audio": "audio/gas_lighter_te.mp3"
+    },
+    "Tamil": {
+      "text": "பர்னருக்கு அருகில் லைட்டரைப் பிடிக்கவும். ஒரு தீப்பொறியை உருவாக்க தூண்டுதலை அழுத்தவும் மற்றும் வாயுவை ஒளிரச் செய்யவும். அதை குழந்தைகளிடமிருந்து விலக்கி உலர வைக்கவும்.",
+      "audio": "audio/gas_lighter_ta.mp3"
+    },
+    "Kannada": {
+      "text": "ಲೈಟರ್ ಅನ್ನು ಬರ್ನರ್ ಬಳಿ ಹಿಡಿದುಕೊಳ್ಳಿ. ಸ್ಪಾರ್ಕ್ ಅನ್ನು ರಚಿಸಲು ಮತ್ತು ಅನಿಲವನ್ನು ಬೆಳಗಿಸಲು ಪ್ರಚೋದಕವನ್ನು ಒತ್ತಿರಿ. ಇದನ್ನು ಮಕ್ಕಳಿಂದ ದೂರವಿಡಿ ಮತ್ತು ಒಣಗಿಸಿ ಸಂಗ್ರಹಿಸಿ.",
+      "audio": "audio/gas_lighter_kn.mp3"
+    },
+    "Malayalam": {
+      "text": "ബർണറിനടുത്ത് ലൈറ്റർ പിടിക്കുക. ഒരു തീപ്പൊരി സൃഷ്ടിക്കാൻ ട്രിഗർ അമർത്തി വാതകം പ്രകാശിപ്പിക്കുക. ഇത് കുട്ടികളിൽ നിന്ന് അകറ്റി ഉണക്കി സൂക്ഷിക്കുക.",
+      "audio": "audio/gas_lighter_ml.mp3"
+    },
+    "Bengali": {
+      "text": "বার্নারের কাছে লাইটারটি ধরে রাখুন। একটি স্পার্ক তৈরি করতে ট্রিগার টিপুন এবং গ্যাসটি আলোকিত করুন। এটি শিশুদের থেকে দূরে রাখুন এবং এটি শুকিয়ে রাখুন।",
+      "audio": "audio/gas_lighter_bn.mp3"
+    },
+    "Marathi": {
+      "text": "बर्नरजवळ लाइटर धरा. स्पार्क तयार करण्यासाठी ट्रिगर दाबा आणि गॅस पेटवा. ते लहान मुलांपासून दूर ठेवा आणि कोरडे ठेवा.",
+      "audio": "audio/gas_lighter_mr.mp3"
+    },
+    "Gujarati": {
+      "text": "બર્નરની નજીક લાઇટરને પકડી રાખો. સ્પાર્ક બનાવવા માટે ટ્રિગર દબાવો અને ગેસને પ્રકાશિત કરો. તેને બાળકોથી દૂર રાખો અને તેને સૂકી રાખો.",
+      "audio": "audio/gas_lighter_gu.mp3"
+    },
+    "Punjabi": {
+      "text": "ਲਾਈਟਰ ਨੂੰ ਬਰਨਰ ਦੇ ਨੇੜੇ ਰੱਖੋ. ਇੱਕ ਚੰਗਿਆੜੀ ਬਣਾਉਣ ਲਈ ਟਰਿੱਗਰ ਨੂੰ ਦਬਾਓ ਅਤੇ ਗੈਸ ਨੂੰ ਰੋਸ਼ਨ ਕਰੋ। ਇਸ ਨੂੰ ਬੱਚਿਆਂ ਤੋਂ ਦੂਰ ਰੱਖੋ ਅਤੇ ਸੁੱਕਾ ਸਟੋਰ ਕਰੋ।",
+      "audio": "audio/gas_lighter_pa.mp3"
+    },
+    "Urdu": {
+      "text": "لائٹر کو برنر کے قریب رکھیں۔ چنگاری پیدا کرنے اور گیس کو روشن کرنے کے لیے ٹرگر کو دبائیں۔ اسے بچوں سے دور رکھیں اور خشک رکھیں۔",
+      "audio": "audio/gas_lighter_ur.mp3"
+    },
+    "Nepali": {
+      "text": "बर्नरको छेउमा लाइटर राख्नुहोस्। एक स्पार्क सिर्जना गर्न ट्रिगर थिच्नुहोस् र ग्यास उज्यालो गर्नुहोस्। यसलाई बच्चाहरूबाट टाढा राख्नुहोस् र यसलाई सुक्खा राख्नुहोस्।",
+      "audio": "audio/gas_lighter_ne.mp3"
+    },
+    "Spanish": {
+      "text": "Sostenga el encendedor cerca del quemador. Presione el gatillo para crear una chispa y encender el gas. Manténgalo alejado de los niños y guárdelo en un lugar seco.",
+      "audio": "audio/gas_lighter_es.mp3"
+    },
+    "French": {
+      "text": "Tenez le briquet près du brûleur. Appuyez sur la gâchette pour créer une étincelle et allumer le gaz. Gardez-le hors de portée des enfants et rangez-le au sec.",
+      "audio": "audio/gas_lighter_fr.mp3"
+    },
+    "German": {
+      "text": "Halten Sie das Feuerzeug in die Nähe des Brenners. Drücken Sie den Auslöser, um einen Funken zu erzeugen und das Gas anzuzünden. Halten Sie es von Kindern fern und lagern Sie es trocken.",
+      "audio": "audio/gas_lighter_de.mp3"
+    },
+    "Italian": {
+      "text": "Tieni l'accendino vicino al bruciatore. Premi il grilletto per creare una scintilla e accendere il gas. Tenerlo lontano dalla portata dei bambini e conservarlo asciutto.",
+      "audio": "audio/gas_lighter_it.mp3"
+    },
+    "Portuguese": {
+      "text": "Segure o isqueiro perto do queimador. Pressione o gatilho para criar uma faísca e acender o gás. Mantenha-o longe do alcance das crianças e guarde-o seco.",
+      "audio": "audio/gas_lighter_pt.mp3"
+    },
+    "Russian": {
+      "text": "Держите зажигалку рядом с горелкой. Нажмите на спусковой крючок, чтобы образовалась искра и зажгите газ. Держите его в недоступном для детей месте и храните в сухом месте.",
+      "audio": "audio/gas_lighter_ru.mp3"
+    },
+    "Arabic": {
+      "text": "أمسك الولاعة بالقرب من الموقد. اضغط على الزناد لخلق شرارة وإشعال الغاز. احفظه بعيدًا عن متناول الأطفال وخزنه جافًا.",
+      "audio": "audio/gas_lighter_ar.mp3"
+    },
+    "Chinese (Simplified)": {
+      "text": "将打火机靠近燃烧器。按下扳机产生火花并点燃气体。请将其远离儿童并存放在干燥处。",
+      "audio": "audio/gas_lighter_zh-CN.mp3"
+    },
+    "Japanese": {
+      "text": "ライターをバーナーの近くに持ちます。トリガーを押すと火花が発生し、ガスに点火します。お子様の手の届かない場所に保管し、乾燥した状態で保管してください。",
+      "audio": "audio/gas_lighter_ja.mp3"
+    },
+    "Korean": {
+      "text": "버너 근처에 라이터를 쥐세요. 방아쇠를 눌러 불꽃을 일으키고 가스에 불을 붙입니다. 어린이의 손이 닿지 않는 곳에 보관하고 건조한 상태로 보관하세요.",
+      "audio": "audio/gas_lighter_ko.mp3"
+    },
+    "Indonesian": {
+      "text": "Pegang korek api di dekat kompor. Tekan pelatuk untuk menimbulkan percikan api dan menyalakan gas. Jauhkan dari jangkauan anak-anak dan simpan di tempat kering.",
+      "audio": "audio/gas_lighter_id.mp3"
+    },
+    "Vietnamese": {
+      "text": "Giữ bật lửa gần đầu đốt. Nhấn cò để tạo ra tia lửa và đốt gas. Giữ nó xa tầm tay trẻ em và bảo quản khô ráo.",
+      "audio": "audio/gas_lighter_vi.mp3"
+    },
+    "Thai": {
+      "text": "ถือไฟแช็คไว้ใกล้เตา กดไกปืนเพื่อสร้างประกายไฟและจุดแก๊ส เก็บให้ห่างจากเด็กและเก็บไว้ในที่แห้ง",
+      "audio": "audio/gas_lighter_th.mp3"
+    },
+    "Turkish": {
+      "text": "Çakmağı brülörün yakınında tutun. Kıvılcım oluşturmak ve gazı yakmak için tetiğe basın. Çocuklardan uzak tutun ve kuru olarak saklayın.",
+      "audio": "audio/gas_lighter_tr.mp3"
+    },
+    "Dutch": {
+      "text": "Houd de aansteker bij de brander. Druk op de trekker om een ​​vonk te creëren en het gas aan te steken. Houd het uit de buurt van kinderen en bewaar het droog.",
+      "audio": "audio/gas_lighter_nl.mp3"
+    },
+    "Polish": {
+      "text": "Trzymaj zapalniczkę w pobliżu palnika. Naciśnij spust, aby wytworzyć iskrę i zapalić gaz. Trzymaj go z dala od dzieci i przechowuj w suchym miejscu.",
+      "audio": "audio/gas_lighter_pl.mp3"
+    },
+    "Ukrainian": {
+      "text": "Тримайте запальничку біля конфорки. Натисніть на курок, щоб створити іскру та запалити газ. Тримайте його подалі від дітей і зберігайте в сухому місці.",
+      "audio": "audio/gas_lighter_uk.mp3"
+    },
+    "Greek": {
+      "text": "Κρατήστε τον αναπτήρα κοντά στον καυστήρα. Πατήστε τη σκανδάλη για να δημιουργήσετε μια σπίθα και ανάψτε το αέριο. Κρατήστε το μακριά από παιδιά και φυλάξτε το στεγνό.",
+      "audio": "audio/gas_lighter_el.mp3"
+    },
+    "Hebrew": {
+      "text": "החזק את המצית ליד המבער. לחץ על ההדק כדי ליצור ניצוץ ולהדליק את הגז. הרחק אותו מילדים ואחסן אותו יבש.",
+      "audio": "audio/gas_lighter_iw.mp3"
+    },
+    "Swahili": {
+      "text": "Shikilia nyepesi karibu na burner. Bonyeza kichochezi ili kuunda cheche na kuwasha gesi. Weka mbali na watoto na uihifadhi kavu.",
+      "audio": "audio/gas_lighter_sw.mp3"
+    },
+    "Filipino": {
+      "text": "Hawakan ang lighter malapit sa burner. Pindutin ang trigger upang lumikha ng spark at sindihan ang gas. Ilayo ito sa mga bata at itabi itong tuyo.",
+      "audio": "audio/gas_lighter_tl.mp3"
+    },
+    "Malay": {
+      "text": "Pegang pemetik api berhampiran penunu. Tekan picu untuk mencipta percikan dan nyalakan gas. Jauhkan dari kanak-kanak dan simpan dalam keadaan kering.",
+      "audio": "audio/gas_lighter_ms.mp3"
+    },
+    "Romanian": {
+      "text": "Țineți bricheta lângă arzător. Apăsați pe trăgaci pentru a crea o scânteie și a aprinde gazul. Păstrați-l departe de copii și păstrați-l uscat.",
+      "audio": "audio/gas_lighter_ro.mp3"
+    }
+  },
+  "Foldable Study Table": {
+    "English": {
+      "text": "Open the table and push the legs outward until they lock. Make sure both legs click firmly before placing anything on top. To fold, release the locks and press the legs inward.",
+      "audio": "audio/foldable_study_table_en.mp3"
+    },
+    "Hindi": {
+      "text": "टेबल खोलें और पैरों को बाहर की ओर तब तक धकेलें जब तक वे लॉक न हो जाएं। शीर्ष पर कुछ भी रखने से पहले सुनिश्चित करें कि दोनों पैर मजबूती से क्लिक करें। मोड़ने के लिए बालों को खोलें और पैरों को अंदर की ओर दबाएं।",
+      "audio": "audio/foldable_study_table_hi.mp3"
+    },
+    "Telugu": {
+      "text": "టేబుల్‌ని తెరిచి, కాళ్లు లాక్ అయ్యే వరకు వాటిని బయటికి నెట్టండి. పైన ఏదైనా ఉంచే ముందు రెండు కాళ్లు గట్టిగా నొక్కినట్లు నిర్ధారించుకోండి. మడతపెట్టడానికి, తాళాలను విడుదల చేయండి మరియు కాళ్ళను లోపలికి నొక్కండి.",
+      "audio": "audio/foldable_study_table_te.mp3"
+    },
+    "Tamil": {
+      "text": "மேசையைத் திறந்து, கால்கள் பூட்டப்படும் வரை வெளிப்புறமாகத் தள்ளுங்கள். மேலே எதையும் வைப்பதற்கு முன் இரண்டு கால்களும் உறுதியாகக் கிளிக் செய்வதை உறுதிப்படுத்திக் கொள்ளுங்கள். மடிக்க, பூட்டுகளை விடுவித்து, கால்களை உள்நோக்கி அழுத்தவும்.",
+      "audio": "audio/foldable_study_table_ta.mp3"
+    },
+    "Kannada": {
+      "text": "ಟೇಬಲ್ ತೆರೆಯಿರಿ ಮತ್ತು ಲಾಕ್ ಆಗುವವರೆಗೆ ಕಾಲುಗಳನ್ನು ಹೊರಕ್ಕೆ ತಳ್ಳಿರಿ. ಮೇಲೆ ಏನನ್ನಾದರೂ ಇರಿಸುವ ಮೊದಲು ಎರಡೂ ಕಾಲುಗಳು ದೃಢವಾಗಿ ಕ್ಲಿಕ್ ಮಾಡುವುದನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ. ಮಡಚಲು, ಬೀಗಗಳನ್ನು ಬಿಡುಗಡೆ ಮಾಡಿ ಮತ್ತು ಕಾಲುಗಳನ್ನು ಒಳಕ್ಕೆ ಒತ್ತಿರಿ.",
+      "audio": "audio/foldable_study_table_kn.mp3"
+    },
+    "Malayalam": {
+      "text": "മേശ തുറന്ന് കാലുകൾ പൂട്ടുന്നത് വരെ പുറത്തേക്ക് തള്ളുക. മുകളിൽ എന്തെങ്കിലും വയ്ക്കുന്നതിന് മുമ്പ് രണ്ട് കാലുകളും ദൃഢമായി ക്ലിക്ക് ചെയ്യുക. മടക്കാൻ, ലോക്കുകൾ വിടുക, കാലുകൾ അകത്തേക്ക് അമർത്തുക.",
+      "audio": "audio/foldable_study_table_ml.mp3"
+    },
+    "Bengali": {
+      "text": "টেবিলটি খুলুন এবং লক না হওয়া পর্যন্ত পাগুলিকে বাইরের দিকে ঠেলে দিন। উপরে কিছু রাখার আগে উভয় পা শক্তভাবে ক্লিক করুন তা নিশ্চিত করুন। ভাঁজ করতে, লকগুলি ছেড়ে দিন এবং পাগুলি ভিতরের দিকে টিপুন।",
+      "audio": "audio/foldable_study_table_bn.mp3"
+    },
+    "Marathi": {
+      "text": "टेबल उघडा आणि ते लॉक होईपर्यंत पाय बाहेरून ढकलले. वर काहीही ठेवण्यापूर्वी दोन्ही पाय घट्टपणे क्लिक करत असल्याची खात्री करा. दुमडण्यासाठी, कुलूप सोडा आणि पाय आतून दाबा.",
+      "audio": "audio/foldable_study_table_mr.mp3"
+    },
+    "Gujarati": {
+      "text": "ટેબલ ખોલો અને જ્યાં સુધી તેઓ લૉક ન થાય ત્યાં સુધી પગને બહારની તરફ દબાણ કરો. ખાતરી કરો કે ટોચ પર કંઈપણ મૂકતા પહેલા બંને પગ નિશ્ચિતપણે ક્લિક કરો. ફોલ્ડ કરવા માટે, તાળાઓ છોડો અને પગને અંદરની તરફ દબાવો.",
+      "audio": "audio/foldable_study_table_gu.mp3"
+    },
+    "Punjabi": {
+      "text": "ਟੇਬਲ ਨੂੰ ਖੋਲ੍ਹੋ ਅਤੇ ਲੱਤਾਂ ਨੂੰ ਬਾਹਰ ਵੱਲ ਧੱਕੋ ਜਦੋਂ ਤੱਕ ਉਹ ਲਾਕ ਨਹੀਂ ਹੋ ਜਾਂਦੇ। ਕੁਝ ਵੀ ਸਿਖਰ 'ਤੇ ਰੱਖਣ ਤੋਂ ਪਹਿਲਾਂ ਯਕੀਨੀ ਬਣਾਓ ਕਿ ਦੋਵੇਂ ਲੱਤਾਂ ਮਜ਼ਬੂਤੀ ਨਾਲ ਕਲਿੱਕ ਕਰੋ। ਫੋਲਡ ਕਰਨ ਲਈ, ਤਾਲੇ ਛੱਡੋ ਅਤੇ ਲੱਤਾਂ ਨੂੰ ਅੰਦਰ ਵੱਲ ਦਬਾਓ।",
+      "audio": "audio/foldable_study_table_pa.mp3"
+    },
+    "Urdu": {
+      "text": "میز کو کھولیں اور ٹانگوں کو باہر کی طرف دھکیلیں جب تک کہ وہ مقفل نہ ہوجائیں۔ اس بات کو یقینی بنائیں کہ کسی بھی چیز کو اوپر رکھنے سے پہلے دونوں ٹانگیں مضبوطی سے کلک کریں۔ فولڈ کرنے کے لیے، تالے چھوڑ دیں اور ٹانگوں کو اندر کی طرف دبائیں۔",
+      "audio": "audio/foldable_study_table_ur.mp3"
+    },
+    "Nepali": {
+      "text": "टेबल खोल्नुहोस् र लक नभएसम्म खुट्टा बाहिर धकेल्नुहोस्। माथि कुनै पनि कुरा राख्नु अघि दुवै खुट्टा दृढतापूर्वक क्लिक गर्नुहोस् भनेर सुनिश्चित गर्नुहोस्। फोल्ड गर्न, तालाहरू छोड्नुहोस् र खुट्टाहरू भित्र थिच्नुहोस्।",
+      "audio": "audio/foldable_study_table_ne.mp3"
+    },
+    "Spanish": {
+      "text": "Abra la mesa y empuje las patas hacia afuera hasta que se bloqueen. Asegúrese de que ambas piernas hagan clic firmemente antes de colocar cualquier cosa encima. Para plegar, suelte los bloqueos y presione las patas hacia adentro.",
+      "audio": "audio/foldable_study_table_es.mp3"
+    },
+    "French": {
+      "text": "Ouvrez la table et poussez les pieds vers l'extérieur jusqu'à ce qu'ils se verrouillent. Assurez-vous que les deux pieds s'enclenchent fermement avant de placer quoi que ce soit dessus. Pour plier, relâchez les verrous et appuyez sur les pieds vers l'intérieur.",
+      "audio": "audio/foldable_study_table_fr.mp3"
+    },
+    "German": {
+      "text": "Öffnen Sie den Tisch und drücken Sie die Beine nach außen, bis sie einrasten. Stellen Sie sicher, dass beide Beine fest einrasten, bevor Sie etwas darauf legen. Zum Zusammenklappen lösen Sie die Verriegelungen und drücken die Beine nach innen.",
+      "audio": "audio/foldable_study_table_de.mp3"
+    },
+    "Italian": {
+      "text": "Aprire il tavolo e spingere le gambe verso l'esterno finché non si bloccano. Assicurati che entrambe le gambe scattino saldamente prima di posizionare qualsiasi cosa sopra. Per piegare, rilasciare i fermi e premere le gambe verso l'interno.",
+      "audio": "audio/foldable_study_table_it.mp3"
+    },
+    "Portuguese": {
+      "text": "Abra a mesa e empurre as pernas para fora até travarem. Certifique-se de que ambas as pernas encaixem firmemente antes de colocar qualquer coisa em cima. Para dobrar, solte as travas e pressione as pernas para dentro.",
+      "audio": "audio/foldable_study_table_pt.mp3"
+    },
+    "Russian": {
+      "text": "Откройте стол и выдвиньте ножки наружу до фиксации. Прежде чем положить что-либо сверху, убедитесь, что обе ножки надежно защелкнулись. Чтобы сложить, освободите замки и вдавите ножки внутрь.",
+      "audio": "audio/foldable_study_table_ru.mp3"
+    },
+    "Arabic": {
+      "text": "افتح الطاولة وادفع الأرجل للخارج حتى يتم قفلها. تأكد من نقر كلا الساقين بقوة قبل وضع أي شيء في الأعلى. للطي، قم بتحرير الأقفال واضغط على الأرجل للداخل.",
+      "audio": "audio/foldable_study_table_ar.mp3"
+    },
+    "Chinese (Simplified)": {
+      "text": "打开桌子并将桌腿向外推，直至锁定。在将任何东西放在上面之前，请确保双腿牢固地卡住。要折叠，请松开锁并向内按腿。",
+      "audio": "audio/foldable_study_table_zh-CN.mp3"
+    },
+    "Japanese": {
+      "text": "テーブルを開き、脚がロックされるまで外側に押します。上に何かを置く前に、両脚がしっかりとカチッと音がすることを確認してください。折りたたむには、ロックを解除し、脚を内側に押します。",
+      "audio": "audio/foldable_study_table_ja.mp3"
+    },
+    "Korean": {
+      "text": "테이블을 열고 다리가 고정될 때까지 바깥쪽으로 밉니다. 위에 물건을 올리기 전에 양쪽 다리가 확실히 딸깍 소리가 나는지 확인하세요. 접으려면 잠금 장치를 풀고 다리를 안쪽으로 누릅니다.",
+      "audio": "audio/foldable_study_table_ko.mp3"
+    },
+    "Indonesian": {
+      "text": "Buka meja dan dorong kakinya ke luar hingga terkunci. Pastikan kedua kaki berbunyi klik dengan kuat sebelum meletakkan apa pun di atasnya. Untuk melipat, lepaskan kunci dan tekan kaki ke dalam.",
+      "audio": "audio/foldable_study_table_id.mp3"
+    },
+    "Vietnamese": {
+      "text": "Mở bàn và đẩy hai chân ra ngoài cho đến khi chúng khóa lại. Hãy chắc chắn rằng cả hai chân đều nhấp chắc chắn trước khi đặt bất cứ thứ gì lên trên. Để gấp lại, hãy nhả ổ khóa và ấn chân vào trong.",
+      "audio": "audio/foldable_study_table_vi.mp3"
+    },
+    "Thai": {
+      "text": "เปิดโต๊ะแล้วดันขาออกไปจนล็อค ตรวจสอบให้แน่ใจว่าขาทั้งสองข้างคลิกแน่นก่อนที่จะวางสิ่งใดไว้ด้านบน หากต้องการพับ ให้ปลดล็อคแล้วกดขาเข้าด้านใน",
+      "audio": "audio/foldable_study_table_th.mp3"
+    },
+    "Turkish": {
+      "text": "Masayı açın ve ayakları kilitlenene kadar dışarı doğru itin. Üstüne herhangi bir şey yerleştirmeden önce her iki bacağın da sıkıca tıkladığından emin olun. Katlamak için kilitleri açın ve bacakları içe doğru bastırın.",
+      "audio": "audio/foldable_study_table_tr.mp3"
+    },
+    "Dutch": {
+      "text": "Open de tafel en duw de poten naar buiten totdat ze vergrendelen. Zorg ervoor dat beide poten stevig vastklikken voordat u er iets bovenop plaatst. Om op te vouwen, maakt u de vergrendelingen los en drukt u de poten naar binnen.",
+      "audio": "audio/foldable_study_table_nl.mp3"
+    },
+    "Polish": {
+      "text": "Otwórz stół i wypchnij nogi na zewnątrz, aż się zablokują. Zanim położysz cokolwiek na wierzchu, upewnij się, że obie nogi mocno się zatrzasnęły. Aby złożyć, zwolnij blokady i wciśnij nogi do środka.",
+      "audio": "audio/foldable_study_table_pl.mp3"
+    },
+    "Ukrainian": {
+      "text": "Відкрийте стіл і штовхніть ніжки назовні до фіксації. Переконайтеся, що обидві ніжки щільно клацнуть, перш ніж покласти щось зверху. Щоб скласти, відпустіть замки і натисніть ніжки всередину.",
+      "audio": "audio/foldable_study_table_uk.mp3"
+    },
+    "Greek": {
+      "text": "Ανοίξτε το τραπέζι και σπρώξτε τα πόδια προς τα έξω μέχρι να ασφαλίσουν. Βεβαιωθείτε ότι και τα δύο πόδια κουμπώνουν σταθερά πριν τοποθετήσετε οτιδήποτε από πάνω. Για να διπλώσετε, αφήστε τις κλειδαριές και πιέστε τα πόδια προς τα μέσα.",
+      "audio": "audio/foldable_study_table_el.mp3"
+    },
+    "Hebrew": {
+      "text": "פתחו את השולחן ודחפו את הרגליים כלפי חוץ עד שיינעלו. ודא ששתי הרגליים נצמדות בחוזקה לפני שמניחים משהו מעל. כדי לקפל, שחרר את המנעולים ולחץ את הרגליים פנימה.",
+      "audio": "audio/foldable_study_table_iw.mp3"
+    },
+    "Swahili": {
+      "text": "Fungua meza na kusukuma miguu nje hadi wafunge. Hakikisha miguu yote miwili inabofya kwa uthabiti kabla ya kuweka chochote juu. Ili kukunja, toa kufuli na ubonyeze miguu ndani.",
+      "audio": "audio/foldable_study_table_sw.mp3"
+    },
+    "Filipino": {
+      "text": "Buksan ang mesa at itulak ang mga binti palabas hanggang sa mai-lock ang mga ito. Siguraduhin na ang parehong mga binti ay nag-click nang mahigpit bago ilagay ang anumang bagay sa itaas. Upang tiklop, bitawan ang mga kandado at pindutin ang mga binti papasok.",
+      "audio": "audio/foldable_study_table_tl.mp3"
+    },
+    "Malay": {
+      "text": "Buka meja dan tolak kaki ke luar sehingga terkunci. Pastikan kedua-dua kaki klik dengan kuat sebelum meletakkan apa-apa di atas. Untuk melipat, lepaskan kunci dan tekan kaki ke dalam.",
+      "audio": "audio/foldable_study_table_ms.mp3"
+    },
+    "Romanian": {
+      "text": "Deschideți masa și împingeți picioarele spre exterior până se blochează. Asigurați-vă că ambele picioare declanșează ferm înainte de a pune ceva deasupra. Pentru a plia, eliberați încuietorile și apăsați picioarele spre interior.",
+      "audio": "audio/foldable_study_table_ro.mp3"
+    }
+  },
+  "Wall Shelf": {
+    "English": {
+      "text": "Mark the drill points using the holes in the bracket. Drill the holes, insert the plugs, and fix the brackets with screws. Place the shelf on the brackets and tighten.",
+      "audio": "audio/wall_shelf_en.mp3"
+    },
+    "Hindi": {
+      "text": "ब्रैकेट में छेद का उपयोग करके ड्रिल बिंदुओं को चिह्नित करें। छेद ड्रिल करें, प्लग डालें और ब्रैकेट को स्क्रू से ठीक करें। शेल्फ को ब्रैकेट पर रखें और कस लें।",
+      "audio": "audio/wall_shelf_hi.mp3"
+    },
+    "Telugu": {
+      "text": "బ్రాకెట్‌లోని రంధ్రాలను ఉపయోగించి డ్రిల్ పాయింట్‌లను గుర్తించండి. రంధ్రాలను రంధ్రం చేయండి, ప్లగ్‌లను చొప్పించండి మరియు స్క్రూలతో బ్రాకెట్‌లను పరిష్కరించండి. బ్రాకెట్లలో షెల్ఫ్ ఉంచండి మరియు బిగించండి.",
+      "audio": "audio/wall_shelf_te.mp3"
+    },
+    "Tamil": {
+      "text": "அடைப்புக்குறியில் உள்ள துளைகளைப் பயன்படுத்தி துளையிடும் புள்ளிகளைக் குறிக்கவும். துளைகளைத் துளைத்து, செருகிகளைச் செருகவும், திருகுகள் மூலம் அடைப்புக்குறிகளை சரிசெய்யவும். அடைப்புக்குறிக்குள் அலமாரியை வைத்து இறுக்கவும்.",
+      "audio": "audio/wall_shelf_ta.mp3"
+    },
+    "Kannada": {
+      "text": "ಬ್ರಾಕೆಟ್ನಲ್ಲಿರುವ ರಂಧ್ರಗಳನ್ನು ಬಳಸಿಕೊಂಡು ಡ್ರಿಲ್ ಪಾಯಿಂಟ್ಗಳನ್ನು ಗುರುತಿಸಿ. ರಂಧ್ರಗಳನ್ನು ಡ್ರಿಲ್ ಮಾಡಿ, ಪ್ಲಗ್ಗಳನ್ನು ಸೇರಿಸಿ ಮತ್ತು ಸ್ಕ್ರೂಗಳೊಂದಿಗೆ ಬ್ರಾಕೆಟ್ಗಳನ್ನು ಸರಿಪಡಿಸಿ. ಬ್ರಾಕೆಟ್ಗಳಲ್ಲಿ ಶೆಲ್ಫ್ ಇರಿಸಿ ಮತ್ತು ಬಿಗಿಗೊಳಿಸಿ.",
+      "audio": "audio/wall_shelf_kn.mp3"
+    },
+    "Malayalam": {
+      "text": "ബ്രാക്കറ്റിലെ ദ്വാരങ്ങൾ ഉപയോഗിച്ച് ഡ്രിൽ പോയിൻ്റുകൾ അടയാളപ്പെടുത്തുക. ദ്വാരങ്ങൾ തുരത്തുക, പ്ലഗുകൾ തിരുകുക, സ്ക്രൂകൾ ഉപയോഗിച്ച് ബ്രാക്കറ്റുകൾ ശരിയാക്കുക. ബ്രാക്കറ്റുകളിൽ ഷെൽഫ് വയ്ക്കുക, മുറുക്കുക.",
+      "audio": "audio/wall_shelf_ml.mp3"
+    },
+    "Bengali": {
+      "text": "বন্ধনীতে গর্ত ব্যবহার করে ড্রিল পয়েন্ট চিহ্নিত করুন। গর্তগুলি ড্রিল করুন, প্লাগগুলি ঢোকান এবং স্ক্রু দিয়ে বন্ধনীগুলি ঠিক করুন। বন্ধনীর উপর তাক রাখুন এবং শক্ত করুন।",
+      "audio": "audio/wall_shelf_bn.mp3"
+    },
+    "Marathi": {
+      "text": "ब्रॅकेटमधील छिद्रे वापरून ड्रिल पॉइंट चिन्हांकित करा. छिद्र ड्रिल करा, प्लग घाला आणि स्क्रूसह कंस निश्चित करा. ब्रॅकेटवर शेल्फ ठेवा आणि घट्ट करा.",
+      "audio": "audio/wall_shelf_mr.mp3"
+    },
+    "Gujarati": {
+      "text": "કૌંસમાં છિદ્રોનો ઉપયોગ કરીને ડ્રિલ પોઇન્ટને ચિહ્નિત કરો. છિદ્રોને ડ્રિલ કરો, પ્લગ દાખલ કરો અને સ્ક્રૂ સાથે કૌંસને ઠીક કરો. કૌંસ પર શેલ્ફ મૂકો અને સજ્જડ કરો.",
+      "audio": "audio/wall_shelf_gu.mp3"
+    },
+    "Punjabi": {
+      "text": "ਬਰੈਕਟ ਵਿੱਚ ਛੇਕਾਂ ਦੀ ਵਰਤੋਂ ਕਰਦੇ ਹੋਏ ਡ੍ਰਿਲ ਪੁਆਇੰਟਾਂ 'ਤੇ ਨਿਸ਼ਾਨ ਲਗਾਓ। ਛੇਕਾਂ ਨੂੰ ਡ੍ਰਿਲ ਕਰੋ, ਪਲੱਗ ਲਗਾਓ, ਅਤੇ ਬਰੈਕਟਾਂ ਨੂੰ ਪੇਚਾਂ ਨਾਲ ਠੀਕ ਕਰੋ। ਸ਼ੈਲਫ ਨੂੰ ਬਰੈਕਟਾਂ 'ਤੇ ਰੱਖੋ ਅਤੇ ਕੱਸੋ।",
+      "audio": "audio/wall_shelf_pa.mp3"
+    },
+    "Urdu": {
+      "text": "بریکٹ میں سوراخوں کا استعمال کرتے ہوئے ڈرل پوائنٹس کو نشان زد کریں۔ سوراخوں کو ڈرل کریں، پلگ ڈالیں، اور بریکٹ کو پیچ کے ساتھ ٹھیک کریں۔ شیلف کو بریکٹ پر رکھیں اور سخت کریں۔",
+      "audio": "audio/wall_shelf_ur.mp3"
+    },
+    "Nepali": {
+      "text": "कोष्ठकमा प्वालहरू प्रयोग गरेर ड्रिल बिन्दुहरू चिन्ह लगाउनुहोस्। प्वालहरू ड्रिल गर्नुहोस्, प्लगहरू घुसाउनुहोस्, र कोष्ठकहरूलाई स्क्रूसँग ठीक गर्नुहोस्। कोष्ठकमा शेल्फ राख्नुहोस् र कस्नुहोस्।",
+      "audio": "audio/wall_shelf_ne.mp3"
+    },
+    "Spanish": {
+      "text": "Marque los puntos de perforación utilizando los agujeros en el soporte. Taladre los agujeros, inserte los tacos y fije los soportes con tornillos. Coloque el estante sobre los soportes y apriete.",
+      "audio": "audio/wall_shelf_es.mp3"
+    },
+    "French": {
+      "text": "Marquez les points de perçage à l'aide des trous du support. Percez les trous, insérez les chevilles et fixez les supports avec des vis. Placez l'étagère sur les supports et serrez.",
+      "audio": "audio/wall_shelf_fr.mp3"
+    },
+    "German": {
+      "text": "Markieren Sie die Bohrpunkte mithilfe der Löcher in der Halterung. Bohren Sie die Löcher, setzen Sie die Dübel ein und befestigen Sie die Halterungen mit Schrauben. Legen Sie das Regal auf die Halterungen und ziehen Sie es fest.",
+      "audio": "audio/wall_shelf_de.mp3"
+    },
+    "Italian": {
+      "text": "Contrassegnare i punti di foratura utilizzando i fori nella staffa. Praticare i fori, inserire i tasselli e fissare le staffe con le viti. Posizionare il ripiano sulle staffe e serrare.",
+      "audio": "audio/wall_shelf_it.mp3"
+    },
+    "Portuguese": {
+      "text": "Marque os pontos de perfuração usando os furos do suporte. Faça os furos, insira os bujões e fixe os suportes com parafusos. Coloque a prateleira nos suportes e aperte.",
+      "audio": "audio/wall_shelf_pt.mp3"
+    },
+    "Russian": {
+      "text": "Отметьте точки сверления, используя отверстия в кронштейне. Просверлите отверстия, вставьте дюбели и закрепите кронштейны шурупами. Установите полку на кронштейны и затяните.",
+      "audio": "audio/wall_shelf_ru.mp3"
+    },
+    "Arabic": {
+      "text": "حدد نقاط الحفر باستخدام الفتحات الموجودة في الحامل. قم بحفر الثقوب، وأدخل المقابس، ثم ثبت الأقواس بالمسامير. ضع الرف على الأقواس وشد.",
+      "audio": "audio/wall_shelf_ar.mp3"
+    },
+    "Chinese (Simplified)": {
+      "text": "使用支架上的孔标记钻孔点。钻孔，插入插头，并用螺钉固定支架。将架子放在支架上并拧紧。",
+      "audio": "audio/wall_shelf_zh-CN.mp3"
+    },
+    "Japanese": {
+      "text": "ブラケットの穴を使用してドリルポイントに印を付けます。ドリルで穴を開け、プラグを挿入し、ブラケットをネジで固定します。棚をブラケットの上に置き、締めます。",
+      "audio": "audio/wall_shelf_ja.mp3"
+    },
+    "Korean": {
+      "text": "브래킷의 구멍을 사용하여 드릴 지점을 표시합니다. 구멍을 뚫고 플러그를 삽입한 후 나사로 브래킷을 고정합니다. 선반을 브래킷 위에 놓고 조입니다.",
+      "audio": "audio/wall_shelf_ko.mp3"
+    },
+    "Indonesian": {
+      "text": "Tandai titik bor menggunakan lubang pada braket. Bor lubangnya, masukkan sumbatnya, dan kencangkan braket dengan sekrup. Tempatkan rak pada braket dan kencangkan.",
+      "audio": "audio/wall_shelf_id.mp3"
+    },
+    "Vietnamese": {
+      "text": "Đánh dấu các điểm khoan bằng cách sử dụng các lỗ trên giá đỡ. Khoan lỗ, cắm phích cắm và cố định giá đỡ bằng vít. Đặt kệ lên các giá đỡ và siết chặt.",
+      "audio": "audio/wall_shelf_vi.mp3"
+    },
+    "Thai": {
+      "text": "ทำเครื่องหมายจุดเจาะโดยใช้รูในวงเล็บ เจาะรู ใส่ปลั๊ก และยึดขายึดด้วยสกรู วางชั้นวางบนวงเล็บแล้วขันให้แน่น",
+      "audio": "audio/wall_shelf_th.mp3"
+    },
+    "Turkish": {
+      "text": "Braketteki delikleri kullanarak delme noktalarını işaretleyin. Delikleri açın, dübelleri takın ve braketleri vidalarla sabitleyin. Rafı braketlerin üzerine yerleştirin ve sıkın.",
+      "audio": "audio/wall_shelf_tr.mp3"
+    },
+    "Dutch": {
+      "text": "Markeer de boorpunten met behulp van de gaten in de beugel. Boor de gaten, plaats de pluggen en bevestig de beugels met schroeven. Plaats de plank op de beugels en draai vast.",
+      "audio": "audio/wall_shelf_nl.mp3"
+    },
+    "Polish": {
+      "text": "Zaznacz punkty wiercenia, korzystając z otworów we wsporniku. Wywierć otwory, włóż kołki i przymocuj wsporniki za pomocą śrub. Umieść półkę na wspornikach i dokręć.",
+      "audio": "audio/wall_shelf_pl.mp3"
+    },
+    "Ukrainian": {
+      "text": "Позначте точки свердління за допомогою отворів у кронштейні. Просвердліть отвори, вставте дюбелі та закріпіть кронштейни шурупами. Встановіть полицю на кронштейни та затягніть.",
+      "audio": "audio/wall_shelf_uk.mp3"
+    },
+    "Greek": {
+      "text": "Σημειώστε τα σημεία διάτρησης χρησιμοποιώντας τις τρύπες στο στήριγμα. Ανοίξτε τις τρύπες, τοποθετήστε τα βύσματα και στερεώστε τα στηρίγματα με βίδες. Τοποθετήστε το ράφι στα στηρίγματα και σφίξτε.",
+      "audio": "audio/wall_shelf_el.mp3"
+    },
+    "Hebrew": {
+      "text": "סמן את נקודות הקידוח באמצעות החורים שבתושבת. קדחו את החורים, הכנס את התקעים ותקן את התושבת עם ברגים. הנח את המדף על התושבת והדק.",
+      "audio": "audio/wall_shelf_iw.mp3"
+    },
+    "Swahili": {
+      "text": "Weka alama kwenye sehemu za kuchimba visima kwa kutumia mashimo kwenye mabano. Piga mashimo, ingiza plugs, na urekebishe mabano na screws. Weka rafu kwenye mabano na kaza.",
+      "audio": "audio/wall_shelf_sw.mp3"
+    },
+    "Filipino": {
+      "text": "Markahan ang mga drill point gamit ang mga butas sa bracket. I-drill ang mga butas, ipasok ang mga plug, at ayusin ang mga bracket gamit ang mga turnilyo. Ilagay ang istante sa mga bracket at higpitan.",
+      "audio": "audio/wall_shelf_tl.mp3"
+    },
+    "Malay": {
+      "text": "Tandakan mata gerudi menggunakan lubang dalam kurungan. Tebuk lubang, masukkan palam, dan pasangkan kurungan dengan skru. Letakkan rak pada kurungan dan ketatkan.",
+      "audio": "audio/wall_shelf_ms.mp3"
+    },
+    "Romanian": {
+      "text": "Marcați punctele de găurire folosind găurile din suport. Găuriți găurile, introduceți dopurile și fixați suporturile cu șuruburi. Așezați raftul pe suporturi și strângeți.",
+      "audio": "audio/wall_shelf_ro.mp3"
+    }
+  },
+  "Plastic Storage Rack": {
+    "English": {
+      "text": "Push each shelf onto the side poles until it clicks. Build it on a flat floor. Make sure all corners are level before loading items. Do not overload the top shelf.",
+      "audio": "audio/plastic_storage_rack_en.mp3"
+    },
+    "Hindi": {
+      "text": "प्रत्येक शेल्फ को साइड पोल पर तब तक धकेलें जब तक वह क्लिक न कर दे। इसे समतल फर्श पर बनाएं। आइटम लोड करने से पहले सुनिश्चित करें कि सभी कोने समतल हैं। शीर्ष शेल्फ पर अधिक भार न डालें.",
+      "audio": "audio/plastic_storage_rack_hi.mp3"
+    },
+    "Telugu": {
+      "text": "ప్రతి షెల్ఫ్ క్లిక్ అయ్యే వరకు సైడ్ పోల్స్‌పైకి నెట్టండి. ఫ్లాట్ ఫ్లోర్‌లో దీన్ని నిర్మించండి. అంశాలను లోడ్ చేయడానికి ముందు అన్ని మూలలు సమంగా ఉన్నాయని నిర్ధారించుకోండి. టాప్ షెల్ఫ్‌ను ఓవర్‌లోడ్ చేయవద్దు.",
+      "audio": "audio/plastic_storage_rack_te.mp3"
+    },
+    "Tamil": {
+      "text": "ஒவ்வொரு அலமாரியையும் அது கிளிக் செய்யும் வரை பக்க துருவங்களில் தள்ளவும். ஒரு தட்டையான தரையில் அதை உருவாக்குங்கள். பொருட்களை ஏற்றுவதற்கு முன் அனைத்து மூலைகளும் சமமாக இருப்பதை உறுதிசெய்யவும். மேல் அலமாரியை ஓவர்லோட் செய்ய வேண்டாம்.",
+      "audio": "audio/plastic_storage_rack_ta.mp3"
+    },
+    "Kannada": {
+      "text": "ಪ್ರತಿ ಶೆಲ್ಫ್ ಅನ್ನು ಕ್ಲಿಕ್ ಮಾಡುವವರೆಗೆ ಅಡ್ಡ ಕಂಬಗಳ ಮೇಲೆ ತಳ್ಳಿರಿ. ಅದನ್ನು ಸಮತಟ್ಟಾದ ನೆಲದ ಮೇಲೆ ನಿರ್ಮಿಸಿ. ಐಟಂಗಳನ್ನು ಲೋಡ್ ಮಾಡುವ ಮೊದಲು ಎಲ್ಲಾ ಮೂಲೆಗಳು ಸಮನಾಗಿರುತ್ತದೆ ಎಂದು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ. ಮೇಲಿನ ಶೆಲ್ಫ್ ಅನ್ನು ಓವರ್ಲೋಡ್ ಮಾಡಬೇಡಿ.",
+      "audio": "audio/plastic_storage_rack_kn.mp3"
+    },
+    "Malayalam": {
+      "text": "ഓരോ ഷെൽഫും ക്ലിക്കുചെയ്യുന്നത് വരെ സൈഡ് പോളുകളിലേക്ക് തള്ളുക. ഒരു പരന്ന തറയിൽ ഇത് നിർമ്മിക്കുക. ഇനങ്ങൾ ലോഡുചെയ്യുന്നതിന് മുമ്പ് എല്ലാ കോണുകളും ലെവലാണെന്ന് ഉറപ്പാക്കുക. മുകളിലെ ഷെൽഫ് ഓവർലോഡ് ചെയ്യരുത്.",
+      "audio": "audio/plastic_storage_rack_ml.mp3"
+    },
+    "Bengali": {
+      "text": "প্রতিটি তাককে পাশের খুঁটিতে চাপ দিন যতক্ষণ না এটি ক্লিক করে। এটি একটি সমতল মেঝেতে তৈরি করুন। আইটেম লোড করার আগে নিশ্চিত করুন যে সমস্ত কোণগুলি সমান। উপরের শেলফ ওভারলোড করবেন না।",
+      "audio": "audio/plastic_storage_rack_bn.mp3"
+    },
+    "Marathi": {
+      "text": "प्रत्येक शेल्फला क्लिक होईपर्यंत बाजूच्या खांबावर ढकलून द्या. ते एका सपाट मजल्यावर बांधा. आयटम लोड करण्यापूर्वी सर्व कोपरे समतल असल्याची खात्री करा. शीर्ष शेल्फ ओव्हरलोड करू नका.",
+      "audio": "audio/plastic_storage_rack_mr.mp3"
+    },
+    "Gujarati": {
+      "text": "દરેક શેલ્ફને બાજુના ધ્રુવો પર દબાવો જ્યાં સુધી તે ક્લિક ન કરે. તેને સપાટ ફ્લોર પર બનાવો. આઇટમ લોડ કરતા પહેલા ખાતરી કરો કે બધા ખૂણા સમાન છે. ટોચની શેલ્ફને ઓવરલોડ કરશો નહીં.",
+      "audio": "audio/plastic_storage_rack_gu.mp3"
+    },
+    "Punjabi": {
+      "text": "ਹਰੇਕ ਸ਼ੈਲਫ ਨੂੰ ਪਾਸੇ ਦੇ ਖੰਭਿਆਂ 'ਤੇ ਉਦੋਂ ਤੱਕ ਧੱਕੋ ਜਦੋਂ ਤੱਕ ਇਹ ਕਲਿੱਕ ਨਹੀਂ ਕਰਦਾ। ਇਸ ਨੂੰ ਫਲੈਟ ਫਲੋਰ 'ਤੇ ਬਣਾਓ। ਆਈਟਮਾਂ ਨੂੰ ਲੋਡ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਯਕੀਨੀ ਬਣਾਓ ਕਿ ਸਾਰੇ ਕੋਨੇ ਬਰਾਬਰ ਹਨ। ਚੋਟੀ ਦੇ ਸ਼ੈਲਫ ਨੂੰ ਓਵਰਲੋਡ ਨਾ ਕਰੋ.",
+      "audio": "audio/plastic_storage_rack_pa.mp3"
+    },
+    "Urdu": {
+      "text": "ہر شیلف کو سائیڈ پولز پر دبائیں جب تک کہ یہ کلک نہ کرے۔ اسے فلیٹ فرش پر بنائیں۔ آئٹمز لوڈ کرنے سے پہلے یقینی بنائیں کہ تمام کونے برابر ہیں۔ اوپری شیلف کو اوورلوڈ نہ کریں۔",
+      "audio": "audio/plastic_storage_rack_ur.mp3"
+    },
+    "Nepali": {
+      "text": "क्लिक नगरेसम्म प्रत्येक शेल्फलाई साइड पोलहरूमा पुश गर्नुहोस्। यसलाई समतल भुइँमा बनाउनुहोस्। वस्तुहरू लोड गर्नु अघि सबै कुनाहरू स्तरमा छन् भनी सुनिश्चित गर्नुहोस्। शीर्ष शेल्फ ओभरलोड नगर्नुहोस्।",
+      "audio": "audio/plastic_storage_rack_ne.mp3"
+    },
+    "Spanish": {
+      "text": "Empuje cada estante hacia los postes laterales hasta que haga clic. Constrúyalo sobre un piso plano. Asegúrese de que todas las esquinas estén niveladas antes de cargar artículos. No sobrecargue el estante superior.",
+      "audio": "audio/plastic_storage_rack_es.mp3"
+    },
+    "French": {
+      "text": "Poussez chaque étagère sur les poteaux latéraux jusqu'à ce qu'elle s'enclenche. Construisez-le sur un sol plat. Assurez-vous que tous les coins sont de niveau avant de charger des objets. Ne surchargez pas l'étagère supérieure.",
+      "audio": "audio/plastic_storage_rack_fr.mp3"
+    },
+    "German": {
+      "text": "Schieben Sie jedes Regal auf die Seitenstangen, bis es einrastet. Bauen Sie es auf einem ebenen Boden. Stellen Sie sicher, dass alle Ecken eben sind, bevor Sie Gegenstände laden. Überladen Sie das obere Regal nicht.",
+      "audio": "audio/plastic_storage_rack_de.mp3"
+    },
+    "Italian": {
+      "text": "Spingere ciascun ripiano sui montanti laterali finché non scatta. Costruiscilo su un pavimento piatto. Assicurati che tutti gli angoli siano a livello prima di caricare gli articoli. Non sovraccaricare il ripiano superiore.",
+      "audio": "audio/plastic_storage_rack_it.mp3"
+    },
+    "Portuguese": {
+      "text": "Empurre cada prateleira nos postes laterais até ouvir um clique. Construa-o em um piso plano. Certifique-se de que todos os cantos estejam nivelados antes de carregar os itens. Não sobrecarregue a prateleira superior.",
+      "audio": "audio/plastic_storage_rack_pt.mp3"
+    },
+    "Russian": {
+      "text": "Наденьте каждую полку на боковые стойки до щелчка. Постройте его на ровном полу. Перед загрузкой предметов убедитесь, что все углы ровные. Не перегружайте верхнюю полку.",
+      "audio": "audio/plastic_storage_rack_ru.mp3"
+    },
+    "Arabic": {
+      "text": "ادفع كل رف على الأعمدة الجانبية حتى يصدر صوت طقطقة. قم ببنائه على أرضية مسطحة. تأكد من أن جميع الزوايا مستوية قبل تحميل العناصر. لا تفرط في الرف العلوي.",
+      "audio": "audio/plastic_storage_rack_ar.mp3"
+    },
+    "Chinese (Simplified)": {
+      "text": "将每个架子推到侧杆上，直至发出咔嗒声。将其建造在平坦的地板上。装载物品之前，请确保所有角落均水平。请勿使顶层搁板超载。",
+      "audio": "audio/plastic_storage_rack_zh-CN.mp3"
+    },
+    "Japanese": {
+      "text": "カチッと音がするまで各棚をサイドポールに押し込みます。平らな床に建ててください。アイテムを積み込む前に、すべての角が水平であることを確認してください。上の棚に過積載をしないでください。",
+      "audio": "audio/plastic_storage_rack_ja.mp3"
+    },
+    "Korean": {
+      "text": "딸깍 소리가 날 때까지 각 선반을 측면 기둥 위로 밀어 넣습니다. 평평한 바닥에 건축하세요. 물건을 넣기 전에 모든 모서리가 수평인지 확인하세요. 상단 선반에 과부하를 주지 마십시오.",
+      "audio": "audio/plastic_storage_rack_ko.mp3"
+    },
+    "Indonesian": {
+      "text": "Dorong setiap rak ke tiang samping hingga berbunyi klik. Bangun di lantai yang datar. Pastikan semua sudut rata sebelum memuat item. Jangan membebani rak paling atas secara berlebihan.",
+      "audio": "audio/plastic_storage_rack_id.mp3"
+    },
+    "Vietnamese": {
+      "text": "Đẩy từng kệ vào các cột bên cho đến khi nó kêu tách. Xây dựng nó trên một sàn phẳng. Đảm bảo tất cả các góc đều bằng phẳng trước khi tải đồ. Đừng để kệ trên cùng bị quá tải.",
+      "audio": "audio/plastic_storage_rack_vi.mp3"
+    },
+    "Thai": {
+      "text": "ดันชั้นวางแต่ละชั้นไปที่เสาด้านข้างจนกระทั่งมีเสียงคลิก สร้างมันบนพื้นราบ ตรวจสอบให้แน่ใจว่ามุมทั้งหมดอยู่ในแนวเดียวกันก่อนที่จะโหลดรายการ อย่าวางชั้นบนมากเกินไป",
+      "audio": "audio/plastic_storage_rack_th.mp3"
+    },
+    "Turkish": {
+      "text": "Her rafı yerine oturuncaya kadar yan direklerin üzerine itin. Düz bir zemin üzerine inşa edin. Öğeleri yüklemeden önce tüm köşelerin aynı hizada olduğundan emin olun. Üst rafı aşırı yüklemeyin.",
+      "audio": "audio/plastic_storage_rack_tr.mp3"
+    },
+    "Dutch": {
+      "text": "Duw elke plank op de zijpalen totdat deze vastklikt. Bouw het op een vlakke vloer. Zorg ervoor dat alle hoeken waterpas zijn voordat u items laadt. Overbelast de bovenste plank niet.",
+      "audio": "audio/plastic_storage_rack_nl.mp3"
+    },
+    "Polish": {
+      "text": "Wsuń każdą półkę na boczne drążki, aż usłyszysz kliknięcie. Zbuduj go na płaskiej podłodze. Przed załadowaniem elementów upewnij się, że wszystkie rogi są wyrównane. Nie przeciążaj górnej półki.",
+      "audio": "audio/plastic_storage_rack_pl.mp3"
+    },
+    "Ukrainian": {
+      "text": "Насуньте кожну полицю на бічні стійки до клацання. Побудуйте його на рівній підлозі. Перед завантаженням елементів переконайтеся, що всі кути рівні. Не перевантажуйте верхню полицю.",
+      "audio": "audio/plastic_storage_rack_uk.mp3"
+    },
+    "Greek": {
+      "text": "Σπρώξτε κάθε ράφι στους πλαϊνούς πόλους μέχρι να κάνει κλικ. Χτίστε το σε ένα επίπεδο πάτωμα. Βεβαιωθείτε ότι όλες οι γωνίες είναι οριζόντιες πριν τοποθετήσετε τα στοιχεία. Μην υπερφορτώνετε το επάνω ράφι.",
+      "audio": "audio/plastic_storage_rack_el.mp3"
+    },
+    "Hebrew": {
+      "text": "דחוף כל מדף על מוטות הצד עד שייכנס בנקישה. בנה אותו על רצפה שטוחה. ודא שכל הפינות מפולסות לפני טעינת פריטים. אל תעמיס יתר על המידה את המדף העליון.",
+      "audio": "audio/plastic_storage_rack_iw.mp3"
+    },
+    "Swahili": {
+      "text": "Sukuma kila rafu kwenye nguzo za kando hadi ibonyeze. Jenga kwenye sakafu ya gorofa. Hakikisha kuwa pembe zote ziko sawa kabla ya kupakia vipengee. Usipakie rafu ya juu zaidi.",
+      "audio": "audio/plastic_storage_rack_sw.mp3"
+    },
+    "Filipino": {
+      "text": "Itulak ang bawat istante sa mga side pole hanggang sa mag-click ito. Itayo ito sa isang patag na sahig. Tiyaking pantay ang lahat ng sulok bago mag-load ng mga item. Huwag i-overload ang tuktok na istante.",
+      "audio": "audio/plastic_storage_rack_tl.mp3"
+    },
+    "Malay": {
+      "text": "Tolak setiap rak pada tiang sisi sehingga ia berbunyi. Bina di atas lantai rata. Pastikan semua sudut adalah rata sebelum memuatkan item. Jangan membebankan rak atas.",
+      "audio": "audio/plastic_storage_rack_ms.mp3"
+    },
+    "Romanian": {
+      "text": "Împingeți fiecare raft pe stâlpii laterali până când se aude un clic. Construiți-l pe o podea plată. Asigurați-vă că toate colțurile sunt la nivel înainte de a încărca articole. Nu supraîncărcați raftul superior.",
+      "audio": "audio/plastic_storage_rack_ro.mp3"
+    }
+  },
+  "Office Chair": {
+    "English": {
+      "text": "Attach the wheels to the base until they click. Fix the gas lift, then place the seat on top. Use the lever to adjust the height. Sit gently to test it.",
+      "audio": "audio/office_chair_en.mp3"
+    },
+    "Hindi": {
+      "text": "पहियों को आधार से तब तक जोड़े रखें जब तक वे क्लिक न कर दें। गैस लिफ्ट ठीक करें, फिर सीट को ऊपर रखें। ऊंचाई समायोजित करने के लिए लीवर का उपयोग करें। इसका परीक्षण करने के लिए धीरे से बैठें।",
+      "audio": "audio/office_chair_hi.mp3"
+    },
+    "Telugu": {
+      "text": "వారు క్లిక్ చేసే వరకు చక్రాలను బేస్కు అటాచ్ చేయండి. గ్యాస్ లిఫ్ట్‌ను పరిష్కరించండి, ఆపై సీటును పైన ఉంచండి. ఎత్తును సర్దుబాటు చేయడానికి లివర్ ఉపయోగించండి. దాన్ని పరీక్షించడానికి శాంతముగా కూర్చోండి.",
+      "audio": "audio/office_chair_te.mp3"
+    },
+    "Tamil": {
+      "text": "அவர்கள் கிளிக் செய்யும் வரை சக்கரங்களை அடித்தளத்துடன் இணைக்கவும். எரிவாயு லிப்டை சரிசெய்து, அதன் மேல் இருக்கையை வைக்கவும். உயரத்தை சரிசெய்ய நெம்புகோலைப் பயன்படுத்தவும். அதை சோதிக்க மெதுவாக உட்காரவும்.",
+      "audio": "audio/office_chair_ta.mp3"
+    },
+    "Kannada": {
+      "text": "ಅವರು ಕ್ಲಿಕ್ ಮಾಡುವವರೆಗೆ ಚಕ್ರಗಳನ್ನು ಬೇಸ್ಗೆ ಲಗತ್ತಿಸಿ. ಗ್ಯಾಸ್ ಲಿಫ್ಟ್ ಅನ್ನು ಸರಿಪಡಿಸಿ, ನಂತರ ಆಸನವನ್ನು ಮೇಲೆ ಇರಿಸಿ. ಎತ್ತರವನ್ನು ಸರಿಹೊಂದಿಸಲು ಲಿವರ್ ಬಳಸಿ. ಅದನ್ನು ಪರೀಕ್ಷಿಸಲು ನಿಧಾನವಾಗಿ ಕುಳಿತುಕೊಳ್ಳಿ.",
+      "audio": "audio/office_chair_kn.mp3"
+    },
+    "Malayalam": {
+      "text": "ചക്രങ്ങൾ ക്ലിക്കുചെയ്യുന്നത് വരെ അടിത്തറയിലേക്ക് അറ്റാച്ചുചെയ്യുക. ഗ്യാസ് ലിഫ്റ്റ് ശരിയാക്കുക, തുടർന്ന് സീറ്റ് മുകളിൽ വയ്ക്കുക. ഉയരം ക്രമീകരിക്കാൻ ലിവർ ഉപയോഗിക്കുക. അത് പരീക്ഷിക്കാൻ സൌമ്യമായി ഇരിക്കുക.",
+      "audio": "audio/office_chair_ml.mp3"
+    },
+    "Bengali": {
+      "text": "চাকাগুলিকে বেসে সংযুক্ত করুন যতক্ষণ না তারা ক্লিক করে। গ্যাস লিফট ঠিক করুন, তারপর উপরে আসন রাখুন। উচ্চতা সামঞ্জস্য করতে লিভার ব্যবহার করুন। এটি পরীক্ষা করার জন্য আলতো করে বসুন।",
+      "audio": "audio/office_chair_bn.mp3"
+    },
+    "Marathi": {
+      "text": "ते क्लिक करेपर्यंत चाकांना बेसशी संलग्न करा. गॅस लिफ्ट निश्चित करा, नंतर सीट वर ठेवा. उंची समायोजित करण्यासाठी लीव्हर वापरा. त्याची चाचणी घेण्यासाठी हळूवारपणे बसा.",
+      "audio": "audio/office_chair_mr.mp3"
+    },
+    "Gujarati": {
+      "text": "જ્યાં સુધી તેઓ ક્લિક ન કરે ત્યાં સુધી વ્હીલ્સને આધાર સાથે જોડો. ગેસ લિફ્ટને ઠીક કરો, પછી સીટને ટોચ પર મૂકો. ઊંચાઈને સમાયોજિત કરવા માટે લિવરનો ઉપયોગ કરો. તેને ચકાસવા માટે હળવેથી બેસો.",
+      "audio": "audio/office_chair_gu.mp3"
+    },
+    "Punjabi": {
+      "text": "ਪਹੀਏ ਨੂੰ ਬੇਸ ਨਾਲ ਜੋੜੋ ਜਦੋਂ ਤੱਕ ਉਹ ਕਲਿੱਕ ਨਹੀਂ ਕਰਦੇ. ਗੈਸ ਲਿਫਟ ਨੂੰ ਠੀਕ ਕਰੋ, ਫਿਰ ਸੀਟ ਨੂੰ ਸਿਖਰ 'ਤੇ ਰੱਖੋ। ਉਚਾਈ ਨੂੰ ਅਨੁਕੂਲ ਕਰਨ ਲਈ ਲੀਵਰ ਦੀ ਵਰਤੋਂ ਕਰੋ। ਇਸ ਦੀ ਜਾਂਚ ਕਰਨ ਲਈ ਹੌਲੀ-ਹੌਲੀ ਬੈਠੋ।",
+      "audio": "audio/office_chair_pa.mp3"
+    },
+    "Urdu": {
+      "text": "پہیوں کو بیس سے منسلک کریں جب تک کہ وہ کلک نہ کریں۔ گیس لفٹ کو ٹھیک کریں، پھر سیٹ کو اوپر رکھیں۔ اونچائی کو ایڈجسٹ کرنے کے لیے لیور کا استعمال کریں۔ اسے جانچنے کے لیے آہستہ سے بیٹھیں۔",
+      "audio": "audio/office_chair_ur.mp3"
+    },
+    "Nepali": {
+      "text": "पाङ्ग्राहरूलाई आधारमा जोड्नुहोस् जबसम्म तिनीहरू क्लिक गर्दैनन्। ग्यास लिफ्ट ठीक गर्नुहोस्, त्यसपछि सिट माथि राख्नुहोस्। उचाइ समायोजन गर्न लीभर प्रयोग गर्नुहोस्। यसलाई परीक्षण गर्न बिस्तारै बस्नुहोस्।",
+      "audio": "audio/office_chair_ne.mp3"
+    },
+    "Spanish": {
+      "text": "Fije las ruedas a la base hasta que hagan clic. Fije el elevador de gas y luego coloque el asiento encima. Utilice la palanca para ajustar la altura. Siéntate suavemente para probarlo.",
+      "audio": "audio/office_chair_es.mp3"
+    },
+    "French": {
+      "text": "Fixez les roues à la base jusqu'à ce qu'elles s'enclenchent. Fixez le vérin à gaz, puis placez le siège dessus. Utilisez le levier pour régler la hauteur. Asseyez-vous doucement pour le tester.",
+      "audio": "audio/office_chair_fr.mp3"
+    },
+    "German": {
+      "text": "Befestigen Sie die Räder an der Basis, bis sie einrasten. Befestigen Sie den Gaslift und platzieren Sie dann den Sitz darauf. Verwenden Sie den Hebel, um die Höhe einzustellen. Setzen Sie sich sanft hin, um es zu testen.",
+      "audio": "audio/office_chair_de.mp3"
+    },
+    "Italian": {
+      "text": "Fissare le ruote alla base finché non scattano. Fissare l'alzata a gas, quindi posizionare il sedile sopra. Utilizzare la leva per regolare l'altezza. Siediti delicatamente per testarlo.",
+      "audio": "audio/office_chair_it.mp3"
+    },
+    "Portuguese": {
+      "text": "Prenda as rodas na base até ouvir um clique. Fixe o elevador a gás e coloque o assento por cima. Use a alavanca para ajustar a altura. Sente-se suavemente para testá-lo.",
+      "audio": "audio/office_chair_pt.mp3"
+    },
+    "Russian": {
+      "text": "Прикрепите колеса к основанию до щелчка. Закрепите газлифт, затем поместите сиденье сверху. Используйте рычаг для регулировки высоты. Осторожно сядьте, чтобы проверить это.",
+      "audio": "audio/office_chair_ru.mp3"
+    },
+    "Arabic": {
+      "text": "قم بتوصيل العجلات بالقاعدة حتى تنقر. قم بإصلاح رافعة الغاز، ثم ضع المقعد في الأعلى. استخدم الرافعة لضبط الارتفاع. الجلوس بلطف لاختباره.",
+      "audio": "audio/office_chair_ar.mp3"
+    },
+    "Chinese (Simplified)": {
+      "text": "将轮子安装到底座上，直至发出咔哒声。固定气举器，然后将座椅放在上面。使用控制杆调节高度。轻轻地坐下来测试一下。",
+      "audio": "audio/office_chair_zh-CN.mp3"
+    },
+    "Japanese": {
+      "text": "ホイールをベースにカチッと音がするまで取り付けます。ガスリフトを固定し、その上にシートを置きます。レバーを使用して高さを調整します。静かに座ってテストしてください。",
+      "audio": "audio/office_chair_ja.mp3"
+    },
+    "Korean": {
+      "text": "딸깍 소리가 날 때까지 바퀴를 베이스에 부착합니다. 가스 리프트를 고정한 다음 시트를 맨 위에 놓습니다. 레버를 이용해 높이를 조절하세요. 부드럽게 앉아서 테스트해보세요.",
+      "audio": "audio/office_chair_ko.mp3"
+    },
+    "Indonesian": {
+      "text": "Pasang roda ke alasnya hingga berbunyi klik. Perbaiki lift gas, lalu letakkan jok di atas. Gunakan tuas untuk mengatur ketinggian. Duduklah dengan lembut untuk mengujinya.",
+      "audio": "audio/office_chair_id.mp3"
+    },
+    "Vietnamese": {
+      "text": "Gắn các bánh xe vào đế cho đến khi chúng kêu tách. Sửa lại cầu nâng ga rồi đặt ghế lên trên. Sử dụng cần gạt để điều chỉnh độ cao. Ngồi nhẹ nhàng để kiểm tra nó.",
+      "audio": "audio/office_chair_vi.mp3"
+    },
+    "Thai": {
+      "text": "ติดล้อเข้ากับฐานจนกระทั่งมีเสียงคลิก ซ่อมลิฟต์แก๊สแล้ววางเบาะไว้ด้านบน ใช้คันโยกเพื่อปรับความสูง นั่งเบา ๆ เพื่อทดสอบ",
+      "audio": "audio/office_chair_th.mp3"
+    },
+    "Turkish": {
+      "text": "Tekerlekleri klik sesi duyulana kadar tabana takın. Gaz kaldırıcıyı sabitleyin, ardından koltuğu üstüne yerleştirin. Yüksekliği ayarlamak için kolu kullanın. Test etmek için yavaşça oturun.",
+      "audio": "audio/office_chair_tr.mp3"
+    },
+    "Dutch": {
+      "text": "Bevestig de wielen aan de basis totdat ze vastklikken. Bevestig de gasveer en plaats vervolgens de stoel erop. Gebruik de hendel om de hoogte aan te passen. Ga rustig zitten om het te testen.",
+      "audio": "audio/office_chair_nl.mp3"
+    },
+    "Polish": {
+      "text": "Przymocuj koła do podstawy, aż klikną. Napraw podnośnik gazowy, a następnie umieść siedzisko na górze. Użyj dźwigni, aby wyregulować wysokość. Usiądź delikatnie, aby to przetestować.",
+      "audio": "audio/office_chair_pl.mp3"
+    },
+    "Ukrainian": {
+      "text": "Прикріпіть колеса до основи до клацання. Закріпіть газліфт, потім поставте сидіння зверху. Використовуйте важіль для регулювання висоти. Сядьте обережно, щоб перевірити це.",
+      "audio": "audio/office_chair_uk.mp3"
+    },
+    "Greek": {
+      "text": "Στερεώστε τους τροχούς στη βάση μέχρι να κάνουν κλικ. Στερεώστε την ανύψωση αερίου και, στη συνέχεια, τοποθετήστε το κάθισμα από πάνω. Χρησιμοποιήστε το μοχλό για να ρυθμίσετε το ύψος. Καθίστε απαλά για να το δοκιμάσετε.",
+      "audio": "audio/office_chair_el.mp3"
+    },
+    "Hebrew": {
+      "text": "חבר את הגלגלים לבסיס עד שהם נקליק. תקן את מעלית הגז ולאחר מכן הנח את המושב למעלה. השתמש במנוף כדי לכוונן את הגובה. שב בעדינות כדי לבדוק את זה.",
+      "audio": "audio/office_chair_iw.mp3"
+    },
+    "Swahili": {
+      "text": "Ambatisha magurudumu kwenye msingi hadi wabofye. Kurekebisha kuinua gesi, kisha kuweka kiti juu. Tumia lever kurekebisha urefu. Kaa kwa upole ili uijaribu.",
+      "audio": "audio/office_chair_sw.mp3"
+    },
+    "Filipino": {
+      "text": "Ikabit ang mga gulong sa base hanggang sa mag-click ang mga ito. Ayusin ang gas lift, pagkatapos ay ilagay ang upuan sa itaas. Gamitin ang pingga upang ayusin ang taas. Umupo nang malumanay upang subukan ito.",
+      "audio": "audio/office_chair_tl.mp3"
+    },
+    "Malay": {
+      "text": "Pasang roda ke pangkalan sehingga ia klik. Betulkan lif gas, kemudian letakkan tempat duduk di atas. Gunakan tuil untuk melaraskan ketinggian. Duduk dengan lembut untuk mengujinya.",
+      "audio": "audio/office_chair_ms.mp3"
+    },
+    "Romanian": {
+      "text": "Atașați roțile la bază până când fac clic. Fixați liftul cu gaz, apoi puneți scaunul deasupra. Folosiți maneta pentru a regla înălțimea. Stați ușor pentru a-l testa.",
+      "audio": "audio/office_chair_ro.mp3"
+    }
+  },
+  "Wall Clock": {
+    "English": {
+      "text": "Insert the battery in the correct direction. Set the time using the knob at the back. Hang it on a nail through the back hole. Check that it is straight.",
+      "audio": "audio/wall_clock_en.mp3"
+    },
+    "Hindi": {
+      "text": "बैटरी को सही दिशा में लगाएं. पीछे की घुंडी का उपयोग करके समय निर्धारित करें। इसे पीछे के छेद से एक कील पर लटका दें। जांचें कि यह सीधा है.",
+      "audio": "audio/wall_clock_hi.mp3"
+    },
+    "Telugu": {
+      "text": "సరైన దిశలో బ్యాటరీని చొప్పించండి. వెనుక ఉన్న నాబ్‌ని ఉపయోగించి సమయాన్ని సెట్ చేయండి. వెనుక రంధ్రం ద్వారా గోరుపై వేలాడదీయండి. ఇది నేరుగా ఉందో లేదో తనిఖీ చేయండి.",
+      "audio": "audio/wall_clock_te.mp3"
+    },
+    "Tamil": {
+      "text": "பேட்டரியை சரியான திசையில் செருகவும். பின்புறத்தில் உள்ள குமிழியைப் பயன்படுத்தி நேரத்தை அமைக்கவும். பின் துளை வழியாக ஒரு ஆணி மீது அதை தொங்க விடுங்கள். நேராக இருக்கிறதா என்று சரிபார்க்கவும்.",
+      "audio": "audio/wall_clock_ta.mp3"
+    },
+    "Kannada": {
+      "text": "ಬ್ಯಾಟರಿಯನ್ನು ಸರಿಯಾದ ದಿಕ್ಕಿನಲ್ಲಿ ಸೇರಿಸಿ. ಹಿಂಭಾಗದಲ್ಲಿರುವ ನಾಬ್ ಬಳಸಿ ಸಮಯವನ್ನು ಹೊಂದಿಸಿ. ಹಿಂಭಾಗದ ರಂಧ್ರದ ಮೂಲಕ ಉಗುರಿನ ಮೇಲೆ ಅದನ್ನು ಸ್ಥಗಿತಗೊಳಿಸಿ. ಅದು ನೇರವಾಗಿದೆಯೇ ಎಂದು ಪರಿಶೀಲಿಸಿ.",
+      "audio": "audio/wall_clock_kn.mp3"
+    },
+    "Malayalam": {
+      "text": "ശരിയായ ദിശയിൽ ബാറ്ററി തിരുകുക. പുറകിലുള്ള നോബ് ഉപയോഗിച്ച് സമയം സജ്ജമാക്കുക. പിന്നിലെ ദ്വാരത്തിലൂടെ ഒരു നഖത്തിൽ തൂക്കിയിടുക. അത് നേരെയാണോ എന്ന് പരിശോധിക്കുക.",
+      "audio": "audio/wall_clock_ml.mp3"
+    },
+    "Bengali": {
+      "text": "সঠিক দিকে ব্যাটারি ঢোকান। পিছনের গাঁট ব্যবহার করে সময় সেট করুন। পিছনের গর্ত দিয়ে পেরেকের উপর ঝুলিয়ে দিন। এটি সোজা কিনা তা পরীক্ষা করুন।",
+      "audio": "audio/wall_clock_bn.mp3"
+    },
+    "Marathi": {
+      "text": "बॅटरी योग्य दिशेने घाला. मागच्या बाजूला नॉब वापरून वेळ सेट करा. मागील छिद्रातून खिळ्यावर लटकवा. ते सरळ आहे का ते तपासा.",
+      "audio": "audio/wall_clock_mr.mp3"
+    },
+    "Gujarati": {
+      "text": "બેટરીને યોગ્ય દિશામાં દાખલ કરો. પાછળના ભાગમાં નોબનો ઉપયોગ કરીને સમય સેટ કરો. તેને પાછળના છિદ્ર દ્વારા ખીલી પર લટકાવો. ચકાસો કે તે સીધો છે.",
+      "audio": "audio/wall_clock_gu.mp3"
+    },
+    "Punjabi": {
+      "text": "ਬੈਟਰੀ ਨੂੰ ਸਹੀ ਦਿਸ਼ਾ ਵਿੱਚ ਪਾਓ। ਪਿਛਲੇ ਪਾਸੇ ਨੋਬ ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਸਮਾਂ ਸੈੱਟ ਕਰੋ। ਇਸ ਨੂੰ ਪਿਛਲੇ ਮੋਰੀ ਦੁਆਰਾ ਇੱਕ ਮੇਖ 'ਤੇ ਲਟਕਾਓ. ਜਾਂਚ ਕਰੋ ਕਿ ਇਹ ਸਿੱਧਾ ਹੈ.",
+      "audio": "audio/wall_clock_pa.mp3"
+    },
+    "Urdu": {
+      "text": "بیٹری کو صحیح سمت میں داخل کریں۔ پچھلے حصے میں نوب کا استعمال کرتے ہوئے وقت مقرر کریں۔ اسے پچھلے سوراخ کے ذریعے کیل پر لٹکا دیں۔ چیک کریں کہ یہ سیدھا ہے۔",
+      "audio": "audio/wall_clock_ur.mp3"
+    },
+    "Nepali": {
+      "text": "सही दिशामा ब्याट्री घुसाउनुहोस्। पछाडिको नब प्रयोग गरेर समय सेट गर्नुहोस्। यसलाई पछाडिको प्वालबाट कीलमा झुण्डाउनुहोस्। जाँच गर्नुहोस् कि यो सीधा छ।",
+      "audio": "audio/wall_clock_ne.mp3"
+    },
+    "Spanish": {
+      "text": "Inserte la batería en la dirección correcta. Ajuste la hora utilizando el mando situado en la parte posterior. Cuélgalo de un clavo a través del agujero trasero. Comprueba que esté recto.",
+      "audio": "audio/wall_clock_es.mp3"
+    },
+    "French": {
+      "text": "Insérez la batterie dans le bon sens. Réglez l'heure à l'aide du bouton situé à l'arrière. Accrochez-le à un clou à travers le trou arrière. Vérifiez qu'il est droit.",
+      "audio": "audio/wall_clock_fr.mp3"
+    },
+    "German": {
+      "text": "Legen Sie den Akku richtig herum ein. Stellen Sie die Uhrzeit mit dem Drehknopf auf der Rückseite ein. Hängen Sie es durch das hintere Loch an einen Nagel. Überprüfen Sie, ob es gerade ist.",
+      "audio": "audio/wall_clock_de.mp3"
+    },
+    "Italian": {
+      "text": "Inserire la batteria nella direzione corretta. Impostare l'ora utilizzando la manopola sul retro. Appendilo a un chiodo attraverso il foro posteriore. Controlla che sia dritto.",
+      "audio": "audio/wall_clock_it.mp3"
+    },
+    "Portuguese": {
+      "text": "Insira a bateria na direção correta. Defina a hora usando o botão na parte traseira. Pendure-o em um prego no orifício traseiro. Verifique se está reto.",
+      "audio": "audio/wall_clock_pt.mp3"
+    },
+    "Russian": {
+      "text": "Вставьте батарею в правильном направлении. Установите время с помощью ручки сзади. Повесьте его на гвоздь через заднее отверстие. Убедитесь, что он прямой.",
+      "audio": "audio/wall_clock_ru.mp3"
+    },
+    "Arabic": {
+      "text": "أدخل البطارية في الاتجاه الصحيح. اضبط الوقت باستخدام المقبض الموجود في الخلف. علقه على مسمار من خلال الفتحة الخلفية. تأكد من أنه مستقيم.",
+      "audio": "audio/wall_clock_ar.mp3"
+    },
+    "Chinese (Simplified)": {
+      "text": "按正确方向插入电池。使用背面的旋钮设置时间​​。通过后孔将其挂在钉子上。检查它是否笔直。",
+      "audio": "audio/wall_clock_zh-CN.mp3"
+    },
+    "Japanese": {
+      "text": "電池を正しい方向に入れてください。後ろのつまみで時間を設定します。後ろの穴に通して釘に掛けます。まっすぐであることを確認してください。",
+      "audio": "audio/wall_clock_ja.mp3"
+    },
+    "Korean": {
+      "text": "배터리를 올바른 방향으로 삽입하세요. 뒷면의 손잡이를 사용하여 시간을 설정하십시오. 뒷구멍을 통해 못에 걸어주세요. 직선인지 확인하세요.",
+      "audio": "audio/wall_clock_ko.mp3"
+    },
+    "Indonesian": {
+      "text": "Masukkan baterai ke arah yang benar. Atur waktu menggunakan kenop di belakang. Gantungkan pada paku melalui lubang belakang. Periksa apakah sudah lurus.",
+      "audio": "audio/wall_clock_id.mp3"
+    },
+    "Vietnamese": {
+      "text": "Lắp pin vào đúng hướng. Đặt thời gian bằng núm xoay ở phía sau. Treo nó trên một chiếc đinh xuyên qua lỗ phía sau. Kiểm tra xem nó có thẳng không.",
+      "audio": "audio/wall_clock_vi.mp3"
+    },
+    "Thai": {
+      "text": "ใส่แบตเตอรี่ในทิศทางที่ถูกต้อง ตั้งเวลาโดยใช้ปุ่มด้านหลัง แขวนไว้บนตะปูผ่านรูด้านหลัง ตรวจสอบว่าตรงหรือไม่",
+      "audio": "audio/wall_clock_th.mp3"
+    },
+    "Turkish": {
+      "text": "Pili doğru yönde takın. Arka taraftaki düğmeyi kullanarak saati ayarlayın. Arka delikten bir çiviye asın. Düz olup olmadığını kontrol edin.",
+      "audio": "audio/wall_clock_tr.mp3"
+    },
+    "Dutch": {
+      "text": "Plaats de batterij in de juiste richting. Stel de tijd in met de draaiknop aan de achterkant. Hang hem aan een spijker door het achterste gat. Controleer of deze recht is.",
+      "audio": "audio/wall_clock_nl.mp3"
+    },
+    "Polish": {
+      "text": "Włóż baterię we właściwym kierunku. Ustaw godzinę za pomocą pokrętła z tyłu. Zawieś go na gwoździu przez tylny otwór. Sprawdź, czy jest prosty.",
+      "audio": "audio/wall_clock_pl.mp3"
+    },
+    "Ukrainian": {
+      "text": "Вставте акумулятор у правильному напрямку. Встановіть час за допомогою ручки ззаду. Повісьте його на цвях через задній отвір. Перевірте, чи він прямий.",
+      "audio": "audio/wall_clock_uk.mp3"
+    },
+    "Greek": {
+      "text": "Τοποθετήστε την μπαταρία στη σωστή κατεύθυνση. Ρυθμίστε την ώρα χρησιμοποιώντας το πόμολο στο πίσω μέρος. Κρεμάστε το σε ένα καρφί μέσα από την πίσω τρύπα. Ελέγξτε ότι είναι ίσιο.",
+      "audio": "audio/wall_clock_el.mp3"
+    },
+    "Hebrew": {
+      "text": "הכנס את הסוללה בכיוון הנכון. הגדר את השעה באמצעות הכפתור מאחור. תלו אותו על מסמר דרך החור האחורי. בדוק שהוא ישר.",
+      "audio": "audio/wall_clock_iw.mp3"
+    },
+    "Swahili": {
+      "text": "Ingiza betri katika mwelekeo sahihi. Weka wakati kwa kutumia knob nyuma. Itundike kwenye msumari kupitia shimo la nyuma. Angalia kuwa ni sawa.",
+      "audio": "audio/wall_clock_sw.mp3"
+    },
+    "Filipino": {
+      "text": "Ipasok ang baterya sa tamang direksyon. Itakda ang oras gamit ang knob sa likod. Isabit ito sa isang pako sa likod na butas. Suriin kung ito ay tuwid.",
+      "audio": "audio/wall_clock_tl.mp3"
+    },
+    "Malay": {
+      "text": "Masukkan bateri ke arah yang betul. Tetapkan masa menggunakan tombol di bahagian belakang. Gantungkannya pada paku melalui lubang belakang. Periksa sama ada ia lurus.",
+      "audio": "audio/wall_clock_ms.mp3"
+    },
+    "Romanian": {
+      "text": "Introduceți bateria în direcția corectă. Setați ora folosind butonul din spate. Atârnă-l pe un cui prin orificiul din spate. Verificați dacă este drept.",
+      "audio": "audio/wall_clock_ro.mp3"
+    }
+  },
+  "Water Bottle (insulated)": {
+    "English": {
+      "text": "Wash before first use. Fill with hot or cold liquid below the rim. Close the lid tightly to avoid leaks. Do not microwave the bottle.",
+      "audio": "audio/water_bottle_en.mp3"
+    },
+    "Hindi": {
+      "text": "पहले उपयोग से पहले धो लें. रिम के नीचे गर्म या ठंडा तरल भरें। रिसाव से बचने के लिए ढक्कन को कसकर बंद करें। बोतल को माइक्रोवेव न करें.",
+      "audio": "audio/water_bottle_hi.mp3"
+    },
+    "Telugu": {
+      "text": "మొదటి ఉపయోగం ముందు కడగడం. అంచు క్రింద వేడి లేదా చల్లని ద్రవంతో నింపండి. లీక్‌లను నివారించడానికి మూతను గట్టిగా మూసివేయండి. బాటిల్‌ను మైక్రోవేవ్ చేయవద్దు.",
+      "audio": "audio/water_bottle_te.mp3"
+    },
+    "Tamil": {
+      "text": "முதல் பயன்பாட்டிற்கு முன் கழுவவும். விளிம்பிற்கு கீழே சூடான அல்லது குளிர்ந்த திரவத்தை நிரப்பவும். கசிவைத் தவிர்க்க மூடியை இறுக்கமாக மூடு. பாட்டிலை மைக்ரோவேவ் செய்ய வேண்டாம்.",
+      "audio": "audio/water_bottle_ta.mp3"
+    },
+    "Kannada": {
+      "text": "ಮೊದಲ ಬಳಕೆಯ ಮೊದಲು ತೊಳೆಯಿರಿ. ರಿಮ್ ಕೆಳಗೆ ಬಿಸಿ ಅಥವಾ ತಣ್ಣನೆಯ ದ್ರವವನ್ನು ತುಂಬಿಸಿ. ಸೋರಿಕೆಯನ್ನು ತಪ್ಪಿಸಲು ಮುಚ್ಚಳವನ್ನು ಬಿಗಿಯಾಗಿ ಮುಚ್ಚಿ. ಬಾಟಲಿಯನ್ನು ಮೈಕ್ರೋವೇವ್ ಮಾಡಬೇಡಿ.",
+      "audio": "audio/water_bottle_kn.mp3"
+    },
+    "Malayalam": {
+      "text": "ആദ്യ ഉപയോഗത്തിന് മുമ്പ് കഴുകുക. റിമ്മിന് താഴെ ചൂടുള്ളതോ തണുത്തതോ ആയ ദ്രാവകം നിറയ്ക്കുക. ചോർച്ച ഒഴിവാക്കാൻ ലിഡ് കർശനമായി അടയ്ക്കുക. കുപ്പി മൈക്രോവേവ് ചെയ്യരുത്.",
+      "audio": "audio/water_bottle_ml.mp3"
+    },
+    "Bengali": {
+      "text": "প্রথম ব্যবহারের আগে ধুয়ে ফেলুন। রিমের নীচে গরম বা ঠান্ডা তরল দিয়ে পূরণ করুন। ফুটো এড়াতে ঢাকনা শক্তভাবে বন্ধ করুন। বোতল মাইক্রোওয়েভ করবেন না।",
+      "audio": "audio/water_bottle_bn.mp3"
+    },
+    "Marathi": {
+      "text": "प्रथम वापर करण्यापूर्वी धुवा. रिमच्या खाली गरम किंवा थंड द्रव भरा. गळती टाळण्यासाठी झाकण घट्ट बंद करा. बाटली मायक्रोवेव्ह करू नका.",
+      "audio": "audio/water_bottle_mr.mp3"
+    },
+    "Gujarati": {
+      "text": "પ્રથમ ઉપયોગ પહેલાં ધોવા. રિમ નીચે ગરમ અથવા ઠંડા પ્રવાહી સાથે ભરો. લિક ટાળવા માટે ઢાંકણને ચુસ્તપણે બંધ કરો. બોટલને માઇક્રોવેવ કરશો નહીં.",
+      "audio": "audio/water_bottle_gu.mp3"
+    },
+    "Punjabi": {
+      "text": "ਪਹਿਲੀ ਵਰਤੋਂ ਤੋਂ ਪਹਿਲਾਂ ਧੋਵੋ. ਰਿਮ ਦੇ ਹੇਠਾਂ ਗਰਮ ਜਾਂ ਠੰਡੇ ਤਰਲ ਨਾਲ ਭਰੋ। ਲੀਕ ਤੋਂ ਬਚਣ ਲਈ ਢੱਕਣ ਨੂੰ ਕੱਸ ਕੇ ਬੰਦ ਕਰੋ। ਬੋਤਲ ਨੂੰ ਮਾਈਕ੍ਰੋਵੇਵ ਨਾ ਕਰੋ।",
+      "audio": "audio/water_bottle_pa.mp3"
+    },
+    "Urdu": {
+      "text": "پہلے استعمال سے پہلے دھو لیں۔ کنارے کے نیچے گرم یا ٹھنڈے مائع سے بھریں۔ رساو سے بچنے کے لیے ڑککن کو مضبوطی سے بند کریں۔ بوتل کو مائکروویو نہ کریں۔",
+      "audio": "audio/water_bottle_ur.mp3"
+    },
+    "Nepali": {
+      "text": "पहिलो प्रयोग गर्नु अघि धुनुहोस्। रिम मुनि तातो वा चिसो तरल भर्नुहोस्। चुहावटबाट बच्नको लागि ढक्कन कडा रूपमा बन्द गर्नुहोस्। बोतल माइक्रोवेभ नगर्नुहोस्।",
+      "audio": "audio/water_bottle_ne.mp3"
+    },
+    "Spanish": {
+      "text": "Lavar antes del primer uso. Llene con líquido frío o caliente debajo del borde. Cierre bien la tapa para evitar fugas. No coloques la botella en el microondas.",
+      "audio": "audio/water_bottle_es.mp3"
+    },
+    "French": {
+      "text": "Laver avant la première utilisation. Remplissez de liquide chaud ou froid sous le bord. Fermez bien le couvercle pour éviter les fuites. Ne mettez pas la bouteille au micro-ondes.",
+      "audio": "audio/water_bottle_fr.mp3"
+    },
+    "German": {
+      "text": "Vor dem ersten Gebrauch waschen. Bis zum Rand mit heißer oder kalter Flüssigkeit füllen. Schließen Sie den Deckel fest, um ein Auslaufen zu vermeiden. Die Flasche nicht in der Mikrowelle erhitzen.",
+      "audio": "audio/water_bottle_de.mp3"
+    },
+    "Italian": {
+      "text": "Lavare prima del primo utilizzo. Riempire con liquido caldo o freddo sotto il bordo. Chiudere bene il coperchio per evitare perdite. Non mettere la bottiglia nel microonde.",
+      "audio": "audio/water_bottle_it.mp3"
+    },
+    "Portuguese": {
+      "text": "Lave antes do primeiro uso. Encha com líquido quente ou frio abaixo da borda. Feche bem a tampa para evitar vazamentos. Não coloque a garrafa no microondas.",
+      "audio": "audio/water_bottle_pt.mp3"
+    },
+    "Russian": {
+      "text": "Вымойте перед первым использованием. Залейте горячую или холодную жидкость ниже края. Плотно закройте крышку, чтобы избежать утечек. Не разогревайте бутылку в микроволновой печи.",
+      "audio": "audio/water_bottle_ru.mp3"
+    },
+    "Arabic": {
+      "text": "يُغسل قبل الاستخدام الأول. املأها بسائل ساخن أو بارد أسفل الحافة. أغلق الغطاء بإحكام لتجنب التسربات. لا تضع الزجاجة في الميكروويف.",
+      "audio": "audio/water_bottle_ar.mp3"
+    },
+    "Chinese (Simplified)": {
+      "text": "首次使用前请清洗。在边缘下方填充热或冷液体。盖紧盖子以避免泄漏。请勿用微波炉加热瓶子。",
+      "audio": "audio/water_bottle_zh-CN.mp3"
+    },
+    "Japanese": {
+      "text": "初めて使用する前に洗ってください。リムの下に熱い液体または冷たい液体を入れます。漏れを防ぐため、蓋をしっかりと閉めてください。ボトルを電子レンジに入れないでください。",
+      "audio": "audio/water_bottle_ja.mp3"
+    },
+    "Korean": {
+      "text": "처음 사용하기 전에 세탁하세요. 테두리 아래에 뜨겁거나 차가운 액체를 채우십시오. 누출을 방지하기 위해 뚜껑을 단단히 닫으십시오. 병을 전자레인지에 사용하지 마세요.",
+      "audio": "audio/water_bottle_ko.mp3"
+    },
+    "Indonesian": {
+      "text": "Cuci sebelum digunakan pertama kali. Isi dengan cairan panas atau dingin di bawah tepinya. Tutup rapat untuk menghindari kebocoran. Jangan memasukkan botol ke dalam microwave.",
+      "audio": "audio/water_bottle_id.mp3"
+    },
+    "Vietnamese": {
+      "text": "Rửa sạch trước khi sử dụng lần đầu tiên. Đổ đầy chất lỏng nóng hoặc lạnh bên dưới vành. Đóng chặt nắp để tránh rò rỉ. Không cho chai vào lò vi sóng.",
+      "audio": "audio/water_bottle_vi.mp3"
+    },
+    "Thai": {
+      "text": "ล้างก่อนใช้งานครั้งแรก เติมของเหลวร้อนหรือเย็นไว้ใต้ขอบ ปิดฝาให้แน่นเพื่อป้องกันการรั่วซึม ห้ามนำขวดเข้าไมโครเวฟ",
+      "audio": "audio/water_bottle_th.mp3"
+    },
+    "Turkish": {
+      "text": "İlk kullanımdan önce yıkayın. Jantın altına sıcak veya soğuk sıvı doldurun. Sızıntıyı önlemek için kapağı sıkıca kapatın. Şişeyi mikrodalgaya koymayın.",
+      "audio": "audio/water_bottle_tr.mp3"
+    },
+    "Dutch": {
+      "text": "Wassen voor het eerste gebruik. Vul met warme of koude vloeistof onder de rand. Sluit het deksel goed om lekken te voorkomen. Zet de fles niet in de magnetron.",
+      "audio": "audio/water_bottle_nl.mp3"
+    },
+    "Polish": {
+      "text": "Wyprać przed pierwszym użyciem. Napełnij gorącym lub zimnym płynem poniżej krawędzi. Zamknij szczelnie pokrywkę, aby uniknąć wycieków. Nie podgrzewaj butelki w kuchence mikrofalowej.",
+      "audio": "audio/water_bottle_pl.mp3"
+    },
+    "Ukrainian": {
+      "text": "Вимийте перед першим використанням. Залийте гарячою або холодною рідиною нижче краю. Щільно закрийте кришку, щоб уникнути протікання. Не ставте пляшку в мікрохвильовку.",
+      "audio": "audio/water_bottle_uk.mp3"
+    },
+    "Greek": {
+      "text": "Πλύνετε πριν από την πρώτη χρήση. Γεμίστε με ζεστό ή κρύο υγρό κάτω από το χείλος. Κλείστε καλά το καπάκι για να αποφύγετε διαρροές. Μην ψήσετε το μπουκάλι στο φούρνο μικροκυμάτων.",
+      "audio": "audio/water_bottle_el.mp3"
+    },
+    "Hebrew": {
+      "text": "לשטוף לפני השימוש הראשון. ממלאים בנוזל חם או קר מתחת לשפה. סגור את המכסה היטב כדי למנוע דליפות. אין לחמם את הבקבוק במיקרוגל.",
+      "audio": "audio/water_bottle_iw.mp3"
+    },
+    "Swahili": {
+      "text": "Osha kabla ya matumizi ya kwanza. Jaza kioevu cha moto au baridi chini ya mdomo. Funga kifuniko kwa ukali ili kuzuia uvujaji. Usiweke chupa kwenye microwave.",
+      "audio": "audio/water_bottle_sw.mp3"
+    },
+    "Filipino": {
+      "text": "Hugasan bago unang gamitin. Punan ng mainit o malamig na likido sa ibaba ng gilid. Isara nang mahigpit ang takip upang maiwasan ang pagtagas. Huwag microwave ang bote.",
+      "audio": "audio/water_bottle_tl.mp3"
+    },
+    "Malay": {
+      "text": "Basuh sebelum penggunaan pertama. Isi dengan cecair panas atau sejuk di bawah rim. Tutup penutup dengan ketat untuk mengelakkan kebocoran. Jangan microwave botol.",
+      "audio": "audio/water_bottle_ms.mp3"
+    },
+    "Romanian": {
+      "text": "Spălați înainte de prima utilizare. Umpleți cu lichid fierbinte sau rece sub margine. Închideți bine capacul pentru a evita scurgerile. Nu puneți sticla cu microunde.",
+      "audio": "audio/water_bottle_ro.mp3"
+    }
+  },
+  "Umbrella (foldable)": {
+    "English": {
+      "text": "Slide the runner up to open the umbrella fully until it locks. Press the button or release the catch to close. Fold the ribs neatly and secure the strap.",
+      "audio": "audio/umbrella_en.mp3"
+    },
+    "Hindi": {
+      "text": "छाते को पूरी तरह से खोलने के लिए रनर को ऊपर की ओर खिसकाएँ जब तक कि वह लॉक न हो जाए। बंद करने के लिए बटन दबाएँ या कैच छोड़ें। पसलियों को सावधानी से मोड़ें और पट्टा सुरक्षित करें।",
+      "audio": "audio/umbrella_hi.mp3"
+    },
+    "Telugu": {
+      "text": "గొడుగు లాక్ అయ్యే వరకు పూర్తిగా తెరవడానికి రన్నర్‌ను పైకి జారండి. మూసివేయడానికి బటన్‌ను నొక్కండి లేదా క్యాచ్‌ను విడుదల చేయండి. పక్కటెముకలను చక్కగా మడిచి పట్టీని భద్రపరచండి.",
+      "audio": "audio/umbrella_te.mp3"
+    },
+    "Tamil": {
+      "text": "குடை பூட்டப்படும் வரை அதை முழுவதுமாக திறக்க ரன்னரை மேலே ஸ்லைடு செய்யவும். மூடுவதற்கு பட்டனை அழுத்தவும் அல்லது கேட்சை விடுவிக்கவும். விலா எலும்புகளை நேர்த்தியாக மடித்து, பட்டையைப் பாதுகாக்கவும்.",
+      "audio": "audio/umbrella_ta.mp3"
+    },
+    "Kannada": {
+      "text": "ಛತ್ರಿ ಲಾಕ್ ಆಗುವವರೆಗೆ ಅದನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ತೆರೆಯಲು ರನ್ನರ್ ಅನ್ನು ಸ್ಲೈಡ್ ಮಾಡಿ. ಬಟನ್ ಅನ್ನು ಒತ್ತಿರಿ ಅಥವಾ ಮುಚ್ಚಲು ಕ್ಯಾಚ್ ಅನ್ನು ಬಿಡುಗಡೆ ಮಾಡಿ. ಪಕ್ಕೆಲುಬುಗಳನ್ನು ಅಂದವಾಗಿ ಮಡಿಸಿ ಮತ್ತು ಪಟ್ಟಿಯನ್ನು ಸುರಕ್ಷಿತಗೊಳಿಸಿ.",
+      "audio": "audio/umbrella_kn.mp3"
+    },
+    "Malayalam": {
+      "text": "കുട പൂട്ടുന്നത് വരെ പൂർണ്ണമായും തുറക്കാൻ റണ്ണറെ മുകളിലേക്ക് സ്ലൈഡ് ചെയ്യുക. അടയ്‌ക്കാൻ ബട്ടൺ അമർത്തുക അല്ലെങ്കിൽ ക്യാച്ച് വിടുക. വാരിയെല്ലുകൾ ഭംഗിയായി മടക്കി സ്ട്രാപ്പ് ഉറപ്പിക്കുക.",
+      "audio": "audio/umbrella_ml.mp3"
+    },
+    "Bengali": {
+      "text": "ছাতাটি লক না হওয়া পর্যন্ত সম্পূর্ণরূপে খুলতে রানারকে স্লাইড করুন। বোতাম টিপুন বা বন্ধ করতে ক্যাচ ছেড়ে দিন। সুন্দরভাবে পাঁজর ভাঁজ এবং চাবুক নিরাপদ.",
+      "audio": "audio/umbrella_bn.mp3"
+    },
+    "Marathi": {
+      "text": "छत्री लॉक होईपर्यंत पूर्णपणे उघडण्यासाठी रनरला वर सरकवा. बटण दाबा किंवा बंद करण्यासाठी कॅच सोडा. बरगड्या व्यवस्थित फोल्ड करा आणि पट्टा सुरक्षित करा.",
+      "audio": "audio/umbrella_mr.mp3"
+    },
+    "Gujarati": {
+      "text": "છત્રી લૉક ન થાય ત્યાં સુધી તેને સંપૂર્ણ રીતે ખોલવા માટે રનરને ઉપર સ્લાઇડ કરો. બટન દબાવો અથવા બંધ કરવા માટે કેચ છોડો. પાંસળીને સરસ રીતે ફોલ્ડ કરો અને પટ્ટાને સુરક્ષિત કરો.",
+      "audio": "audio/umbrella_gu.mp3"
+    },
+    "Punjabi": {
+      "text": "ਛਤਰੀ ਨੂੰ ਪੂਰੀ ਤਰ੍ਹਾਂ ਖੋਲ੍ਹਣ ਲਈ ਰਨਰ ਨੂੰ ਉੱਪਰ ਵੱਲ ਸਲਾਈਡ ਕਰੋ ਜਦੋਂ ਤੱਕ ਇਹ ਲਾਕ ਨਹੀਂ ਹੋ ਜਾਂਦੀ। ਬਟਨ ਦਬਾਓ ਜਾਂ ਬੰਦ ਕਰਨ ਲਈ ਕੈਚ ਛੱਡੋ। ਪੱਸਲੀਆਂ ਨੂੰ ਚੰਗੀ ਤਰ੍ਹਾਂ ਫੋਲਡ ਕਰੋ ਅਤੇ ਪੱਟੀ ਨੂੰ ਸੁਰੱਖਿਅਤ ਕਰੋ।",
+      "audio": "audio/umbrella_pa.mp3"
+    },
+    "Urdu": {
+      "text": "چھتری کو مکمل طور پر کھولنے کے لیے رنر کو اوپر کی طرف سلائیڈ کریں جب تک کہ یہ لاک نہ ہو جائے۔ بٹن دبائیں یا کیچ کو بند کرنے کے لیے چھوڑ دیں۔ پسلیوں کو صفائی سے جوڑیں اور پٹے کو محفوظ کریں۔",
+      "audio": "audio/umbrella_ur.mp3"
+    },
+    "Nepali": {
+      "text": "छाता लक नभएसम्म पूर्ण रूपमा खोल्न रनरलाई स्लाइड गर्नुहोस्। बटन थिच्नुहोस् वा बन्द गर्न क्याच छोड्नुहोस्। रिबहरूलाई राम्ररी फोल्ड गर्नुहोस् र पट्टा सुरक्षित गर्नुहोस्।",
+      "audio": "audio/umbrella_ne.mp3"
+    },
+    "Spanish": {
+      "text": "Deslice el corredor hacia arriba para abrir el paraguas completamente hasta que se bloquee. Presione el botón o suelte el pestillo para cerrar. Dobla las costillas cuidadosamente y asegura la correa.",
+      "audio": "audio/umbrella_es.mp3"
+    },
+    "French": {
+      "text": "Faites glisser le curseur vers le haut pour ouvrir complètement le parapluie jusqu'à ce qu'il se verrouille. Appuyez sur le bouton ou relâchez le loquet pour fermer. Pliez soigneusement les côtes et fixez la sangle.",
+      "audio": "audio/umbrella_fr.mp3"
+    },
+    "German": {
+      "text": "Schieben Sie den Läufer nach oben, um den Schirm vollständig zu öffnen, bis er einrastet. Zum Schließen den Knopf drücken oder den Riegel loslassen. Falten Sie die Rippen ordentlich und befestigen Sie den Riemen.",
+      "audio": "audio/umbrella_de.mp3"
+    },
+    "Italian": {
+      "text": "Far scorrere la guida verso l'alto per aprire completamente l'ombrellone finché non si blocca. Premere il pulsante o rilasciare il fermo per chiudere. Piegare ordinatamente le costole e fissare la cinghia.",
+      "audio": "audio/umbrella_it.mp3"
+    },
+    "Portuguese": {
+      "text": "Deslize a corrediça para cima para abrir o guarda-chuva totalmente até que ele trave. Pressione o botão ou solte a trava para fechar. Dobre as costelas com cuidado e prenda a alça.",
+      "audio": "audio/umbrella_pt.mp3"
+    },
+    "Russian": {
+      "text": "Сдвиньте направляющую вверх, чтобы полностью открыть зонт до его фиксации. Нажмите кнопку или отпустите защелку, чтобы закрыть. Аккуратно согните ребра и закрепите ремешок.",
+      "audio": "audio/umbrella_ru.mp3"
+    },
+    "Arabic": {
+      "text": "قم بتحريك العداء لأعلى لفتح المظلة بالكامل حتى يتم قفلها. اضغط على الزر أو حرر المزلاج لإغلاقه. أضعاف الأضلاع بدقة وتأمين الحزام.",
+      "audio": "audio/umbrella_ar.mp3"
+    },
+    "Chinese (Simplified)": {
+      "text": "向上滑动滑轮以完全打开雨伞直至其锁定。按下按钮或松开锁扣即可关闭。将肋骨折叠整齐并固定带子。",
+      "audio": "audio/umbrella_zh-CN.mp3"
+    },
+    "Japanese": {
+      "text": "ランナーを上にスライドさせて、傘がロックされるまで完全に開きます。ボタンを押すか、キャッチを放して閉じます。リブをきれいに折り、ストラップを固定します。",
+      "audio": "audio/umbrella_ja.mp3"
+    },
+    "Korean": {
+      "text": "러너를 위로 밀어 우산이 잠길 때까지 완전히 엽니다. 버튼을 누르거나 걸쇠를 놓아 닫습니다. 갈비뼈를 깔끔하게 접고 스트랩을 고정하세요.",
+      "audio": "audio/umbrella_ko.mp3"
+    },
+    "Indonesian": {
+      "text": "Geser penutup ke atas untuk membuka payung sepenuhnya hingga terkunci. Tekan tombol atau lepaskan pengait untuk menutup. Lipat tulang rusuk dengan rapi dan kencangkan talinya.",
+      "audio": "audio/umbrella_id.mp3"
+    },
+    "Vietnamese": {
+      "text": "Trượt thanh chạy lên để mở ô hoàn toàn cho đến khi nó khóa lại. Nhấn nút hoặc nhả chốt để đóng. Gấp sườn gọn gàng và cố định dây đeo.",
+      "audio": "audio/umbrella_vi.mp3"
+    },
+    "Thai": {
+      "text": "เลื่อนตัวรองขึ้นเพื่อเปิดร่มให้สุดจนล็อคได้ กดปุ่มหรือปล่อยตัวล็อคเพื่อปิด พับซี่โครงให้เรียบร้อยและยึดสายรัดให้แน่น",
+      "audio": "audio/umbrella_th.mp3"
+    },
+    "Turkish": {
+      "text": "Şemsiyeyi kilitlenene kadar tamamen açmak için kızağı yukarı kaydırın. Kapatmak için düğmeye basın veya mandalı bırakın. Kaburgaları düzgünce katlayın ve kayışı sabitleyin.",
+      "audio": "audio/umbrella_tr.mp3"
+    },
+    "Dutch": {
+      "text": "Schuif de loper omhoog om de paraplu volledig te openen totdat deze vergrendelt. Druk op de knop of laat de sluiting los om te sluiten. Vouw de ribben netjes om en zet de riem vast.",
+      "audio": "audio/umbrella_nl.mp3"
+    },
+    "Polish": {
+      "text": "Przesuń prowadnicę w górę, aby całkowicie otworzyć parasol, aż do jego zablokowania. Aby zamknąć, naciśnij przycisk lub zwolnij zatrzask. Starannie złóż żebra i zabezpiecz pasek.",
+      "audio": "audio/umbrella_pl.mp3"
+    },
+    "Ukrainian": {
+      "text": "Посуньте напрямну вгору, щоб повністю відкрити парасольку, поки вона не зафіксується. Натисніть кнопку або відпустіть фіксатор, щоб закрити. Акуратно складіть ребра і закріпіть ремінь.",
+      "audio": "audio/umbrella_uk.mp3"
+    },
+    "Greek": {
+      "text": "Σύρετε το runner προς τα πάνω για να ανοίξει πλήρως η ομπρέλα μέχρι να ασφαλίσει. Πατήστε το κουμπί ή αφήστε τη λαβή για να κλείσει. Διπλώστε τα παϊδάκια τακτοποιημένα και στερεώστε τον ιμάντα.",
+      "audio": "audio/umbrella_el.mp3"
+    },
+    "Hebrew": {
+      "text": "החלק את הרץ למעלה כדי לפתוח את המטריה במלואה עד שתינעל. לחץ על הכפתור או שחרר את התפס כדי לסגור. קפלו את הצלעות בצורה מסודרת והדקו את הרצועה.",
+      "audio": "audio/umbrella_iw.mp3"
+    },
+    "Swahili": {
+      "text": "Telezesha kikimbiaji juu ili kufungua mwavuli kikamilifu hadi ifunge. Bonyeza kitufe au acha kukamata ili kufunga. Pindisha mbavu vizuri na uimarishe kamba.",
+      "audio": "audio/umbrella_sw.mp3"
+    },
+    "Filipino": {
+      "text": "I-slide ang runner pataas upang buksan nang buo ang payong hanggang sa mag-lock ito. Pindutin ang button o bitawan ang catch para isara. Tiklupin nang maayos ang mga tadyang at i-secure ang strap.",
+      "audio": "audio/umbrella_tl.mp3"
+    },
+    "Malay": {
+      "text": "Luncurkan pelari ke atas untuk membuka payung sepenuhnya sehingga ia terkunci. Tekan butang atau lepaskan tangkapan untuk menutup. Lipat rusuk dengan kemas dan selamatkan tali.",
+      "audio": "audio/umbrella_ms.mp3"
+    },
+    "Romanian": {
+      "text": "Glisați alergătorul în sus pentru a deschide complet umbrela până se blochează. Apăsați butonul sau eliberați prinderea pentru a închide. Îndoiți bine coastele și fixați cureaua.",
+      "audio": "audio/umbrella_ro.mp3"
+    }
+  }
+}
